@@ -1,0 +1,37 @@
+PROPRIETARY SOURCE CODE LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Surya Halder. All Rights Reserved.
+Department of Electrical Engineering, National Institute of Technology, Durgapur, India.
+ORCID: https://orcid.org/0009-0007-8329-7792 | Email: hsurya2005@gmail.com
+
+1. EXCLUSIVE OWNERSHIP
+   This software, algorithm implementation ("Elastic Latch–Recoil Optimization" / ELRO),
+   documentation, flowcharts, figures, and benchmark datasets (collectively, the "Work")
+   are the original intellectual property of Surya Halder ("Author").
+
+2. NO PERMISSION GRANTED BY DEFAULT (NO OPEN-SOURCE LICENSE)
+   This Work is NOT released under MIT, Apache, GPL, BSD, or any open-source license.
+   Making this repository visible on GitHub grants ONLY the right to view the repository
+   on GitHub under GitHub's Terms of Service. No license—express or implied—is granted
+   to any individual, academic institution, research group, or commercial entity to:
+     (a) copy, download, fork for redistribution, modify, or host derivative versions;
+     (b) execute, integrate, or embed the code in software, simulations, or products;
+     (c) use the code, pseudocode, or reported data in any research paper, journal
+         manuscript, conference submission, thesis, dissertation, technical report,
+         patent filing, or benchmark without PRIOR WRITTEN PERMISSION from the Author.
+
+3. ACADEMIC PERMISSION REQUESTS
+   Researchers wishing to evaluate or compare against ELRO in academic publications
+   must request written permission from Surya Halder (hsurya2005@gmail.com) prior to use
+   and must cite the Author's official preprint archive (Zenodo / IEEE TechRxiv) / software
+   record upon written approval.
+
+4. ENFORCEMENT
+   Any unauthorized use, reproduction, unattributed publication, or plagiarism of this
+   Work constitutes copyright infringement and academic misconduct and may be subject
+   to formal complaints to the publisher (e.g., IEEE / Elsevier / Springer / COPE),
+   institution, DMCA takedown notices on GitHub, and legal remedies under applicable
+   copyright law.
+
+5. DISCLAIMER
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.

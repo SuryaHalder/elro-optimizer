@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "All Rights Reserved. Prior written permission from the author is required before using this software or citing results in derivative works."
+title: "Elastic Latch–Recoil Optimization (ELRO): Multi-State Bio-Inspired Metaheuristic with Multi-Scale Hooke–Jeeves Search"
+authors:
+  - family-names: "Halder"
+    given-names: "Surya"
+    affiliation: "Department of Electrical Engineering, National Institute of Technology, Durgapur, India"
+    orcid: "https://orcid.org/0009-0007-8329-7792"
+    email: "hsurya2005@gmail.com"
+type: software
+version: "1.0.0"
+date-released: "2026-12-05"
+keywords:
+  - "elastic latch-recoil optimization"
+  - "elro"
+  - "metaheuristic"
+  - "differential evolution"
+  - "hooke-jeeves"
+  - "global optimization"
+repository-code: "https://github.com/SuryaHalder/elro-optimizer"
+url: "https://github.com/SuryaHalder/elro-optimizer"

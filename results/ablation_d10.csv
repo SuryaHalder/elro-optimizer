@@ -1,0 +1,1501 @@
+FuncID,FuncName,Run,Variant,BestFit
+F1,Shifted Sphere,1,Full_ELRO,2.28469584348e-06
+F1,Shifted Sphere,1,No_HookeJeeves,8.63525782464e-06
+F1,Shifted Sphere,1,No_ElasticRebound,3.20755783249e-06
+F1,Shifted Sphere,1,No_DampedContraction,7.44599046973e-07
+F1,Shifted Sphere,1,No_PairedProbes,2.28469584348e-06
+F1,Shifted Sphere,2,Full_ELRO,4.83281402232e-06
+F1,Shifted Sphere,2,No_HookeJeeves,0.000835438361333
+F1,Shifted Sphere,2,No_ElasticRebound,5.08109256441e-06
+F1,Shifted Sphere,2,No_DampedContraction,6.43800948838e-06
+F1,Shifted Sphere,2,No_PairedProbes,4.06218666514e-06
+F1,Shifted Sphere,3,Full_ELRO,5.21441303025e-06
+F1,Shifted Sphere,3,No_HookeJeeves,0.000158021346813
+F1,Shifted Sphere,3,No_ElasticRebound,4.00034790797e-06
+F1,Shifted Sphere,3,No_DampedContraction,6.15842505357e-07
+F1,Shifted Sphere,3,No_PairedProbes,5.21441303025e-06
+F1,Shifted Sphere,4,Full_ELRO,5.05799218267e-06
+F1,Shifted Sphere,4,No_HookeJeeves,0.000196766767682
+F1,Shifted Sphere,4,No_ElasticRebound,5.89648217637e-06
+F1,Shifted Sphere,4,No_DampedContraction,1.9395066686e-06
+F1,Shifted Sphere,4,No_PairedProbes,5.08409010472e-06
+F1,Shifted Sphere,5,Full_ELRO,5.35500329101e-06
+F1,Shifted Sphere,5,No_HookeJeeves,0.00393589824965
+F1,Shifted Sphere,5,No_ElasticRebound,4.44149982279e-06
+F1,Shifted Sphere,5,No_DampedContraction,4.21535322289e-06
+F1,Shifted Sphere,5,No_PairedProbes,6.26364793223e-06
+F1,Shifted Sphere,6,Full_ELRO,4.7197478096e-06
+F1,Shifted Sphere,6,No_HookeJeeves,0.000129338455101
+F1,Shifted Sphere,6,No_ElasticRebound,3.50707112426e-06
+F1,Shifted Sphere,6,No_DampedContraction,1.48509174939e-06
+F1,Shifted Sphere,6,No_PairedProbes,4.7197478096e-06
+F1,Shifted Sphere,7,Full_ELRO,4.83436193223e-06
+F1,Shifted Sphere,7,No_HookeJeeves,0.000629362000475
+F1,Shifted Sphere,7,No_ElasticRebound,2.75174383447e-06
+F1,Shifted Sphere,7,No_DampedContraction,4.18191081314e-06
+F1,Shifted Sphere,7,No_PairedProbes,5.69352374706e-06
+F1,Shifted Sphere,8,Full_ELRO,2.66759284405e-06
+F1,Shifted Sphere,8,No_HookeJeeves,4.7959174464e-05
+F1,Shifted Sphere,8,No_ElasticRebound,6.13397296935e-06
+F1,Shifted Sphere,8,No_DampedContraction,1.92575084613e-06
+F1,Shifted Sphere,8,No_PairedProbes,2.66759284405e-06
+F1,Shifted Sphere,9,Full_ELRO,3.84749012539e-06
+F1,Shifted Sphere,9,No_HookeJeeves,3.84426246243e-05
+F1,Shifted Sphere,9,No_ElasticRebound,5.44305716849e-06
+F1,Shifted Sphere,9,No_DampedContraction,2.82353941629e-06
+F1,Shifted Sphere,9,No_PairedProbes,3.84749012539e-06
+F1,Shifted Sphere,10,Full_ELRO,3.95392705272e-06
+F1,Shifted Sphere,10,No_HookeJeeves,0.000103880670447
+F1,Shifted Sphere,10,No_ElasticRebound,4.90922725887e-06
+F1,Shifted Sphere,10,No_DampedContraction,4.62721615008e-06
+F1,Shifted Sphere,10,No_PairedProbes,4.77424907232e-06
+F1,Shifted Sphere,11,Full_ELRO,2.47724219533e-06
+F1,Shifted Sphere,11,No_HookeJeeves,0.000156954752643
+F1,Shifted Sphere,11,No_ElasticRebound,3.82617895224e-06
+F1,Shifted Sphere,11,No_DampedContraction,3.24022003538e-06
+F1,Shifted Sphere,11,No_PairedProbes,4.16663346738e-06
+F1,Shifted Sphere,12,Full_ELRO,4.01966796826e-06
+F1,Shifted Sphere,12,No_HookeJeeves,0.0025076407189
+F1,Shifted Sphere,12,No_ElasticRebound,4.01795095362e-06
+F1,Shifted Sphere,12,No_DampedContraction,5.79182639951e-06
+F1,Shifted Sphere,12,No_PairedProbes,4.238805941e-06
+F1,Shifted Sphere,13,Full_ELRO,4.22657563129e-06
+F1,Shifted Sphere,13,No_HookeJeeves,0.0472550481149
+F1,Shifted Sphere,13,No_ElasticRebound,4.37912064455e-06
+F1,Shifted Sphere,13,No_DampedContraction,4.24403866477e-06
+F1,Shifted Sphere,13,No_PairedProbes,2.62105983861e-06
+F1,Shifted Sphere,14,Full_ELRO,5.44411312082e-06
+F1,Shifted Sphere,14,No_HookeJeeves,0.000391175122333
+F1,Shifted Sphere,14,No_ElasticRebound,3.9831571864e-06
+F1,Shifted Sphere,14,No_DampedContraction,5.15989991576e-06
+F1,Shifted Sphere,14,No_PairedProbes,5.72107675401e-06
+F1,Shifted Sphere,15,Full_ELRO,4.90757770099e-06
+F1,Shifted Sphere,15,No_HookeJeeves,0.00728775334903
+F1,Shifted Sphere,15,No_ElasticRebound,5.4721332341e-06
+F1,Shifted Sphere,15,No_DampedContraction,2.71032718899e-06
+F1,Shifted Sphere,15,No_PairedProbes,4.99432394371e-06
+F1,Shifted Sphere,16,Full_ELRO,4.54698965217e-06
+F1,Shifted Sphere,16,No_HookeJeeves,0.00108249074545
+F1,Shifted Sphere,16,No_ElasticRebound,3.65214692106e-06
+F1,Shifted Sphere,16,No_DampedContraction,2.75718020994e-06
+F1,Shifted Sphere,16,No_PairedProbes,3.42830651201e-06
+F1,Shifted Sphere,17,Full_ELRO,4.20051273532e-06
+F1,Shifted Sphere,17,No_HookeJeeves,0.000528713087066
+F1,Shifted Sphere,17,No_ElasticRebound,4.58535171689e-06
+F1,Shifted Sphere,17,No_DampedContraction,4.25616515283e-06
+F1,Shifted Sphere,17,No_PairedProbes,5.62364556635e-06
+F1,Shifted Sphere,18,Full_ELRO,4.40715528236e-06
+F1,Shifted Sphere,18,No_HookeJeeves,0.0615714135101
+F1,Shifted Sphere,18,No_ElasticRebound,4.13295854597e-06
+F1,Shifted Sphere,18,No_DampedContraction,4.21466946136e-06
+F1,Shifted Sphere,18,No_PairedProbes,5.03646292965e-06
+F1,Shifted Sphere,19,Full_ELRO,3.83715617547e-06
+F1,Shifted Sphere,19,No_HookeJeeves,2.44892761387e-05
+F1,Shifted Sphere,19,No_ElasticRebound,3.96376926124e-06
+F1,Shifted Sphere,19,No_DampedContraction,1.05855248671e-06
+F1,Shifted Sphere,19,No_PairedProbes,3.83715617547e-06
+F1,Shifted Sphere,20,Full_ELRO,3.55493223959e-06
+F1,Shifted Sphere,20,No_HookeJeeves,0.0003289424867
+F1,Shifted Sphere,20,No_ElasticRebound,5.00136896442e-06
+F1,Shifted Sphere,20,No_DampedContraction,3.44680500115e-06
+F1,Shifted Sphere,20,No_PairedProbes,4.51569577634e-06
+F1,Shifted Sphere,21,Full_ELRO,2.63200799983e-06
+F1,Shifted Sphere,21,No_HookeJeeves,2.31188910323e-05
+F1,Shifted Sphere,21,No_ElasticRebound,3.14434857857e-06
+F1,Shifted Sphere,21,No_DampedContraction,5.54465551752e-07
+F1,Shifted Sphere,21,No_PairedProbes,2.63200799983e-06
+F1,Shifted Sphere,22,Full_ELRO,3.82342321743e-06
+F1,Shifted Sphere,22,No_HookeJeeves,0.000888174873398
+F1,Shifted Sphere,22,No_ElasticRebound,4.6032953088e-06
+F1,Shifted Sphere,22,No_DampedContraction,3.58900700601e-06
+F1,Shifted Sphere,22,No_PairedProbes,3.82342321743e-06
+F1,Shifted Sphere,23,Full_ELRO,3.41113602174e-06
+F1,Shifted Sphere,23,No_HookeJeeves,0.00018924983764
+F1,Shifted Sphere,23,No_ElasticRebound,4.09628691959e-06
+F1,Shifted Sphere,23,No_DampedContraction,3.27538787885e-06
+F1,Shifted Sphere,23,No_PairedProbes,3.86966484325e-06
+F1,Shifted Sphere,24,Full_ELRO,4.15112028527e-06
+F1,Shifted Sphere,24,No_HookeJeeves,0.000300405196928
+F1,Shifted Sphere,24,No_ElasticRebound,2.73324229019e-06
+F1,Shifted Sphere,24,No_DampedContraction,5.12401904224e-06
+F1,Shifted Sphere,24,No_PairedProbes,3.94832632726e-06
+F1,Shifted Sphere,25,Full_ELRO,4.34936776529e-06
+F1,Shifted Sphere,25,No_HookeJeeves,0.000318375305305
+F1,Shifted Sphere,25,No_ElasticRebound,2.66668700056e-06
+F1,Shifted Sphere,25,No_DampedContraction,2.86848951424e-06
+F1,Shifted Sphere,25,No_PairedProbes,4.28983168393e-06
+F1,Shifted Sphere,26,Full_ELRO,2.95795775722e-06
+F1,Shifted Sphere,26,No_HookeJeeves,0.000213447705819
+F1,Shifted Sphere,26,No_ElasticRebound,4.70612445881e-06
+F1,Shifted Sphere,26,No_DampedContraction,2.61944872892e-06
+F1,Shifted Sphere,26,No_PairedProbes,3.67088753502e-06
+F1,Shifted Sphere,27,Full_ELRO,4.05396467111e-06
+F1,Shifted Sphere,27,No_HookeJeeves,0.026816936732
+F1,Shifted Sphere,27,No_ElasticRebound,2.84636418879e-06
+F1,Shifted Sphere,27,No_DampedContraction,4.83151746516e-06
+F1,Shifted Sphere,27,No_PairedProbes,3.94747812982e-06
+F1,Shifted Sphere,28,Full_ELRO,3.19520849468e-06
+F1,Shifted Sphere,28,No_HookeJeeves,0.000114595875852
+F1,Shifted Sphere,28,No_ElasticRebound,4.47287328677e-06
+F1,Shifted Sphere,28,No_DampedContraction,1.65105796855e-06
+F1,Shifted Sphere,28,No_PairedProbes,3.19520849468e-06
+F1,Shifted Sphere,29,Full_ELRO,4.07876072075e-06
+F1,Shifted Sphere,29,No_HookeJeeves,4.91800376008e-05
+F1,Shifted Sphere,29,No_ElasticRebound,3.05640188904e-06
+F1,Shifted Sphere,29,No_DampedContraction,4.01960468323e-07
+F1,Shifted Sphere,29,No_PairedProbes,4.56200740642e-06
+F1,Shifted Sphere,30,Full_ELRO,3.07116441756e-06
+F1,Shifted Sphere,30,No_HookeJeeves,0.0222385087881
+F1,Shifted Sphere,30,No_ElasticRebound,3.81086657142e-06
+F1,Shifted Sphere,30,No_DampedContraction,3.4643022631e-06
+F1,Shifted Sphere,30,No_PairedProbes,3.86358730152e-06
+F2,Shifted Schwefel 2.22,1,Full_ELRO,0.0004235927626
+F2,Shifted Schwefel 2.22,1,No_HookeJeeves,0.213090812279
+F2,Shifted Schwefel 2.22,1,No_ElasticRebound,0.00055473628212
+F2,Shifted Schwefel 2.22,1,No_DampedContraction,0.000613127093569
+F2,Shifted Schwefel 2.22,1,No_PairedProbes,0.000544009015983
+F2,Shifted Schwefel 2.22,2,Full_ELRO,0.000301139655911
+F2,Shifted Schwefel 2.22,2,No_HookeJeeves,0.510104747118
+F2,Shifted Schwefel 2.22,2,No_ElasticRebound,0.000559370813403
+F2,Shifted Schwefel 2.22,2,No_DampedContraction,0.000246059551991
+F2,Shifted Schwefel 2.22,2,No_PairedProbes,0.000573730871894
+F2,Shifted Schwefel 2.22,3,Full_ELRO,0.000684925151467
+F2,Shifted Schwefel 2.22,3,No_HookeJeeves,0.039478280532
+F2,Shifted Schwefel 2.22,3,No_ElasticRebound,0.000609715462928
+F2,Shifted Schwefel 2.22,3,No_DampedContraction,0.000645455868629
+F2,Shifted Schwefel 2.22,3,No_PairedProbes,0.0006011563228
+F2,Shifted Schwefel 2.22,4,Full_ELRO,0.000575043838703
+F2,Shifted Schwefel 2.22,4,No_HookeJeeves,0.0288113724295
+F2,Shifted Schwefel 2.22,4,No_ElasticRebound,0.000466679268842
+F2,Shifted Schwefel 2.22,4,No_DampedContraction,0.00048456746138
+F2,Shifted Schwefel 2.22,4,No_PairedProbes,0.000516783660203
+F2,Shifted Schwefel 2.22,5,Full_ELRO,0.000571035042914
+F2,Shifted Schwefel 2.22,5,No_HookeJeeves,0.0238017391709
+F2,Shifted Schwefel 2.22,5,No_ElasticRebound,0.000557696401261
+F2,Shifted Schwefel 2.22,5,No_DampedContraction,0.000423475642655
+F2,Shifted Schwefel 2.22,5,No_PairedProbes,0.000575145174333
+F2,Shifted Schwefel 2.22,6,Full_ELRO,0.0005700410546
+F2,Shifted Schwefel 2.22,6,No_HookeJeeves,0.0263502069926
+F2,Shifted Schwefel 2.22,6,No_ElasticRebound,0.000968258672203
+F2,Shifted Schwefel 2.22,6,No_DampedContraction,0.000623295728616
+F2,Shifted Schwefel 2.22,6,No_PairedProbes,0.000592896435907
+F2,Shifted Schwefel 2.22,7,Full_ELRO,0.000589199878413
+F2,Shifted Schwefel 2.22,7,No_HookeJeeves,0.0898523799186
+F2,Shifted Schwefel 2.22,7,No_ElasticRebound,0.000526338446874
+F2,Shifted Schwefel 2.22,7,No_DampedContraction,0.000672949566957
+F2,Shifted Schwefel 2.22,7,No_PairedProbes,0.000636000948733
+F2,Shifted Schwefel 2.22,8,Full_ELRO,0.000511631361232
+F2,Shifted Schwefel 2.22,8,No_HookeJeeves,0.0976998893217
+F2,Shifted Schwefel 2.22,8,No_ElasticRebound,0.000638539713497
+F2,Shifted Schwefel 2.22,8,No_DampedContraction,0.000658008863332
+F2,Shifted Schwefel 2.22,8,No_PairedProbes,0.000642720672797
+F2,Shifted Schwefel 2.22,9,Full_ELRO,0.000412904438732
+F2,Shifted Schwefel 2.22,9,No_HookeJeeves,0.0407075546699
+F2,Shifted Schwefel 2.22,9,No_ElasticRebound,0.000389508648111
+F2,Shifted Schwefel 2.22,9,No_DampedContraction,0.00045001063403
+F2,Shifted Schwefel 2.22,9,No_PairedProbes,0.000451628861909
+F2,Shifted Schwefel 2.22,10,Full_ELRO,0.000636929861824
+F2,Shifted Schwefel 2.22,10,No_HookeJeeves,0.423932751765
+F2,Shifted Schwefel 2.22,10,No_ElasticRebound,0.000673357044449
+F2,Shifted Schwefel 2.22,10,No_DampedContraction,0.000549203680023
+F2,Shifted Schwefel 2.22,10,No_PairedProbes,0.000752782058888
+F2,Shifted Schwefel 2.22,11,Full_ELRO,0.000297476678752
+F2,Shifted Schwefel 2.22,11,No_HookeJeeves,0.00382493057295
+F2,Shifted Schwefel 2.22,11,No_ElasticRebound,0.000715023580712
+F2,Shifted Schwefel 2.22,11,No_DampedContraction,0.000221641607775
+F2,Shifted Schwefel 2.22,11,No_PairedProbes,0.000297476678752
+F2,Shifted Schwefel 2.22,12,Full_ELRO,0.000481520979436
+F2,Shifted Schwefel 2.22,12,No_HookeJeeves,0.0211628933223
+F2,Shifted Schwefel 2.22,12,No_ElasticRebound,0.000534211410091
+F2,Shifted Schwefel 2.22,12,No_DampedContraction,0.000394260846311
+F2,Shifted Schwefel 2.22,12,No_PairedProbes,0.000500707662744
+F2,Shifted Schwefel 2.22,13,Full_ELRO,0.00062416205762
+F2,Shifted Schwefel 2.22,13,No_HookeJeeves,0.104818991797
+F2,Shifted Schwefel 2.22,13,No_ElasticRebound,0.000430287507326
+F2,Shifted Schwefel 2.22,13,No_DampedContraction,0.000229937979681
+F2,Shifted Schwefel 2.22,13,No_PairedProbes,0.000616406558498
+F2,Shifted Schwefel 2.22,14,Full_ELRO,0.000484855296678
+F2,Shifted Schwefel 2.22,14,No_HookeJeeves,0.00989921108622
+F2,Shifted Schwefel 2.22,14,No_ElasticRebound,0.000644854997148
+F2,Shifted Schwefel 2.22,14,No_DampedContraction,0.000383922329747
+F2,Shifted Schwefel 2.22,14,No_PairedProbes,0.000625128067556
+F2,Shifted Schwefel 2.22,15,Full_ELRO,0.00101007285539
+F2,Shifted Schwefel 2.22,15,No_HookeJeeves,1.51356446764
+F2,Shifted Schwefel 2.22,15,No_ElasticRebound,0.000734548845908
+F2,Shifted Schwefel 2.22,15,No_DampedContraction,0.000546271099692
+F2,Shifted Schwefel 2.22,15,No_PairedProbes,0.000523206234775
+F2,Shifted Schwefel 2.22,16,Full_ELRO,0.000611417886958
+F2,Shifted Schwefel 2.22,16,No_HookeJeeves,0.101217297869
+F2,Shifted Schwefel 2.22,16,No_ElasticRebound,0.000571438211736
+F2,Shifted Schwefel 2.22,16,No_DampedContraction,0.00047535988458
+F2,Shifted Schwefel 2.22,16,No_PairedProbes,0.000725871456414
+F2,Shifted Schwefel 2.22,17,Full_ELRO,0.000397449433572
+F2,Shifted Schwefel 2.22,17,No_HookeJeeves,0.00206804653352
+F2,Shifted Schwefel 2.22,17,No_ElasticRebound,0.000427901920302
+F2,Shifted Schwefel 2.22,17,No_DampedContraction,0.00033408143976
+F2,Shifted Schwefel 2.22,17,No_PairedProbes,0.000478699433571
+F2,Shifted Schwefel 2.22,18,Full_ELRO,0.000237199212398
+F2,Shifted Schwefel 2.22,18,No_HookeJeeves,0.0265810474041
+F2,Shifted Schwefel 2.22,18,No_ElasticRebound,0.000297703796804
+F2,Shifted Schwefel 2.22,18,No_DampedContraction,0.000593731881777
+F2,Shifted Schwefel 2.22,18,No_PairedProbes,0.000374830851819
+F2,Shifted Schwefel 2.22,19,Full_ELRO,0.000451834176652
+F2,Shifted Schwefel 2.22,19,No_HookeJeeves,0.0256749181639
+F2,Shifted Schwefel 2.22,19,No_ElasticRebound,0.000528474730009
+F2,Shifted Schwefel 2.22,19,No_DampedContraction,0.000627065999435
+F2,Shifted Schwefel 2.22,19,No_PairedProbes,0.00060227838925
+F2,Shifted Schwefel 2.22,20,Full_ELRO,0.000615074837381
+F2,Shifted Schwefel 2.22,20,No_HookeJeeves,0.26166911337
+F2,Shifted Schwefel 2.22,20,No_ElasticRebound,0.000592405024108
+F2,Shifted Schwefel 2.22,20,No_DampedContraction,0.000536177171115
+F2,Shifted Schwefel 2.22,20,No_PairedProbes,0.000705811999885
+F2,Shifted Schwefel 2.22,21,Full_ELRO,0.000453914697453
+F2,Shifted Schwefel 2.22,21,No_HookeJeeves,0.222482115645
+F2,Shifted Schwefel 2.22,21,No_ElasticRebound,0.000496164035652
+F2,Shifted Schwefel 2.22,21,No_DampedContraction,0.000653098365631
+F2,Shifted Schwefel 2.22,21,No_PairedProbes,0.000379962665122
+F2,Shifted Schwefel 2.22,22,Full_ELRO,0.00052810850194
+F2,Shifted Schwefel 2.22,22,No_HookeJeeves,0.114686101612
+F2,Shifted Schwefel 2.22,22,No_ElasticRebound,0.000662548944039
+F2,Shifted Schwefel 2.22,22,No_DampedContraction,0.000507278445588
+F2,Shifted Schwefel 2.22,22,No_PairedProbes,0.000535260536995
+F2,Shifted Schwefel 2.22,23,Full_ELRO,0.000567145362603
+F2,Shifted Schwefel 2.22,23,No_HookeJeeves,0.046350102323
+F2,Shifted Schwefel 2.22,23,No_ElasticRebound,0.000478534633226
+F2,Shifted Schwefel 2.22,23,No_DampedContraction,0.000689336646926
+F2,Shifted Schwefel 2.22,23,No_PairedProbes,0.000555021085263
+F2,Shifted Schwefel 2.22,24,Full_ELRO,0.000628915651727
+F2,Shifted Schwefel 2.22,24,No_HookeJeeves,0.394945399827
+F2,Shifted Schwefel 2.22,24,No_ElasticRebound,0.000592739786338
+F2,Shifted Schwefel 2.22,24,No_DampedContraction,0.000699775563728
+F2,Shifted Schwefel 2.22,24,No_PairedProbes,0.000610283709673
+F2,Shifted Schwefel 2.22,25,Full_ELRO,0.000599621627102
+F2,Shifted Schwefel 2.22,25,No_HookeJeeves,6.74339313577
+F2,Shifted Schwefel 2.22,25,No_ElasticRebound,0.000467204490593
+F2,Shifted Schwefel 2.22,25,No_DampedContraction,0.000866525431926
+F2,Shifted Schwefel 2.22,25,No_PairedProbes,0.000480368796318
+F2,Shifted Schwefel 2.22,26,Full_ELRO,0.000563776346193
+F2,Shifted Schwefel 2.22,26,No_HookeJeeves,0.0339333042754
+F2,Shifted Schwefel 2.22,26,No_ElasticRebound,0.000694716861802
+F2,Shifted Schwefel 2.22,26,No_DampedContraction,0.00047601679701
+F2,Shifted Schwefel 2.22,26,No_PairedProbes,0.000592092556719
+F2,Shifted Schwefel 2.22,27,Full_ELRO,0.00044889389217
+F2,Shifted Schwefel 2.22,27,No_HookeJeeves,0.0604399339063
+F2,Shifted Schwefel 2.22,27,No_ElasticRebound,0.000760779191958
+F2,Shifted Schwefel 2.22,27,No_DampedContraction,0.000443873517416
+F2,Shifted Schwefel 2.22,27,No_PairedProbes,0.000519604234832
+F2,Shifted Schwefel 2.22,28,Full_ELRO,0.000731575323253
+F2,Shifted Schwefel 2.22,28,No_HookeJeeves,0.578812238936
+F2,Shifted Schwefel 2.22,28,No_ElasticRebound,0.000751173203842
+F2,Shifted Schwefel 2.22,28,No_DampedContraction,0.000649019073004
+F2,Shifted Schwefel 2.22,28,No_PairedProbes,0.000708622323254
+F2,Shifted Schwefel 2.22,29,Full_ELRO,0.000196991718146
+F2,Shifted Schwefel 2.22,29,No_HookeJeeves,0.00894699171815
+F2,Shifted Schwefel 2.22,29,No_ElasticRebound,0.000642353449824
+F2,Shifted Schwefel 2.22,29,No_DampedContraction,0.000125328507205
+F2,Shifted Schwefel 2.22,29,No_PairedProbes,0.000196991718146
+F2,Shifted Schwefel 2.22,30,Full_ELRO,0.000670682222847
+F2,Shifted Schwefel 2.22,30,No_HookeJeeves,0.549335344349
+F2,Shifted Schwefel 2.22,30,No_ElasticRebound,0.000544234858498
+F2,Shifted Schwefel 2.22,30,No_DampedContraction,0.000405625232143
+F2,Shifted Schwefel 2.22,30,No_PairedProbes,0.000611389941402
+F3,Shifted Ellipsoid,1,Full_ELRO,0.0641944977166
+F3,Shifted Ellipsoid,1,No_HookeJeeves,564.393082661
+F3,Shifted Ellipsoid,1,No_ElasticRebound,0.813971569697
+F3,Shifted Ellipsoid,1,No_DampedContraction,0.429243638802
+F3,Shifted Ellipsoid,1,No_PairedProbes,0.0648854191657
+F3,Shifted Ellipsoid,2,Full_ELRO,1.17891090965
+F3,Shifted Ellipsoid,2,No_HookeJeeves,255.155648724
+F3,Shifted Ellipsoid,2,No_ElasticRebound,0.160057520067
+F3,Shifted Ellipsoid,2,No_DampedContraction,0.405757558002
+F3,Shifted Ellipsoid,2,No_PairedProbes,1.17891090965
+F3,Shifted Ellipsoid,3,Full_ELRO,0.118446391056
+F3,Shifted Ellipsoid,3,No_HookeJeeves,313.963808106
+F3,Shifted Ellipsoid,3,No_ElasticRebound,0.595039034732
+F3,Shifted Ellipsoid,3,No_DampedContraction,0.831440428088
+F3,Shifted Ellipsoid,3,No_PairedProbes,0.118442510504
+F3,Shifted Ellipsoid,4,Full_ELRO,0.435234963793
+F3,Shifted Ellipsoid,4,No_HookeJeeves,267.148996136
+F3,Shifted Ellipsoid,4,No_ElasticRebound,0.184015622769
+F3,Shifted Ellipsoid,4,No_DampedContraction,0.661606420035
+F3,Shifted Ellipsoid,4,No_PairedProbes,0.435232996673
+F3,Shifted Ellipsoid,5,Full_ELRO,0.72046247534
+F3,Shifted Ellipsoid,5,No_HookeJeeves,36.2469946046
+F3,Shifted Ellipsoid,5,No_ElasticRebound,0.911746605411
+F3,Shifted Ellipsoid,5,No_DampedContraction,0.0498121588055
+F3,Shifted Ellipsoid,5,No_PairedProbes,0.724685845051
+F3,Shifted Ellipsoid,6,Full_ELRO,0.208943828632
+F3,Shifted Ellipsoid,6,No_HookeJeeves,448.502217923
+F3,Shifted Ellipsoid,6,No_ElasticRebound,0.659839213541
+F3,Shifted Ellipsoid,6,No_DampedContraction,0.128595977331
+F3,Shifted Ellipsoid,6,No_PairedProbes,0.213435820882
+F3,Shifted Ellipsoid,7,Full_ELRO,0.489112230559
+F3,Shifted Ellipsoid,7,No_HookeJeeves,30347.8032125
+F3,Shifted Ellipsoid,7,No_ElasticRebound,1.05107702068
+F3,Shifted Ellipsoid,7,No_DampedContraction,0.702574736453
+F3,Shifted Ellipsoid,7,No_PairedProbes,0.489065911732
+F3,Shifted Ellipsoid,8,Full_ELRO,0.918594257846
+F3,Shifted Ellipsoid,8,No_HookeJeeves,35716.0760692
+F3,Shifted Ellipsoid,8,No_ElasticRebound,0.224757452929
+F3,Shifted Ellipsoid,8,No_DampedContraction,0.255083135051
+F3,Shifted Ellipsoid,8,No_PairedProbes,0.917754079138
+F3,Shifted Ellipsoid,9,Full_ELRO,0.213373148822
+F3,Shifted Ellipsoid,9,No_HookeJeeves,13.1191559854
+F3,Shifted Ellipsoid,9,No_ElasticRebound,1.11823734041
+F3,Shifted Ellipsoid,9,No_DampedContraction,0.110860784529
+F3,Shifted Ellipsoid,9,No_PairedProbes,0.213373148822
+F3,Shifted Ellipsoid,10,Full_ELRO,0.353705835835
+F3,Shifted Ellipsoid,10,No_HookeJeeves,381.015243199
+F3,Shifted Ellipsoid,10,No_ElasticRebound,0.349468459546
+F3,Shifted Ellipsoid,10,No_DampedContraction,0.819088766919
+F3,Shifted Ellipsoid,10,No_PairedProbes,0.361547045817
+F3,Shifted Ellipsoid,11,Full_ELRO,0.0256247459308
+F3,Shifted Ellipsoid,11,No_HookeJeeves,11459.8880115
+F3,Shifted Ellipsoid,11,No_ElasticRebound,0.837514516521
+F3,Shifted Ellipsoid,11,No_DampedContraction,0.630967307401
+F3,Shifted Ellipsoid,11,No_PairedProbes,0.0256247459308
+F3,Shifted Ellipsoid,12,Full_ELRO,0.226649083754
+F3,Shifted Ellipsoid,12,No_HookeJeeves,117.643824785
+F3,Shifted Ellipsoid,12,No_ElasticRebound,0.689700318362
+F3,Shifted Ellipsoid,12,No_DampedContraction,0.293722029177
+F3,Shifted Ellipsoid,12,No_PairedProbes,0.227732584312
+F3,Shifted Ellipsoid,13,Full_ELRO,0.872755581538
+F3,Shifted Ellipsoid,13,No_HookeJeeves,127535.305354
+F3,Shifted Ellipsoid,13,No_ElasticRebound,0.626856293871
+F3,Shifted Ellipsoid,13,No_DampedContraction,0.301093391085
+F3,Shifted Ellipsoid,13,No_PairedProbes,0.872612910512
+F3,Shifted Ellipsoid,14,Full_ELRO,0.0166995726624
+F3,Shifted Ellipsoid,14,No_HookeJeeves,90.8408711093
+F3,Shifted Ellipsoid,14,No_ElasticRebound,0.550481584246
+F3,Shifted Ellipsoid,14,No_DampedContraction,0.906583323263
+F3,Shifted Ellipsoid,14,No_PairedProbes,0.0156226430196
+F3,Shifted Ellipsoid,15,Full_ELRO,0.775334354301
+F3,Shifted Ellipsoid,15,No_HookeJeeves,124.730023857
+F3,Shifted Ellipsoid,15,No_ElasticRebound,0.124729507946
+F3,Shifted Ellipsoid,15,No_DampedContraction,0.843169216105
+F3,Shifted Ellipsoid,15,No_PairedProbes,0.775330260375
+F3,Shifted Ellipsoid,16,Full_ELRO,0.584394224622
+F3,Shifted Ellipsoid,16,No_HookeJeeves,203.897109122
+F3,Shifted Ellipsoid,16,No_ElasticRebound,1.18753236786
+F3,Shifted Ellipsoid,16,No_DampedContraction,0.193754010308
+F3,Shifted Ellipsoid,16,No_PairedProbes,0.584394224622
+F3,Shifted Ellipsoid,17,Full_ELRO,0.491562485365
+F3,Shifted Ellipsoid,17,No_HookeJeeves,8.93922712848
+F3,Shifted Ellipsoid,17,No_ElasticRebound,0.0721263635275
+F3,Shifted Ellipsoid,17,No_DampedContraction,0.0623277791161
+F3,Shifted Ellipsoid,17,No_PairedProbes,0.490196422383
+F3,Shifted Ellipsoid,18,Full_ELRO,0.804600466297
+F3,Shifted Ellipsoid,18,No_HookeJeeves,113.481050502
+F3,Shifted Ellipsoid,18,No_ElasticRebound,1.11383078126
+F3,Shifted Ellipsoid,18,No_DampedContraction,0.6346993378
+F3,Shifted Ellipsoid,18,No_PairedProbes,0.804580884293
+F3,Shifted Ellipsoid,19,Full_ELRO,0.636201701776
+F3,Shifted Ellipsoid,19,No_HookeJeeves,5590.80698029
+F3,Shifted Ellipsoid,19,No_ElasticRebound,0.433269180482
+F3,Shifted Ellipsoid,19,No_DampedContraction,0.83758568012
+F3,Shifted Ellipsoid,19,No_PairedProbes,0.636087649822
+F3,Shifted Ellipsoid,20,Full_ELRO,0.619531835409
+F3,Shifted Ellipsoid,20,No_HookeJeeves,3963.69353345
+F3,Shifted Ellipsoid,20,No_ElasticRebound,0.0543280818296
+F3,Shifted Ellipsoid,20,No_DampedContraction,0.0881417175867
+F3,Shifted Ellipsoid,20,No_PairedProbes,0.615820984195
+F3,Shifted Ellipsoid,21,Full_ELRO,0.0620365741559
+F3,Shifted Ellipsoid,21,No_HookeJeeves,2241.06530504
+F3,Shifted Ellipsoid,21,No_ElasticRebound,0.596836558976
+F3,Shifted Ellipsoid,21,No_DampedContraction,0.903646132878
+F3,Shifted Ellipsoid,21,No_PairedProbes,0.0619727070987
+F3,Shifted Ellipsoid,22,Full_ELRO,0.385867801948
+F3,Shifted Ellipsoid,22,No_HookeJeeves,191.017344637
+F3,Shifted Ellipsoid,22,No_ElasticRebound,0.316671115747
+F3,Shifted Ellipsoid,22,No_DampedContraction,0.438978134108
+F3,Shifted Ellipsoid,22,No_PairedProbes,0.385867801948
+F3,Shifted Ellipsoid,23,Full_ELRO,1.17452293259
+F3,Shifted Ellipsoid,23,No_HookeJeeves,38381.9589147
+F3,Shifted Ellipsoid,23,No_ElasticRebound,1.14061964569
+F3,Shifted Ellipsoid,23,No_DampedContraction,0.462509804707
+F3,Shifted Ellipsoid,23,No_PairedProbes,1.17421012656
+F3,Shifted Ellipsoid,24,Full_ELRO,1.03173835256
+F3,Shifted Ellipsoid,24,No_HookeJeeves,3594.05793156
+F3,Shifted Ellipsoid,24,No_ElasticRebound,0.207916002573
+F3,Shifted Ellipsoid,24,No_DampedContraction,0.929744725075
+F3,Shifted Ellipsoid,24,No_PairedProbes,1.03173734302
+F3,Shifted Ellipsoid,25,Full_ELRO,0.700345864422
+F3,Shifted Ellipsoid,25,No_HookeJeeves,67621.9961174
+F3,Shifted Ellipsoid,25,No_ElasticRebound,1.0283948681
+F3,Shifted Ellipsoid,25,No_DampedContraction,1.02329884395
+F3,Shifted Ellipsoid,25,No_PairedProbes,0.606432991614
+F3,Shifted Ellipsoid,26,Full_ELRO,0.457372043829
+F3,Shifted Ellipsoid,26,No_HookeJeeves,5558.65643005
+F3,Shifted Ellipsoid,26,No_ElasticRebound,0.200011937359
+F3,Shifted Ellipsoid,26,No_DampedContraction,0.746587650193
+F3,Shifted Ellipsoid,26,No_PairedProbes,0.457372043829
+F3,Shifted Ellipsoid,27,Full_ELRO,0.298509047647
+F3,Shifted Ellipsoid,27,No_HookeJeeves,298.265693354
+F3,Shifted Ellipsoid,27,No_ElasticRebound,0.641964280861
+F3,Shifted Ellipsoid,27,No_DampedContraction,0.51492466335
+F3,Shifted Ellipsoid,27,No_PairedProbes,0.298933433259
+F3,Shifted Ellipsoid,28,Full_ELRO,0.0519662583088
+F3,Shifted Ellipsoid,28,No_HookeJeeves,31.3637650468
+F3,Shifted Ellipsoid,28,No_ElasticRebound,0.149363729452
+F3,Shifted Ellipsoid,28,No_DampedContraction,0.192671014248
+F3,Shifted Ellipsoid,28,No_PairedProbes,0.0519662583088
+F3,Shifted Ellipsoid,29,Full_ELRO,0.575846172775
+F3,Shifted Ellipsoid,29,No_HookeJeeves,491.194552069
+F3,Shifted Ellipsoid,29,No_ElasticRebound,0.283463763371
+F3,Shifted Ellipsoid,29,No_DampedContraction,0.912307549278
+F3,Shifted Ellipsoid,29,No_PairedProbes,0.575684462966
+F3,Shifted Ellipsoid,30,Full_ELRO,0.119374387538
+F3,Shifted Ellipsoid,30,No_HookeJeeves,39344.6703984
+F3,Shifted Ellipsoid,30,No_ElasticRebound,0.391828246826
+F3,Shifted Ellipsoid,30,No_DampedContraction,0.0599217932279
+F3,Shifted Ellipsoid,30,No_PairedProbes,0.118402594495
+F4,Shifted Rosenbrock,1,Full_ELRO,6.93555526422
+F4,Shifted Rosenbrock,1,No_HookeJeeves,9.26992321765
+F4,Shifted Rosenbrock,1,No_ElasticRebound,4.3031151555
+F4,Shifted Rosenbrock,1,No_DampedContraction,7.3115378651
+F4,Shifted Rosenbrock,1,No_PairedProbes,6.53997511786
+F4,Shifted Rosenbrock,2,Full_ELRO,6.89855205969
+F4,Shifted Rosenbrock,2,No_HookeJeeves,8.66663329208
+F4,Shifted Rosenbrock,2,No_ElasticRebound,0.528410473084
+F4,Shifted Rosenbrock,2,No_DampedContraction,6.97443389646
+F4,Shifted Rosenbrock,2,No_PairedProbes,7.08611316524
+F4,Shifted Rosenbrock,3,Full_ELRO,0.872404160293
+F4,Shifted Rosenbrock,3,No_HookeJeeves,76.8231648989
+F4,Shifted Rosenbrock,3,No_ElasticRebound,159.827352023
+F4,Shifted Rosenbrock,3,No_DampedContraction,0.738389257274
+F4,Shifted Rosenbrock,3,No_PairedProbes,0.814182196567
+F4,Shifted Rosenbrock,4,Full_ELRO,1.0017046804
+F4,Shifted Rosenbrock,4,No_HookeJeeves,63.2076955055
+F4,Shifted Rosenbrock,4,No_ElasticRebound,7.17945762274
+F4,Shifted Rosenbrock,4,No_DampedContraction,7.25781848247
+F4,Shifted Rosenbrock,4,No_PairedProbes,0.90146554876
+F4,Shifted Rosenbrock,5,Full_ELRO,5.60437563226
+F4,Shifted Rosenbrock,5,No_HookeJeeves,6.87877624583
+F4,Shifted Rosenbrock,5,No_ElasticRebound,5.3171717105
+F4,Shifted Rosenbrock,5,No_DampedContraction,5.43124311952
+F4,Shifted Rosenbrock,5,No_PairedProbes,5.4814882724
+F4,Shifted Rosenbrock,6,Full_ELRO,7.07772465247
+F4,Shifted Rosenbrock,6,No_HookeJeeves,9.24124742919
+F4,Shifted Rosenbrock,6,No_ElasticRebound,7.28903661895
+F4,Shifted Rosenbrock,6,No_DampedContraction,6.87688859075
+F4,Shifted Rosenbrock,6,No_PairedProbes,7.02886481979
+F4,Shifted Rosenbrock,7,Full_ELRO,7.92550801057
+F4,Shifted Rosenbrock,7,No_HookeJeeves,179.010939129
+F4,Shifted Rosenbrock,7,No_ElasticRebound,6.72085228139
+F4,Shifted Rosenbrock,7,No_DampedContraction,120.362793958
+F4,Shifted Rosenbrock,7,No_PairedProbes,7.93644120494
+F4,Shifted Rosenbrock,8,Full_ELRO,0.160243145194
+F4,Shifted Rosenbrock,8,No_HookeJeeves,0.291650186667
+F4,Shifted Rosenbrock,8,No_ElasticRebound,6.80652919948
+F4,Shifted Rosenbrock,8,No_DampedContraction,0.164213961561
+F4,Shifted Rosenbrock,8,No_PairedProbes,0.153037078861
+F4,Shifted Rosenbrock,9,Full_ELRO,4.0000709896
+F4,Shifted Rosenbrock,9,No_HookeJeeves,4.01646440334
+F4,Shifted Rosenbrock,9,No_ElasticRebound,6.92706208317
+F4,Shifted Rosenbrock,9,No_DampedContraction,3.99997790325
+F4,Shifted Rosenbrock,9,No_PairedProbes,3.99892355622
+F4,Shifted Rosenbrock,10,Full_ELRO,7.13782694988
+F4,Shifted Rosenbrock,10,No_HookeJeeves,7.48621583594
+F4,Shifted Rosenbrock,10,No_ElasticRebound,8.57826920262
+F4,Shifted Rosenbrock,10,No_DampedContraction,7.13630097909
+F4,Shifted Rosenbrock,10,No_PairedProbes,7.11066565798
+F4,Shifted Rosenbrock,11,Full_ELRO,9.55358051146
+F4,Shifted Rosenbrock,11,No_HookeJeeves,9.65470515617
+F4,Shifted Rosenbrock,11,No_ElasticRebound,0.468552115053
+F4,Shifted Rosenbrock,11,No_DampedContraction,9.48239236379
+F4,Shifted Rosenbrock,11,No_PairedProbes,9.49396739557
+F4,Shifted Rosenbrock,12,Full_ELRO,7.92974260562
+F4,Shifted Rosenbrock,12,No_HookeJeeves,7.96121081982
+F4,Shifted Rosenbrock,12,No_ElasticRebound,68.4000378991
+F4,Shifted Rosenbrock,12,No_DampedContraction,7.67585379023
+F4,Shifted Rosenbrock,12,No_PairedProbes,7.88485801266
+F4,Shifted Rosenbrock,13,Full_ELRO,7.15235442526
+F4,Shifted Rosenbrock,13,No_HookeJeeves,8.31873107539
+F4,Shifted Rosenbrock,13,No_ElasticRebound,0.444572300388
+F4,Shifted Rosenbrock,13,No_DampedContraction,6.72429096884
+F4,Shifted Rosenbrock,13,No_PairedProbes,7.06384555243
+F4,Shifted Rosenbrock,14,Full_ELRO,7.26669733655
+F4,Shifted Rosenbrock,14,No_HookeJeeves,9.24326183397
+F4,Shifted Rosenbrock,14,No_ElasticRebound,3.98671584505
+F4,Shifted Rosenbrock,14,No_DampedContraction,6.63581270144
+F4,Shifted Rosenbrock,14,No_PairedProbes,6.8039934467
+F4,Shifted Rosenbrock,15,Full_ELRO,1.50885779974
+F4,Shifted Rosenbrock,15,No_HookeJeeves,3.61798210243
+F4,Shifted Rosenbrock,15,No_ElasticRebound,7.01113798182
+F4,Shifted Rosenbrock,15,No_DampedContraction,1.18902605647
+F4,Shifted Rosenbrock,15,No_PairedProbes,1.32101164217
+F4,Shifted Rosenbrock,16,Full_ELRO,6.88678538034
+F4,Shifted Rosenbrock,16,No_HookeJeeves,9.57317172234
+F4,Shifted Rosenbrock,16,No_ElasticRebound,6.82733108214
+F4,Shifted Rosenbrock,16,No_DampedContraction,6.72695370418
+F4,Shifted Rosenbrock,16,No_PairedProbes,6.7749242052
+F4,Shifted Rosenbrock,17,Full_ELRO,7.35941353727
+F4,Shifted Rosenbrock,17,No_HookeJeeves,9.50504162235
+F4,Shifted Rosenbrock,17,No_ElasticRebound,5.06237603366
+F4,Shifted Rosenbrock,17,No_DampedContraction,6.36705601755
+F4,Shifted Rosenbrock,17,No_PairedProbes,6.99043205431
+F4,Shifted Rosenbrock,18,Full_ELRO,8.30897769404
+F4,Shifted Rosenbrock,18,No_HookeJeeves,14.958906633
+F4,Shifted Rosenbrock,18,No_ElasticRebound,0.0272302709505
+F4,Shifted Rosenbrock,18,No_DampedContraction,8.22813540019
+F4,Shifted Rosenbrock,18,No_PairedProbes,8.28872023363
+F4,Shifted Rosenbrock,19,Full_ELRO,8.23326379257
+F4,Shifted Rosenbrock,19,No_HookeJeeves,89.7276464532
+F4,Shifted Rosenbrock,19,No_ElasticRebound,6.22913714208
+F4,Shifted Rosenbrock,19,No_DampedContraction,8.22284374431
+F4,Shifted Rosenbrock,19,No_PairedProbes,8.20797763544
+F4,Shifted Rosenbrock,20,Full_ELRO,124.268789659
+F4,Shifted Rosenbrock,20,No_HookeJeeves,125.445852798
+F4,Shifted Rosenbrock,20,No_ElasticRebound,6.58061921227
+F4,Shifted Rosenbrock,20,No_DampedContraction,124.099951309
+F4,Shifted Rosenbrock,20,No_PairedProbes,124.139490619
+F4,Shifted Rosenbrock,21,Full_ELRO,6.99179534759
+F4,Shifted Rosenbrock,21,No_HookeJeeves,8.25193147201
+F4,Shifted Rosenbrock,21,No_ElasticRebound,9.35057905492
+F4,Shifted Rosenbrock,21,No_DampedContraction,6.81855119388
+F4,Shifted Rosenbrock,21,No_PairedProbes,7.0755719468
+F4,Shifted Rosenbrock,22,Full_ELRO,8.71803694908
+F4,Shifted Rosenbrock,22,No_HookeJeeves,9.86293336162
+F4,Shifted Rosenbrock,22,No_ElasticRebound,6.43263505622
+F4,Shifted Rosenbrock,22,No_DampedContraction,8.76180052888
+F4,Shifted Rosenbrock,22,No_PairedProbes,8.68467295931
+F4,Shifted Rosenbrock,23,Full_ELRO,4.70266827554
+F4,Shifted Rosenbrock,23,No_HookeJeeves,6.1322527347
+F4,Shifted Rosenbrock,23,No_ElasticRebound,6.44679916676
+F4,Shifted Rosenbrock,23,No_DampedContraction,7.10283664303
+F4,Shifted Rosenbrock,23,No_PairedProbes,4.50736520655
+F4,Shifted Rosenbrock,24,Full_ELRO,6.28843532405
+F4,Shifted Rosenbrock,24,No_HookeJeeves,8.06249619787
+F4,Shifted Rosenbrock,24,No_ElasticRebound,95.4638036949
+F4,Shifted Rosenbrock,24,No_DampedContraction,6.29452678048
+F4,Shifted Rosenbrock,24,No_PairedProbes,6.25376553625
+F4,Shifted Rosenbrock,25,Full_ELRO,5.3082142581
+F4,Shifted Rosenbrock,25,No_HookeJeeves,6.22183953766
+F4,Shifted Rosenbrock,25,No_ElasticRebound,5.51728834233
+F4,Shifted Rosenbrock,25,No_DampedContraction,5.28670641083
+F4,Shifted Rosenbrock,25,No_PairedProbes,5.30279929481
+F4,Shifted Rosenbrock,26,Full_ELRO,4.08416720565
+F4,Shifted Rosenbrock,26,No_HookeJeeves,6.94365936395
+F4,Shifted Rosenbrock,26,No_ElasticRebound,7.0243657341
+F4,Shifted Rosenbrock,26,No_DampedContraction,3.99881617832
+F4,Shifted Rosenbrock,26,No_PairedProbes,4.07325228438
+F4,Shifted Rosenbrock,27,Full_ELRO,7.16797761373
+F4,Shifted Rosenbrock,27,No_HookeJeeves,8.5091884935
+F4,Shifted Rosenbrock,27,No_ElasticRebound,4.4832871237
+F4,Shifted Rosenbrock,27,No_DampedContraction,6.27187489483
+F4,Shifted Rosenbrock,27,No_PairedProbes,6.91579964766
+F4,Shifted Rosenbrock,28,Full_ELRO,9.22733549434
+F4,Shifted Rosenbrock,28,No_HookeJeeves,9.40238773616
+F4,Shifted Rosenbrock,28,No_ElasticRebound,4.90660614984
+F4,Shifted Rosenbrock,28,No_DampedContraction,9.23296319845
+F4,Shifted Rosenbrock,28,No_PairedProbes,9.19158669442
+F4,Shifted Rosenbrock,29,Full_ELRO,3.62160593279
+F4,Shifted Rosenbrock,29,No_HookeJeeves,5.57490132655
+F4,Shifted Rosenbrock,29,No_ElasticRebound,7.0711349047
+F4,Shifted Rosenbrock,29,No_DampedContraction,3.53486153821
+F4,Shifted Rosenbrock,29,No_PairedProbes,4.06292891407
+F4,Shifted Rosenbrock,30,Full_ELRO,7.16786154562
+F4,Shifted Rosenbrock,30,No_HookeJeeves,8.30135033709
+F4,Shifted Rosenbrock,30,No_ElasticRebound,6.83554867112
+F4,Shifted Rosenbrock,30,No_DampedContraction,6.98754588725
+F4,Shifted Rosenbrock,30,No_PairedProbes,6.92407364771
+F5,Shifted Schwefel 1.2,1,Full_ELRO,0.147545393956
+F5,Shifted Schwefel 1.2,1,No_HookeJeeves,1.07989406
+F5,Shifted Schwefel 1.2,1,No_ElasticRebound,0.116726625914
+F5,Shifted Schwefel 1.2,1,No_DampedContraction,0.062979535264
+F5,Shifted Schwefel 1.2,1,No_PairedProbes,0.0643448048436
+F5,Shifted Schwefel 1.2,2,Full_ELRO,0.0764377105734
+F5,Shifted Schwefel 1.2,2,No_HookeJeeves,0.27122264614
+F5,Shifted Schwefel 1.2,2,No_ElasticRebound,0.139486723584
+F5,Shifted Schwefel 1.2,2,No_DampedContraction,0.0162412535186
+F5,Shifted Schwefel 1.2,2,No_PairedProbes,0.0309571666359
+F5,Shifted Schwefel 1.2,3,Full_ELRO,0.028385958578
+F5,Shifted Schwefel 1.2,3,No_HookeJeeves,0.313572868171
+F5,Shifted Schwefel 1.2,3,No_ElasticRebound,0.0902385803953
+F5,Shifted Schwefel 1.2,3,No_DampedContraction,0.020201096971
+F5,Shifted Schwefel 1.2,3,No_PairedProbes,0.0186407705599
+F5,Shifted Schwefel 1.2,4,Full_ELRO,0.00168844474102
+F5,Shifted Schwefel 1.2,4,No_HookeJeeves,0.119481184631
+F5,Shifted Schwefel 1.2,4,No_ElasticRebound,0.179027051928
+F5,Shifted Schwefel 1.2,4,No_DampedContraction,0.00237823086434
+F5,Shifted Schwefel 1.2,4,No_PairedProbes,0.000797980002493
+F5,Shifted Schwefel 1.2,5,Full_ELRO,0.308560127508
+F5,Shifted Schwefel 1.2,5,No_HookeJeeves,2.18846137453
+F5,Shifted Schwefel 1.2,5,No_ElasticRebound,0.0382031945261
+F5,Shifted Schwefel 1.2,5,No_DampedContraction,0.0151151570182
+F5,Shifted Schwefel 1.2,5,No_PairedProbes,0.192141520122
+F5,Shifted Schwefel 1.2,6,Full_ELRO,0.0650607940001
+F5,Shifted Schwefel 1.2,6,No_HookeJeeves,0.29752097051
+F5,Shifted Schwefel 1.2,6,No_ElasticRebound,0.0365465556409
+F5,Shifted Schwefel 1.2,6,No_DampedContraction,0.0148228952483
+F5,Shifted Schwefel 1.2,6,No_PairedProbes,0.0238523113244
+F5,Shifted Schwefel 1.2,7,Full_ELRO,0.0309768171508
+F5,Shifted Schwefel 1.2,7,No_HookeJeeves,0.407216460231
+F5,Shifted Schwefel 1.2,7,No_ElasticRebound,0.415795412806
+F5,Shifted Schwefel 1.2,7,No_DampedContraction,0.526084350273
+F5,Shifted Schwefel 1.2,7,No_PairedProbes,0.0100070751718
+F5,Shifted Schwefel 1.2,8,Full_ELRO,0.0621408678955
+F5,Shifted Schwefel 1.2,8,No_HookeJeeves,0.48470665768
+F5,Shifted Schwefel 1.2,8,No_ElasticRebound,0.049928298289
+F5,Shifted Schwefel 1.2,8,No_DampedContraction,0.00501726020398
+F5,Shifted Schwefel 1.2,8,No_PairedProbes,0.0486362138253
+F5,Shifted Schwefel 1.2,9,Full_ELRO,0.0973061089133
+F5,Shifted Schwefel 1.2,9,No_HookeJeeves,0.451343377711
+F5,Shifted Schwefel 1.2,9,No_ElasticRebound,0.0437419693093
+F5,Shifted Schwefel 1.2,9,No_DampedContraction,0.0287397528623
+F5,Shifted Schwefel 1.2,9,No_PairedProbes,0.0177833457579
+F5,Shifted Schwefel 1.2,10,Full_ELRO,0.0323773498993
+F5,Shifted Schwefel 1.2,10,No_HookeJeeves,0.301798039953
+F5,Shifted Schwefel 1.2,10,No_ElasticRebound,0.356341311
+F5,Shifted Schwefel 1.2,10,No_DampedContraction,0.00262466810553
+F5,Shifted Schwefel 1.2,10,No_PairedProbes,0.0114614190504
+F5,Shifted Schwefel 1.2,11,Full_ELRO,0.0755842583833
+F5,Shifted Schwefel 1.2,11,No_HookeJeeves,1.63156210703
+F5,Shifted Schwefel 1.2,11,No_ElasticRebound,0.105983364867
+F5,Shifted Schwefel 1.2,11,No_DampedContraction,0.0127946653908
+F5,Shifted Schwefel 1.2,11,No_PairedProbes,0.0413364251993
+F5,Shifted Schwefel 1.2,12,Full_ELRO,0.00316769131544
+F5,Shifted Schwefel 1.2,12,No_HookeJeeves,0.120988813953
+F5,Shifted Schwefel 1.2,12,No_ElasticRebound,0.185327918178
+F5,Shifted Schwefel 1.2,12,No_DampedContraction,0.00126378960072
+F5,Shifted Schwefel 1.2,12,No_PairedProbes,0.00126537507457
+F5,Shifted Schwefel 1.2,13,Full_ELRO,0.00937624237089
+F5,Shifted Schwefel 1.2,13,No_HookeJeeves,0.391592053026
+F5,Shifted Schwefel 1.2,13,No_ElasticRebound,0.736988253641
+F5,Shifted Schwefel 1.2,13,No_DampedContraction,0.00803720958624
+F5,Shifted Schwefel 1.2,13,No_PairedProbes,0.00476689574491
+F5,Shifted Schwefel 1.2,14,Full_ELRO,0.00464425945235
+F5,Shifted Schwefel 1.2,14,No_HookeJeeves,0.1874888405
+F5,Shifted Schwefel 1.2,14,No_ElasticRebound,0.033763391987
+F5,Shifted Schwefel 1.2,14,No_DampedContraction,0.0425381616032
+F5,Shifted Schwefel 1.2,14,No_PairedProbes,0.00270721672856
+F5,Shifted Schwefel 1.2,15,Full_ELRO,0.0534940072273
+F5,Shifted Schwefel 1.2,15,No_HookeJeeves,0.617166324517
+F5,Shifted Schwefel 1.2,15,No_ElasticRebound,0.0690030723575
+F5,Shifted Schwefel 1.2,15,No_DampedContraction,0.00814161269119
+F5,Shifted Schwefel 1.2,15,No_PairedProbes,0.0410761871105
+F5,Shifted Schwefel 1.2,16,Full_ELRO,0.0144393950513
+F5,Shifted Schwefel 1.2,16,No_HookeJeeves,0.254912883751
+F5,Shifted Schwefel 1.2,16,No_ElasticRebound,0.0961430757363
+F5,Shifted Schwefel 1.2,16,No_DampedContraction,0.0104557152749
+F5,Shifted Schwefel 1.2,16,No_PairedProbes,0.00971173591817
+F5,Shifted Schwefel 1.2,17,Full_ELRO,1.39743248223
+F5,Shifted Schwefel 1.2,17,No_HookeJeeves,1.95295264692
+F5,Shifted Schwefel 1.2,17,No_ElasticRebound,0.01309604591
+F5,Shifted Schwefel 1.2,17,No_DampedContraction,0.346407258968
+F5,Shifted Schwefel 1.2,17,No_PairedProbes,0.410150802384
+F5,Shifted Schwefel 1.2,18,Full_ELRO,0.0225614756448
+F5,Shifted Schwefel 1.2,18,No_HookeJeeves,0.235031435504
+F5,Shifted Schwefel 1.2,18,No_ElasticRebound,0.0514248275974
+F5,Shifted Schwefel 1.2,18,No_DampedContraction,0.00663575517809
+F5,Shifted Schwefel 1.2,18,No_PairedProbes,0.00600919031374
+F5,Shifted Schwefel 1.2,19,Full_ELRO,0.0443310381811
+F5,Shifted Schwefel 1.2,19,No_HookeJeeves,0.533271392739
+F5,Shifted Schwefel 1.2,19,No_ElasticRebound,0.00343053859187
+F5,Shifted Schwefel 1.2,19,No_DampedContraction,0.0200118206944
+F5,Shifted Schwefel 1.2,19,No_PairedProbes,0.0198332921585
+F5,Shifted Schwefel 1.2,20,Full_ELRO,0.684097373042
+F5,Shifted Schwefel 1.2,20,No_HookeJeeves,0.931173132009
+F5,Shifted Schwefel 1.2,20,No_ElasticRebound,0.115970136926
+F5,Shifted Schwefel 1.2,20,No_DampedContraction,0.161934291754
+F5,Shifted Schwefel 1.2,20,No_PairedProbes,0.314613780646
+F5,Shifted Schwefel 1.2,21,Full_ELRO,0.0166627172211
+F5,Shifted Schwefel 1.2,21,No_HookeJeeves,0.450542768519
+F5,Shifted Schwefel 1.2,21,No_ElasticRebound,0.0284681358892
+F5,Shifted Schwefel 1.2,21,No_DampedContraction,0.0126598360656
+F5,Shifted Schwefel 1.2,21,No_PairedProbes,0.00540688228484
+F5,Shifted Schwefel 1.2,22,Full_ELRO,0.332637206284
+F5,Shifted Schwefel 1.2,22,No_HookeJeeves,0.832419586249
+F5,Shifted Schwefel 1.2,22,No_ElasticRebound,0.011333740057
+F5,Shifted Schwefel 1.2,22,No_DampedContraction,0.0464097273628
+F5,Shifted Schwefel 1.2,22,No_PairedProbes,0.104891905602
+F5,Shifted Schwefel 1.2,23,Full_ELRO,0.000872155486249
+F5,Shifted Schwefel 1.2,23,No_HookeJeeves,0.0553131105795
+F5,Shifted Schwefel 1.2,23,No_ElasticRebound,0.0677083316
+F5,Shifted Schwefel 1.2,23,No_DampedContraction,0.00124483844032
+F5,Shifted Schwefel 1.2,23,No_PairedProbes,0.000394526028081
+F5,Shifted Schwefel 1.2,24,Full_ELRO,0.02694739615
+F5,Shifted Schwefel 1.2,24,No_HookeJeeves,0.692839591554
+F5,Shifted Schwefel 1.2,24,No_ElasticRebound,0.127119657742
+F5,Shifted Schwefel 1.2,24,No_DampedContraction,0.023210048887
+F5,Shifted Schwefel 1.2,24,No_PairedProbes,0.0112690936547
+F5,Shifted Schwefel 1.2,25,Full_ELRO,0.0531743176035
+F5,Shifted Schwefel 1.2,25,No_HookeJeeves,0.684594813204
+F5,Shifted Schwefel 1.2,25,No_ElasticRebound,0.289526392335
+F5,Shifted Schwefel 1.2,25,No_DampedContraction,0.110721438943
+F5,Shifted Schwefel 1.2,25,No_PairedProbes,0.0994885695821
+F5,Shifted Schwefel 1.2,26,Full_ELRO,0.0330005833158
+F5,Shifted Schwefel 1.2,26,No_HookeJeeves,0.396842691993
+F5,Shifted Schwefel 1.2,26,No_ElasticRebound,0.532318370383
+F5,Shifted Schwefel 1.2,26,No_DampedContraction,0.011475340033
+F5,Shifted Schwefel 1.2,26,No_PairedProbes,0.00820011259166
+F5,Shifted Schwefel 1.2,27,Full_ELRO,0.00307472184585
+F5,Shifted Schwefel 1.2,27,No_HookeJeeves,0.157849236296
+F5,Shifted Schwefel 1.2,27,No_ElasticRebound,0.0421433233089
+F5,Shifted Schwefel 1.2,27,No_DampedContraction,0.00122059771411
+F5,Shifted Schwefel 1.2,27,No_PairedProbes,0.00618632751617
+F5,Shifted Schwefel 1.2,28,Full_ELRO,0.209167762995
+F5,Shifted Schwefel 1.2,28,No_HookeJeeves,0.540910642123
+F5,Shifted Schwefel 1.2,28,No_ElasticRebound,0.220435717431
+F5,Shifted Schwefel 1.2,28,No_DampedContraction,0.285648492599
+F5,Shifted Schwefel 1.2,28,No_PairedProbes,0.117824635073
+F5,Shifted Schwefel 1.2,29,Full_ELRO,0.00837965955024
+F5,Shifted Schwefel 1.2,29,No_HookeJeeves,0.792257639575
+F5,Shifted Schwefel 1.2,29,No_ElasticRebound,0.0037367769983
+F5,Shifted Schwefel 1.2,29,No_DampedContraction,0.0979502098555
+F5,Shifted Schwefel 1.2,29,No_PairedProbes,0.00163416351572
+F5,Shifted Schwefel 1.2,30,Full_ELRO,0.023480461638
+F5,Shifted Schwefel 1.2,30,No_HookeJeeves,0.176854053106
+F5,Shifted Schwefel 1.2,30,No_ElasticRebound,0.147123377644
+F5,Shifted Schwefel 1.2,30,No_DampedContraction,0.00787588086767
+F5,Shifted Schwefel 1.2,30,No_PairedProbes,0.00765426359428
+F6,Shifted Zakharov,1,Full_ELRO,0.00124918736998
+F6,Shifted Zakharov,1,No_HookeJeeves,0.00207796846607
+F6,Shifted Zakharov,1,No_ElasticRebound,0.00173462233124
+F6,Shifted Zakharov,1,No_DampedContraction,0.00122952468646
+F6,Shifted Zakharov,1,No_PairedProbes,0.00138180805452
+F6,Shifted Zakharov,2,Full_ELRO,0.000141222766475
+F6,Shifted Zakharov,2,No_HookeJeeves,0.000871669436612
+F6,Shifted Zakharov,2,No_ElasticRebound,0.000153282224456
+F6,Shifted Zakharov,2,No_DampedContraction,4.53704272081e-06
+F6,Shifted Zakharov,2,No_PairedProbes,0.000119152659801
+F6,Shifted Zakharov,3,Full_ELRO,3.13836426598e-05
+F6,Shifted Zakharov,3,No_HookeJeeves,0.00108361413122
+F6,Shifted Zakharov,3,No_ElasticRebound,0.00813111958372
+F6,Shifted Zakharov,3,No_DampedContraction,2.10435176128e-06
+F6,Shifted Zakharov,3,No_PairedProbes,2.57758430042e-05
+F6,Shifted Zakharov,4,Full_ELRO,0.000106428343648
+F6,Shifted Zakharov,4,No_HookeJeeves,0.000760469789252
+F6,Shifted Zakharov,4,No_ElasticRebound,8.27897353755e-05
+F6,Shifted Zakharov,4,No_DampedContraction,0.000110863644168
+F6,Shifted Zakharov,4,No_PairedProbes,4.76300920348e-05
+F6,Shifted Zakharov,5,Full_ELRO,0.000139331157803
+F6,Shifted Zakharov,5,No_HookeJeeves,0.00144813424001
+F6,Shifted Zakharov,5,No_ElasticRebound,0.00128048712675
+F6,Shifted Zakharov,5,No_DampedContraction,8.9251721489e-05
+F6,Shifted Zakharov,5,No_PairedProbes,6.55044745491e-05
+F6,Shifted Zakharov,6,Full_ELRO,0.00170205843839
+F6,Shifted Zakharov,6,No_HookeJeeves,0.0031020774052
+F6,Shifted Zakharov,6,No_ElasticRebound,0.0349541140613
+F6,Shifted Zakharov,6,No_DampedContraction,0.000102337369749
+F6,Shifted Zakharov,6,No_PairedProbes,0.00136436894801
+F6,Shifted Zakharov,7,Full_ELRO,0.000479106405186
+F6,Shifted Zakharov,7,No_HookeJeeves,0.00191415954206
+F6,Shifted Zakharov,7,No_ElasticRebound,0.000417148880104
+F6,Shifted Zakharov,7,No_DampedContraction,0.000245560692409
+F6,Shifted Zakharov,7,No_PairedProbes,0.000234460818498
+F6,Shifted Zakharov,8,Full_ELRO,0.000408050740444
+F6,Shifted Zakharov,8,No_HookeJeeves,0.0023616362708
+F6,Shifted Zakharov,8,No_ElasticRebound,7.0679525713e-05
+F6,Shifted Zakharov,8,No_DampedContraction,2.03018796583e-06
+F6,Shifted Zakharov,8,No_PairedProbes,0.000243619794129
+F6,Shifted Zakharov,9,Full_ELRO,0.00671463923893
+F6,Shifted Zakharov,9,No_HookeJeeves,0.0063618693052
+F6,Shifted Zakharov,9,No_ElasticRebound,0.000767755122378
+F6,Shifted Zakharov,9,No_DampedContraction,0.00077730845214
+F6,Shifted Zakharov,9,No_PairedProbes,0.0040774925996
+F6,Shifted Zakharov,10,Full_ELRO,0.00261725218753
+F6,Shifted Zakharov,10,No_HookeJeeves,0.00498156296079
+F6,Shifted Zakharov,10,No_ElasticRebound,0.000216630950589
+F6,Shifted Zakharov,10,No_DampedContraction,0.000331377769454
+F6,Shifted Zakharov,10,No_PairedProbes,0.000936015589504
+F6,Shifted Zakharov,11,Full_ELRO,0.00272531994659
+F6,Shifted Zakharov,11,No_HookeJeeves,0.00310529664745
+F6,Shifted Zakharov,11,No_ElasticRebound,0.00348646624614
+F6,Shifted Zakharov,11,No_DampedContraction,0.00492201334458
+F6,Shifted Zakharov,11,No_PairedProbes,0.00291070891839
+F6,Shifted Zakharov,12,Full_ELRO,0.00118406367877
+F6,Shifted Zakharov,12,No_HookeJeeves,0.00916278759044
+F6,Shifted Zakharov,12,No_ElasticRebound,0.0137339256145
+F6,Shifted Zakharov,12,No_DampedContraction,0.000301480117463
+F6,Shifted Zakharov,12,No_PairedProbes,0.00367953110707
+F6,Shifted Zakharov,13,Full_ELRO,0.00157709172282
+F6,Shifted Zakharov,13,No_HookeJeeves,0.00238928162862
+F6,Shifted Zakharov,13,No_ElasticRebound,0.00776754036172
+F6,Shifted Zakharov,13,No_DampedContraction,0.0027616574164
+F6,Shifted Zakharov,13,No_PairedProbes,0.000661354191808
+F6,Shifted Zakharov,14,Full_ELRO,4.64428606179e-05
+F6,Shifted Zakharov,14,No_HookeJeeves,0.00258784095074
+F6,Shifted Zakharov,14,No_ElasticRebound,0.00239285155494
+F6,Shifted Zakharov,14,No_DampedContraction,5.61766913515e-06
+F6,Shifted Zakharov,14,No_PairedProbes,2.78877116846e-06
+F6,Shifted Zakharov,15,Full_ELRO,0.000642707804808
+F6,Shifted Zakharov,15,No_HookeJeeves,0.00329777552544
+F6,Shifted Zakharov,15,No_ElasticRebound,0.000514337206587
+F6,Shifted Zakharov,15,No_DampedContraction,0.000561527467358
+F6,Shifted Zakharov,15,No_PairedProbes,0.0012107764006
+F6,Shifted Zakharov,16,Full_ELRO,0.000107394367916
+F6,Shifted Zakharov,16,No_HookeJeeves,0.0023031641659
+F6,Shifted Zakharov,16,No_ElasticRebound,0.00221978590401
+F6,Shifted Zakharov,16,No_DampedContraction,9.66356984383e-05
+F6,Shifted Zakharov,16,No_PairedProbes,9.63912698624e-05
+F6,Shifted Zakharov,17,Full_ELRO,2.86978311217e-05
+F6,Shifted Zakharov,17,No_HookeJeeves,0.0015963776919
+F6,Shifted Zakharov,17,No_ElasticRebound,0.000637381885907
+F6,Shifted Zakharov,17,No_DampedContraction,5.10875920401e-06
+F6,Shifted Zakharov,17,No_PairedProbes,1.59246572487e-05
+F6,Shifted Zakharov,18,Full_ELRO,0.00674950059251
+F6,Shifted Zakharov,18,No_HookeJeeves,0.0186698092863
+F6,Shifted Zakharov,18,No_ElasticRebound,0.00106177536619
+F6,Shifted Zakharov,18,No_DampedContraction,0.00230663398954
+F6,Shifted Zakharov,18,No_PairedProbes,0.00360316460238
+F6,Shifted Zakharov,19,Full_ELRO,0.000463772027824
+F6,Shifted Zakharov,19,No_HookeJeeves,0.00360258996209
+F6,Shifted Zakharov,19,No_ElasticRebound,0.00206394539408
+F6,Shifted Zakharov,19,No_DampedContraction,6.14947028738e-05
+F6,Shifted Zakharov,19,No_PairedProbes,0.000106367305166
+F6,Shifted Zakharov,20,Full_ELRO,3.70784363541e-05
+F6,Shifted Zakharov,20,No_HookeJeeves,0.00157951407955
+F6,Shifted Zakharov,20,No_ElasticRebound,0.00137613463319
+F6,Shifted Zakharov,20,No_DampedContraction,0.000234339446291
+F6,Shifted Zakharov,20,No_PairedProbes,2.63959227265e-06
+F6,Shifted Zakharov,21,Full_ELRO,0.00287554639833
+F6,Shifted Zakharov,21,No_HookeJeeves,0.0179234049939
+F6,Shifted Zakharov,21,No_ElasticRebound,0.00147350550208
+F6,Shifted Zakharov,21,No_DampedContraction,0.000761542885753
+F6,Shifted Zakharov,21,No_PairedProbes,0.00204234108607
+F6,Shifted Zakharov,22,Full_ELRO,0.00159384679655
+F6,Shifted Zakharov,22,No_HookeJeeves,0.00237949371274
+F6,Shifted Zakharov,22,No_ElasticRebound,0.000552363465373
+F6,Shifted Zakharov,22,No_DampedContraction,0.00111873807611
+F6,Shifted Zakharov,22,No_PairedProbes,0.00102904840691
+F6,Shifted Zakharov,23,Full_ELRO,0.000348683678209
+F6,Shifted Zakharov,23,No_HookeJeeves,0.00502983943527
+F6,Shifted Zakharov,23,No_ElasticRebound,0.000381953587326
+F6,Shifted Zakharov,23,No_DampedContraction,9.46242131876e-05
+F6,Shifted Zakharov,23,No_PairedProbes,0.000987486256964
+F6,Shifted Zakharov,24,Full_ELRO,5.25716774966e-05
+F6,Shifted Zakharov,24,No_HookeJeeves,0.00134695448447
+F6,Shifted Zakharov,24,No_ElasticRebound,4.09474632495e-06
+F6,Shifted Zakharov,24,No_DampedContraction,7.54706235001e-06
+F6,Shifted Zakharov,24,No_PairedProbes,3.78156096894e-05
+F6,Shifted Zakharov,25,Full_ELRO,9.83653551677e-05
+F6,Shifted Zakharov,25,No_HookeJeeves,0.00482051182875
+F6,Shifted Zakharov,25,No_ElasticRebound,0.00349641548915
+F6,Shifted Zakharov,25,No_DampedContraction,0.000336241467853
+F6,Shifted Zakharov,25,No_PairedProbes,3.72326027495e-05
+F6,Shifted Zakharov,26,Full_ELRO,3.63926513562e-05
+F6,Shifted Zakharov,26,No_HookeJeeves,0.00242680518441
+F6,Shifted Zakharov,26,No_ElasticRebound,0.000357257202488
+F6,Shifted Zakharov,26,No_DampedContraction,0.000197237504555
+F6,Shifted Zakharov,26,No_PairedProbes,3.80770622974e-05
+F6,Shifted Zakharov,27,Full_ELRO,0.00185067352738
+F6,Shifted Zakharov,27,No_HookeJeeves,0.00364177317545
+F6,Shifted Zakharov,27,No_ElasticRebound,0.00120619898109
+F6,Shifted Zakharov,27,No_DampedContraction,0.00136580396223
+F6,Shifted Zakharov,27,No_PairedProbes,0.000420384124645
+F6,Shifted Zakharov,28,Full_ELRO,0.000372854687478
+F6,Shifted Zakharov,28,No_HookeJeeves,0.00123876569446
+F6,Shifted Zakharov,28,No_ElasticRebound,0.0012556919297
+F6,Shifted Zakharov,28,No_DampedContraction,0.00135154573018
+F6,Shifted Zakharov,28,No_PairedProbes,0.000320329771964
+F6,Shifted Zakharov,29,Full_ELRO,0.00134806112824
+F6,Shifted Zakharov,29,No_HookeJeeves,0.00212560532159
+F6,Shifted Zakharov,29,No_ElasticRebound,0.00176657996579
+F6,Shifted Zakharov,29,No_DampedContraction,0.000667017527325
+F6,Shifted Zakharov,29,No_PairedProbes,0.000499251517845
+F6,Shifted Zakharov,30,Full_ELRO,0.00017073419222
+F6,Shifted Zakharov,30,No_HookeJeeves,0.00160341981481
+F6,Shifted Zakharov,30,No_ElasticRebound,0.00956206865778
+F6,Shifted Zakharov,30,No_DampedContraction,0.000742216546655
+F6,Shifted Zakharov,30,No_PairedProbes,7.86604901967e-05
+F7,Shifted Rastrigin,1,Full_ELRO,35.4743115144
+F7,Shifted Rastrigin,1,No_HookeJeeves,35.4743175465
+F7,Shifted Rastrigin,1,No_ElasticRebound,15.9193318194
+F7,Shifted Rastrigin,1,No_DampedContraction,35.4743101689
+F7,Shifted Rastrigin,1,No_PairedProbes,35.4743115144
+F7,Shifted Rastrigin,2,Full_ELRO,15.9193113271
+F7,Shifted Rastrigin,2,No_HookeJeeves,15.9193268825
+F7,Shifted Rastrigin,2,No_ElasticRebound,15.6152422508
+F7,Shifted Rastrigin,2,No_DampedContraction,15.9193110518
+F7,Shifted Rastrigin,2,No_PairedProbes,15.9193115114
+F7,Shifted Rastrigin,3,Full_ELRO,46.7628858558
+F7,Shifted Rastrigin,3,No_HookeJeeves,46.762945598
+F7,Shifted Rastrigin,3,No_ElasticRebound,16.6102018087
+F7,Shifted Rastrigin,3,No_DampedContraction,46.7628855187
+F7,Shifted Rastrigin,3,No_PairedProbes,46.7628858558
+F7,Shifted Rastrigin,4,Full_ELRO,28.853763898
+F7,Shifted Rastrigin,4,No_HookeJeeves,28.8537867592
+F7,Shifted Rastrigin,4,No_ElasticRebound,48.4229975073
+F7,Shifted Rastrigin,4,No_DampedContraction,28.853762344
+F7,Shifted Rastrigin,4,No_PairedProbes,28.853763898
+F7,Shifted Rastrigin,5,Full_ELRO,37.8083655655
+F7,Shifted Rastrigin,5,No_HookeJeeves,37.8083833765
+F7,Shifted Rastrigin,5,No_ElasticRebound,8.95462874006
+F7,Shifted Rastrigin,5,No_DampedContraction,37.8083645752
+F7,Shifted Rastrigin,5,No_PairedProbes,37.8083655655
+F7,Shifted Rastrigin,6,Full_ELRO,29.8487169517
+F7,Shifted Rastrigin,6,No_HookeJeeves,29.8487178443
+F7,Shifted Rastrigin,6,No_ElasticRebound,31.4945019975
+F7,Shifted Rastrigin,6,No_DampedContraction,29.8487162613
+F7,Shifted Rastrigin,6,No_PairedProbes,29.8487169517
+F7,Shifted Rastrigin,7,Full_ELRO,14.9243727122
+F7,Shifted Rastrigin,7,No_HookeJeeves,14.924485108
+F7,Shifted Rastrigin,7,No_ElasticRebound,13.9294130673
+F7,Shifted Rastrigin,7,No_DampedContraction,14.9243738308
+F7,Shifted Rastrigin,7,No_PairedProbes,14.9243725968
+F7,Shifted Rastrigin,8,Full_ELRO,34.8234321493
+F7,Shifted Rastrigin,8,No_HookeJeeves,34.8248618534
+F7,Shifted Rastrigin,8,No_ElasticRebound,29.8487034429
+F7,Shifted Rastrigin,8,No_DampedContraction,34.823432661
+F7,Shifted Rastrigin,8,No_PairedProbes,34.8234320632
+F7,Shifted Rastrigin,9,Full_ELRO,34.5194238318
+F7,Shifted Rastrigin,9,No_HookeJeeves,34.5194238318
+F7,Shifted Rastrigin,9,No_ElasticRebound,34.6216228465
+F7,Shifted Rastrigin,9,No_DampedContraction,34.5194225824
+F7,Shifted Rastrigin,9,No_PairedProbes,34.5194238318
+F7,Shifted Rastrigin,10,Full_ELRO,47.7578602404
+F7,Shifted Rastrigin,10,No_HookeJeeves,47.7578798708
+F7,Shifted Rastrigin,10,No_ElasticRebound,18.9042040999
+F7,Shifted Rastrigin,10,No_DampedContraction,47.7578585739
+F7,Shifted Rastrigin,10,No_PairedProbes,47.7578602404
+F7,Shifted Rastrigin,11,Full_ELRO,19.8991631064
+F7,Shifted Rastrigin,11,No_HookeJeeves,19.8992070236
+F7,Shifted Rastrigin,11,No_ElasticRebound,15.9193318127
+F7,Shifted Rastrigin,11,No_DampedContraction,19.8991617992
+F7,Shifted Rastrigin,11,No_PairedProbes,19.8991631064
+F7,Shifted Rastrigin,12,Full_ELRO,10.9445412486
+F7,Shifted Rastrigin,12,No_HookeJeeves,10.9445835236
+F7,Shifted Rastrigin,12,No_ElasticRebound,39.5963513921
+F7,Shifted Rastrigin,12,No_DampedContraction,10.9445409497
+F7,Shifted Rastrigin,12,No_PairedProbes,10.9445412486
+F7,Shifted Rastrigin,13,Full_ELRO,23.8789794493
+F7,Shifted Rastrigin,13,No_HookeJeeves,23.878991784
+F7,Shifted Rastrigin,13,No_ElasticRebound,20.8941020276
+F7,Shifted Rastrigin,13,No_DampedContraction,23.8789771569
+F7,Shifted Rastrigin,13,No_PairedProbes,23.8789794493
+F7,Shifted Rastrigin,14,Full_ELRO,28.8537423674
+F7,Shifted Rastrigin,14,No_HookeJeeves,28.8537423674
+F7,Shifted Rastrigin,14,No_ElasticRebound,40.5913506497
+F7,Shifted Rastrigin,14,No_DampedContraction,28.8537420408
+F7,Shifted Rastrigin,14,No_PairedProbes,28.8537423674
+F7,Shifted Rastrigin,15,Full_ELRO,46.7627629339
+F7,Shifted Rastrigin,15,No_HookeJeeves,46.7627698229
+F7,Shifted Rastrigin,15,No_ElasticRebound,27.8588057728
+F7,Shifted Rastrigin,15,No_DampedContraction,46.7627618074
+F7,Shifted Rastrigin,15,No_PairedProbes,46.7627629339
+F7,Shifted Rastrigin,16,Full_ELRO,38.459183966
+F7,Shifted Rastrigin,16,No_HookeJeeves,38.4614360606
+F7,Shifted Rastrigin,16,No_ElasticRebound,19.8991432538
+F7,Shifted Rastrigin,16,No_DampedContraction,38.459184403
+F7,Shifted Rastrigin,16,No_PairedProbes,38.4591840471
+F7,Shifted Rastrigin,17,Full_ELRO,43.7780484617
+F7,Shifted Rastrigin,17,No_HookeJeeves,43.7780824672
+F7,Shifted Rastrigin,17,No_ElasticRebound,33.4844146395
+F7,Shifted Rastrigin,17,No_DampedContraction,43.7780474721
+F7,Shifted Rastrigin,17,No_PairedProbes,43.7780484617
+F7,Shifted Rastrigin,18,Full_ELRO,17.9092456127
+F7,Shifted Rastrigin,18,No_HookeJeeves,17.9096041908
+F7,Shifted Rastrigin,18,No_ElasticRebound,17.9092303132
+F7,Shifted Rastrigin,18,No_DampedContraction,17.9092441247
+F7,Shifted Rastrigin,18,No_PairedProbes,17.9092453469
+F7,Shifted Rastrigin,19,Full_ELRO,22.8840158988
+F7,Shifted Rastrigin,19,No_HookeJeeves,22.8841045464
+F7,Shifted Rastrigin,19,No_ElasticRebound,22.8839528503
+F7,Shifted Rastrigin,19,No_DampedContraction,22.884013377
+F7,Shifted Rastrigin,19,No_PairedProbes,22.8840155519
+F7,Shifted Rastrigin,20,Full_ELRO,16.9142702011
+F7,Shifted Rastrigin,20,No_HookeJeeves,16.9329011539
+F7,Shifted Rastrigin,20,No_ElasticRebound,15.9193318897
+F7,Shifted Rastrigin,20,No_DampedContraction,16.914271775
+F7,Shifted Rastrigin,20,No_PairedProbes,16.9142706748
+F7,Shifted Rastrigin,21,Full_ELRO,39.1500739575
+F7,Shifted Rastrigin,21,No_HookeJeeves,39.1501376646
+F7,Shifted Rastrigin,21,No_ElasticRebound,28.8537645641
+F7,Shifted Rastrigin,21,No_DampedContraction,39.1500729618
+F7,Shifted Rastrigin,21,No_PairedProbes,39.1500746526
+F7,Shifted Rastrigin,22,Full_ELRO,51.7375090353
+F7,Shifted Rastrigin,22,No_HookeJeeves,51.7376667669
+F7,Shifted Rastrigin,22,No_ElasticRebound,34.8235090631
+F7,Shifted Rastrigin,22,No_DampedContraction,51.7375082973
+F7,Shifted Rastrigin,22,No_PairedProbes,51.7375093599
+F7,Shifted Rastrigin,23,Full_ELRO,25.868831209
+F7,Shifted Rastrigin,23,No_HookeJeeves,25.8688737085
+F7,Shifted Rastrigin,23,No_ElasticRebound,21.8890613353
+F7,Shifted Rastrigin,23,No_DampedContraction,25.8688296074
+F7,Shifted Rastrigin,23,No_PairedProbes,25.8688313374
+F7,Shifted Rastrigin,24,Full_ELRO,21.544940389
+F7,Shifted Rastrigin,24,No_HookeJeeves,21.546053912
+F7,Shifted Rastrigin,24,No_ElasticRebound,31.6367493722
+F7,Shifted Rastrigin,24,No_DampedContraction,21.544940182
+F7,Shifted Rastrigin,24,No_PairedProbes,21.5449407023
+F7,Shifted Rastrigin,25,Full_ELRO,31.4945009255
+F7,Shifted Rastrigin,25,No_HookeJeeves,31.4945156076
+F7,Shifted Rastrigin,25,No_ElasticRebound,10.9445417962
+F7,Shifted Rastrigin,25,No_DampedContraction,31.4944995642
+F7,Shifted Rastrigin,25,No_PairedProbes,31.4945008972
+F7,Shifted Rastrigin,26,Full_ELRO,42.7830890624
+F7,Shifted Rastrigin,26,No_HookeJeeves,42.7830975641
+F7,Shifted Rastrigin,26,No_ElasticRebound,33.8285353069
+F7,Shifted Rastrigin,26,No_DampedContraction,42.7830887104
+F7,Shifted Rastrigin,26,No_PairedProbes,42.7830890624
+F7,Shifted Rastrigin,27,Full_ELRO,19.8991633648
+F7,Shifted Rastrigin,27,No_HookeJeeves,19.8991952922
+F7,Shifted Rastrigin,27,No_ElasticRebound,10.9445467483
+F7,Shifted Rastrigin,27,No_DampedContraction,19.8991617754
+F7,Shifted Rastrigin,27,No_PairedProbes,19.8991633648
+F7,Shifted Rastrigin,28,Full_ELRO,55.3732644023
+F7,Shifted Rastrigin,28,No_HookeJeeves,55.3732733715
+F7,Shifted Rastrigin,28,No_ElasticRebound,15.9193169421
+F7,Shifted Rastrigin,28,No_DampedContraction,55.3732629962
+F7,Shifted Rastrigin,28,No_PairedProbes,55.3732644023
+F7,Shifted Rastrigin,29,Full_ELRO,36.8133460194
+F7,Shifted Rastrigin,29,No_HookeJeeves,36.813368449
+F7,Shifted Rastrigin,29,No_ElasticRebound,32.8335547642
+F7,Shifted Rastrigin,29,No_DampedContraction,36.8133442424
+F7,Shifted Rastrigin,29,No_PairedProbes,36.8133462365
+F7,Shifted Rastrigin,30,Full_ELRO,16.91428955
+F7,Shifted Rastrigin,30,No_HookeJeeves,16.91428955
+F7,Shifted Rastrigin,30,No_ElasticRebound,16.9142914608
+F7,Shifted Rastrigin,30,No_DampedContraction,16.9142888965
+F7,Shifted Rastrigin,30,No_PairedProbes,16.91428955
+F8,Shifted Ackley,1,Full_ELRO,2.81435243198
+F8,Shifted Ackley,1,No_HookeJeeves,4.17393853391
+F8,Shifted Ackley,1,No_ElasticRebound,0.000776829561169
+F8,Shifted Ackley,1,No_DampedContraction,2.81435217678
+F8,Shifted Ackley,1,No_PairedProbes,2.81435218722
+F8,Shifted Ackley,2,Full_ELRO,2.31685084902
+F8,Shifted Ackley,2,No_HookeJeeves,2.31689169883
+F8,Shifted Ackley,2,No_ElasticRebound,0.000574687301242
+F8,Shifted Ackley,2,No_DampedContraction,2.31684995786
+F8,Shifted Ackley,2,No_PairedProbes,2.31685054448
+F8,Shifted Ackley,3,Full_ELRO,2.31685152825
+F8,Shifted Ackley,3,No_HookeJeeves,2.31687422615
+F8,Shifted Ackley,3,No_ElasticRebound,2.31685349026
+F8,Shifted Ackley,3,No_DampedContraction,2.31685080112
+F8,Shifted Ackley,3,No_PairedProbes,2.31685152825
+F8,Shifted Ackley,4,Full_ELRO,2.31685059174
+F8,Shifted Ackley,4,No_HookeJeeves,3.40544719272
+F8,Shifted Ackley,4,No_ElasticRebound,2.31685117958
+F8,Shifted Ackley,4,No_DampedContraction,2.31685043239
+F8,Shifted Ackley,4,No_PairedProbes,2.57993052638
+F8,Shifted Ackley,5,Full_ELRO,0.000727527463429
+F8,Shifted Ackley,5,No_HookeJeeves,2.0133193993
+F8,Shifted Ackley,5,No_ElasticRebound,0.000776279067641
+F8,Shifted Ackley,5,No_DampedContraction,0.000661467654205
+F8,Shifted Ackley,5,No_PairedProbes,0.000746067590665
+F8,Shifted Ackley,6,Full_ELRO,0.000754519855331
+F8,Shifted Ackley,6,No_HookeJeeves,2.63146842562
+F8,Shifted Ackley,6,No_ElasticRebound,0.000622927265149
+F8,Shifted Ackley,6,No_DampedContraction,2.81435203475
+F8,Shifted Ackley,6,No_PairedProbes,0.000609773014024
+F8,Shifted Ackley,7,Full_ELRO,2.31685135221
+F8,Shifted Ackley,7,No_HookeJeeves,3.22248225155
+F8,Shifted Ackley,7,No_ElasticRebound,0.000726356869383
+F8,Shifted Ackley,7,No_DampedContraction,2.31685074212
+F8,Shifted Ackley,7,No_PairedProbes,2.31685158355
+F8,Shifted Ackley,8,Full_ELRO,0.000678887848963
+F8,Shifted Ackley,8,No_HookeJeeves,1.15515014164
+F8,Shifted Ackley,8,No_ElasticRebound,0.00131541951977
+F8,Shifted Ackley,8,No_DampedContraction,0.00042331474015
+F8,Shifted Ackley,8,No_PairedProbes,0.000660191267873
+F8,Shifted Ackley,9,Full_ELRO,0.00074494395345
+F8,Shifted Ackley,9,No_HookeJeeves,1.64622747807
+F8,Shifted Ackley,9,No_ElasticRebound,0.000943331455133
+F8,Shifted Ackley,9,No_DampedContraction,0.000425011622518
+F8,Shifted Ackley,9,No_PairedProbes,0.000643670861024
+F8,Shifted Ackley,10,Full_ELRO,0.000723613404461
+F8,Shifted Ackley,10,No_HookeJeeves,1.64640469053
+F8,Shifted Ackley,10,No_ElasticRebound,0.000824129062288
+F8,Shifted Ackley,10,No_DampedContraction,0.000695267513674
+F8,Shifted Ackley,10,No_PairedProbes,0.000812655318161
+F8,Shifted Ackley,11,Full_ELRO,0.000877291804955
+F8,Shifted Ackley,11,No_HookeJeeves,0.00226919176289
+F8,Shifted Ackley,11,No_ElasticRebound,2.31685091341
+F8,Shifted Ackley,11,No_DampedContraction,0.000387774923347
+F8,Shifted Ackley,11,No_PairedProbes,0.000877291804955
+F8,Shifted Ackley,12,Full_ELRO,0.000894653989814
+F8,Shifted Ackley,12,No_HookeJeeves,1.646388604
+F8,Shifted Ackley,12,No_ElasticRebound,0.000709592081961
+F8,Shifted Ackley,12,No_DampedContraction,0.000742838998726
+F8,Shifted Ackley,12,No_PairedProbes,0.000805240701873
+F8,Shifted Ackley,13,Full_ELRO,0.000960213508748
+F8,Shifted Ackley,13,No_HookeJeeves,0.0920875532409
+F8,Shifted Ackley,13,No_ElasticRebound,0.000510878106461
+F8,Shifted Ackley,13,No_DampedContraction,0.000759734930125
+F8,Shifted Ackley,13,No_PairedProbes,0.00089592531743
+F8,Shifted Ackley,14,Full_ELRO,2.01331887265
+F8,Shifted Ackley,14,No_HookeJeeves,1.39535614207
+F8,Shifted Ackley,14,No_ElasticRebound,0.000760335861675
+F8,Shifted Ackley,14,No_DampedContraction,2.0133176753
+F8,Shifted Ackley,14,No_PairedProbes,2.01331718025
+F8,Shifted Ackley,15,Full_ELRO,3.02711013167
+F8,Shifted Ackley,15,No_HookeJeeves,3.0271126911
+F8,Shifted Ackley,15,No_ElasticRebound,0.000835439719176
+F8,Shifted Ackley,15,No_DampedContraction,3.02710856052
+F8,Shifted Ackley,15,No_PairedProbes,3.02711013167
+F8,Shifted Ackley,16,Full_ELRO,2.3168506925
+F8,Shifted Ackley,16,No_HookeJeeves,2.31686878342
+F8,Shifted Ackley,16,No_ElasticRebound,0.00076134972861
+F8,Shifted Ackley,16,No_DampedContraction,2.31684907805
+F8,Shifted Ackley,16,No_PairedProbes,2.3168506925
+F8,Shifted Ackley,17,Full_ELRO,0.000838167899414
+F8,Shifted Ackley,17,No_HookeJeeves,11.1093787182
+F8,Shifted Ackley,17,No_ElasticRebound,2.57993038726
+F8,Shifted Ackley,17,No_DampedContraction,0.000880391774711
+F8,Shifted Ackley,17,No_PairedProbes,0.000877273155578
+F8,Shifted Ackley,18,Full_ELRO,0.000638241568165
+F8,Shifted Ackley,18,No_HookeJeeves,1.15515105618
+F8,Shifted Ackley,18,No_ElasticRebound,0.00089267848075
+F8,Shifted Ackley,18,No_DampedContraction,0.000458244719735
+F8,Shifted Ackley,18,No_PairedProbes,0.00053576139306
+F8,Shifted Ackley,19,Full_ELRO,2.31685123986
+F8,Shifted Ackley,19,No_HookeJeeves,2.31700971525
+F8,Shifted Ackley,19,No_ElasticRebound,0.000974518605212
+F8,Shifted Ackley,19,No_DampedContraction,2.31685057382
+F8,Shifted Ackley,19,No_PairedProbes,2.31685148717
+F8,Shifted Ackley,20,Full_ELRO,0.000579174985387
+F8,Shifted Ackley,20,No_HookeJeeves,3.74305693395
+F8,Shifted Ackley,20,No_ElasticRebound,0.000770561158113
+F8,Shifted Ackley,20,No_DampedContraction,0.000747279693315
+F8,Shifted Ackley,20,No_PairedProbes,0.000803853670828
+F8,Shifted Ackley,21,Full_ELRO,2.57993016723
+F8,Shifted Ackley,21,No_HookeJeeves,2.58006851923
+F8,Shifted Ackley,21,No_ElasticRebound,2.81435270431
+F8,Shifted Ackley,21,No_DampedContraction,2.57992847078
+F8,Shifted Ackley,21,No_PairedProbes,2.57993060467
+F8,Shifted Ackley,22,Full_ELRO,0.00104641152484
+F8,Shifted Ackley,22,No_HookeJeeves,1.1551777143
+F8,Shifted Ackley,22,No_ElasticRebound,0.000891254373354
+F8,Shifted Ackley,22,No_DampedContraction,0.000773253182242
+F8,Shifted Ackley,22,No_PairedProbes,0.000972721182486
+F8,Shifted Ackley,23,Full_ELRO,0.00078955367189
+F8,Shifted Ackley,23,No_HookeJeeves,1.64751524334
+F8,Shifted Ackley,23,No_ElasticRebound,2.81435226081
+F8,Shifted Ackley,23,No_DampedContraction,0.000793617048406
+F8,Shifted Ackley,23,No_PairedProbes,0.000840477000761
+F8,Shifted Ackley,24,Full_ELRO,0.000917825492604
+F8,Shifted Ackley,24,No_HookeJeeves,1.15516121322
+F8,Shifted Ackley,24,No_ElasticRebound,0.000860988822229
+F8,Shifted Ackley,24,No_DampedContraction,0.000570806419777
+F8,Shifted Ackley,24,No_PairedProbes,0.000814260150694
+F8,Shifted Ackley,25,Full_ELRO,2.01331732971
+F8,Shifted Ackley,25,No_HookeJeeves,2.38464890819
+F8,Shifted Ackley,25,No_ElasticRebound,0.000719459495635
+F8,Shifted Ackley,25,No_DampedContraction,2.01331669849
+F8,Shifted Ackley,25,No_PairedProbes,2.01331803396
+F8,Shifted Ackley,26,Full_ELRO,2.31685106583
+F8,Shifted Ackley,26,No_HookeJeeves,2.31692255709
+F8,Shifted Ackley,26,No_ElasticRebound,0.00116210864646
+F8,Shifted Ackley,26,No_DampedContraction,2.31685069005
+F8,Shifted Ackley,26,No_PairedProbes,2.31685205246
+F8,Shifted Ackley,27,Full_ELRO,0.00101020631154
+F8,Shifted Ackley,27,No_HookeJeeves,7.34963421461
+F8,Shifted Ackley,27,No_ElasticRebound,0.000966607419774
+F8,Shifted Ackley,27,No_DampedContraction,0.00114507236921
+F8,Shifted Ackley,27,No_PairedProbes,0.000758927863846
+F8,Shifted Ackley,28,Full_ELRO,2.81435162092
+F8,Shifted Ackley,28,No_HookeJeeves,2.06032225778
+F8,Shifted Ackley,28,No_ElasticRebound,2.57992975514
+F8,Shifted Ackley,28,No_DampedContraction,2.57993052083
+F8,Shifted Ackley,28,No_PairedProbes,2.81435200754
+F8,Shifted Ackley,29,Full_ELRO,0.000686569912173
+F8,Shifted Ackley,29,No_HookeJeeves,0.000794169774249
+F8,Shifted Ackley,29,No_ElasticRebound,2.31685046347
+F8,Shifted Ackley,29,No_DampedContraction,0.000103823534353
+F8,Shifted Ackley,29,No_PairedProbes,0.000686569912173
+F8,Shifted Ackley,30,Full_ELRO,0.000813546792639
+F8,Shifted Ackley,30,No_HookeJeeves,3.57315826776
+F8,Shifted Ackley,30,No_ElasticRebound,0.000812745004734
+F8,Shifted Ackley,30,No_DampedContraction,0.000567110983095
+F8,Shifted Ackley,30,No_PairedProbes,0.000822034836798
+F9,Shifted Griewank,1,Full_ELRO,0.0983989847342
+F9,Shifted Griewank,1,No_HookeJeeves,0.107531860592
+F9,Shifted Griewank,1,No_ElasticRebound,0.0910944793011
+F9,Shifted Griewank,1,No_DampedContraction,0.0984067286037
+F9,Shifted Griewank,1,No_PairedProbes,0.0983926399724
+F9,Shifted Griewank,2,Full_ELRO,0.280680474267
+F9,Shifted Griewank,2,No_HookeJeeves,0.280699451853
+F9,Shifted Griewank,2,No_ElasticRebound,0.0418485868811
+F9,Shifted Griewank,2,No_DampedContraction,0.280676190046
+F9,Shifted Griewank,2,No_PairedProbes,0.280680474267
+F9,Shifted Griewank,3,Full_ELRO,0.0418936757763
+F9,Shifted Griewank,3,No_HookeJeeves,0.0421899748424
+F9,Shifted Griewank,3,No_ElasticRebound,0.140332511494
+F9,Shifted Griewank,3,No_DampedContraction,0.0418870936602
+F9,Shifted Griewank,3,No_PairedProbes,0.0418936757763
+F9,Shifted Griewank,4,Full_ELRO,0.130484213834
+F9,Shifted Griewank,4,No_HookeJeeves,0.135176794846
+F9,Shifted Griewank,4,No_ElasticRebound,0.113195646363
+F9,Shifted Griewank,4,No_DampedContraction,0.130457382953
+F9,Shifted Griewank,4,No_PairedProbes,0.130481183599
+F9,Shifted Griewank,5,Full_ELRO,0.0468123742857
+F9,Shifted Griewank,5,No_HookeJeeves,0.0482533309411
+F9,Shifted Griewank,5,No_ElasticRebound,0.0812675613052
+F9,Shifted Griewank,5,No_DampedContraction,0.00740371413407
+F9,Shifted Griewank,5,No_PairedProbes,0.0468202286074
+F9,Shifted Griewank,6,Full_ELRO,0.0443228919259
+F9,Shifted Griewank,6,No_HookeJeeves,0.0464392358426
+F9,Shifted Griewank,6,No_ElasticRebound,0.361880341493
+F9,Shifted Griewank,6,No_DampedContraction,0.0443063112603
+F9,Shifted Griewank,6,No_PairedProbes,0.0443226089025
+F9,Shifted Griewank,7,Full_ELRO,0.174500337536
+F9,Shifted Griewank,7,No_HookeJeeves,0.214160977227
+F9,Shifted Griewank,7,No_ElasticRebound,0.0665623242131
+F9,Shifted Griewank,7,No_DampedContraction,0.174475148643
+F9,Shifted Griewank,7,No_PairedProbes,0.174497720413
+F9,Shifted Griewank,8,Full_ELRO,0.359307721022
+F9,Shifted Griewank,8,No_HookeJeeves,0.400155962385
+F9,Shifted Griewank,8,No_ElasticRebound,0.218853878894
+F9,Shifted Griewank,8,No_DampedContraction,0.359305243438
+F9,Shifted Griewank,8,No_PairedProbes,0.359304283545
+F9,Shifted Griewank,9,Full_ELRO,0.268266421408
+F9,Shifted Griewank,9,No_HookeJeeves,0.544487817518
+F9,Shifted Griewank,9,No_ElasticRebound,0.780921617958
+F9,Shifted Griewank,9,No_DampedContraction,0.268261145462
+F9,Shifted Griewank,9,No_PairedProbes,0.268266421408
+F9,Shifted Griewank,10,Full_ELRO,0.140205627965
+F9,Shifted Griewank,10,No_HookeJeeves,0.18673237555
+F9,Shifted Griewank,10,No_ElasticRebound,0.0787242695631
+F9,Shifted Griewank,10,No_DampedContraction,0.140203194495
+F9,Shifted Griewank,10,No_PairedProbes,0.140212968131
+F9,Shifted Griewank,11,Full_ELRO,0.253365120914
+F9,Shifted Griewank,11,No_HookeJeeves,0.253471474995
+F9,Shifted Griewank,11,No_ElasticRebound,0.0985219095023
+F9,Shifted Griewank,11,No_DampedContraction,0.213955820864
+F9,Shifted Griewank,11,No_PairedProbes,0.253369723762
+F9,Shifted Griewank,12,Full_ELRO,0.0123210509413
+F9,Shifted Griewank,12,No_HookeJeeves,0.0125740148578
+F9,Shifted Griewank,12,No_ElasticRebound,0.103331751662
+F9,Shifted Griewank,12,No_DampedContraction,0.0123211126936
+F9,Shifted Griewank,12,No_PairedProbes,0.0123210509413
+F9,Shifted Griewank,13,Full_ELRO,0.103259300046
+F9,Shifted Griewank,13,No_HookeJeeves,0.182106250137
+F9,Shifted Griewank,13,No_ElasticRebound,0.0591066206506
+F9,Shifted Griewank,13,No_DampedContraction,0.103243665747
+F9,Shifted Griewank,13,No_PairedProbes,0.103257364758
+F9,Shifted Griewank,14,Full_ELRO,0.0419024468789
+F9,Shifted Griewank,14,No_HookeJeeves,0.0422593607056
+F9,Shifted Griewank,14,No_ElasticRebound,0.0542447089492
+F9,Shifted Griewank,14,No_DampedContraction,0.0418877021217
+F9,Shifted Griewank,14,No_PairedProbes,0.0419023953926
+F9,Shifted Griewank,15,Full_ELRO,0.108335056748
+F9,Shifted Griewank,15,No_HookeJeeves,0.108978100168
+F9,Shifted Griewank,15,No_ElasticRebound,0.10823385022
+F9,Shifted Griewank,15,No_DampedContraction,0.108336513823
+F9,Shifted Griewank,15,No_PairedProbes,0.108335056748
+F9,Shifted Griewank,16,Full_ELRO,0.108219065843
+F9,Shifted Griewank,16,No_HookeJeeves,0.11125363953
+F9,Shifted Griewank,16,No_ElasticRebound,0.309711439084
+F9,Shifted Griewank,16,No_DampedContraction,0.10821560443
+F9,Shifted Griewank,16,No_PairedProbes,0.108219408411
+F9,Shifted Griewank,17,Full_ELRO,0.297711977658
+F9,Shifted Griewank,17,No_HookeJeeves,0.298768533335
+F9,Shifted Griewank,17,No_ElasticRebound,0.147717782994
+F9,Shifted Griewank,17,No_DampedContraction,0.29768793296
+F9,Shifted Griewank,17,No_PairedProbes,0.29771267484
+F9,Shifted Griewank,18,Full_ELRO,0.0344225674627
+F9,Shifted Griewank,18,No_HookeJeeves,0.0344554438122
+F9,Shifted Griewank,18,No_ElasticRebound,0.110689054732
+F9,Shifted Griewank,18,No_DampedContraction,0.0344077010569
+F9,Shifted Griewank,18,No_PairedProbes,0.0344225674627
+F9,Shifted Griewank,19,Full_ELRO,0.115640742324
+F9,Shifted Griewank,19,No_HookeJeeves,0.116048649178
+F9,Shifted Griewank,19,No_ElasticRebound,0.55129442068
+F9,Shifted Griewank,19,No_DampedContraction,0.115631355639
+F9,Shifted Griewank,19,No_PairedProbes,0.115640742324
+F9,Shifted Griewank,20,Full_ELRO,0.201936744845
+F9,Shifted Griewank,20,No_HookeJeeves,0.201988883449
+F9,Shifted Griewank,20,No_ElasticRebound,0.157460991753
+F9,Shifted Griewank,20,No_DampedContraction,0.201914806612
+F9,Shifted Griewank,20,No_PairedProbes,0.201936744845
+F9,Shifted Griewank,21,Full_ELRO,0.312606209553
+F9,Shifted Griewank,21,No_HookeJeeves,0.413943922444
+F9,Shifted Griewank,21,No_ElasticRebound,0.155123679913
+F9,Shifted Griewank,21,No_DampedContraction,0.312607254263
+F9,Shifted Griewank,21,No_PairedProbes,0.312611927618
+F9,Shifted Griewank,22,Full_ELRO,0.115734557873
+F9,Shifted Griewank,22,No_HookeJeeves,0.134331375848
+F9,Shifted Griewank,22,No_ElasticRebound,0.0910745329893
+F9,Shifted Griewank,22,No_DampedContraction,0.115737796241
+F9,Shifted Griewank,22,No_PairedProbes,0.115734557873
+F9,Shifted Griewank,23,Full_ELRO,0.101027027096
+F9,Shifted Griewank,23,No_HookeJeeves,0.102717203507
+F9,Shifted Griewank,23,No_ElasticRebound,0.0984322398571
+F9,Shifted Griewank,23,No_DampedContraction,0.0616181392895
+F9,Shifted Griewank,23,No_PairedProbes,0.101037551834
+F9,Shifted Griewank,24,Full_ELRO,0.216417495833
+F9,Shifted Griewank,24,No_HookeJeeves,0.255873534772
+F9,Shifted Griewank,24,No_ElasticRebound,0.140204630522
+F9,Shifted Griewank,24,No_DampedContraction,0.216408689908
+F9,Shifted Griewank,24,No_PairedProbes,0.216411104142
+F9,Shifted Griewank,25,Full_ELRO,0.147688560157
+F9,Shifted Griewank,25,No_HookeJeeves,0.18761639836
+F9,Shifted Griewank,25,No_ElasticRebound,0.105769017309
+F9,Shifted Griewank,25,No_DampedContraction,0.147682094426
+F9,Shifted Griewank,25,No_PairedProbes,0.147697662241
+F9,Shifted Griewank,26,Full_ELRO,0.216581701981
+F9,Shifted Griewank,26,No_HookeJeeves,0.217598099007
+F9,Shifted Griewank,26,No_ElasticRebound,0.0811990795576
+F9,Shifted Griewank,26,No_DampedContraction,0.216570235869
+F9,Shifted Griewank,26,No_PairedProbes,0.216581053259
+F9,Shifted Griewank,27,Full_ELRO,0.122949784145
+F9,Shifted Griewank,27,No_HookeJeeves,0.130565688062
+F9,Shifted Griewank,27,No_ElasticRebound,0.110644920869
+F9,Shifted Griewank,27,No_DampedContraction,0.122946296333
+F9,Shifted Griewank,27,No_PairedProbes,0.122949784145
+F9,Shifted Griewank,28,Full_ELRO,0.307380070034
+F9,Shifted Griewank,28,No_HookeJeeves,0.308114920073
+F9,Shifted Griewank,28,No_ElasticRebound,0.206651659058
+F9,Shifted Griewank,28,No_DampedContraction,0.30735660497
+F9,Shifted Griewank,28,No_PairedProbes,0.30737948912
+F9,Shifted Griewank,29,Full_ELRO,0.0566608734175
+F9,Shifted Griewank,29,No_HookeJeeves,0.0567181727942
+F9,Shifted Griewank,29,No_ElasticRebound,0.135354603222
+F9,Shifted Griewank,29,No_DampedContraction,0.0566479195843
+F9,Shifted Griewank,29,No_PairedProbes,0.0566608734175
+F9,Shifted Griewank,30,Full_ELRO,0.135313347591
+F9,Shifted Griewank,30,No_HookeJeeves,0.135599002553
+F9,Shifted Griewank,30,No_ElasticRebound,0.295284857982
+F9,Shifted Griewank,30,No_DampedContraction,0.135301438371
+F9,Shifted Griewank,30,No_PairedProbes,0.135313347591
+F10,Shifted Levy,1,Full_ELRO,0.97371162404
+F10,Shifted Levy,1,No_HookeJeeves,1.06324029608
+F10,Shifted Levy,1,No_ElasticRebound,1.42981795198e-08
+F10,Shifted Levy,1,No_DampedContraction,0.973711614492
+F10,Shifted Levy,1,No_PairedProbes,0.97371162129
+F10,Shifted Levy,2,Full_ELRO,2.97774937308
+F10,Shifted Levy,2,No_HookeJeeves,2.97775524203
+F10,Shifted Levy,2,No_ElasticRebound,1.42803566768
+F10,Shifted Levy,2,No_DampedContraction,2.97774932134
+F10,Shifted Levy,2,No_PairedProbes,2.97774937062
+F10,Shifted Levy,3,Full_ELRO,0.908648335064
+F10,Shifted Levy,3,No_HookeJeeves,1.08770898792
+F10,Shifted Levy,3,No_ElasticRebound,0.454324063447
+F10,Shifted Levy,3,No_DampedContraction,0.90864851053
+F10,Shifted Levy,3,No_PairedProbes,0.908648083466
+F10,Shifted Levy,4,Full_ELRO,3.90981747221
+F10,Shifted Levy,4,No_HookeJeeves,3.99935434226
+F10,Shifted Levy,4,No_ElasticRebound,1.66265777795e-08
+F10,Shifted Levy,4,No_DampedContraction,3.90981736765
+F10,Shifted Levy,4,No_PairedProbes,3.90981750669
+F10,Shifted Levy,5,Full_ELRO,4.54565833206
+F10,Shifted Levy,5,No_HookeJeeves,4.5456584504
+F10,Shifted Levy,5,No_ElasticRebound,1.72774676747
+F10,Shifted Levy,5,No_DampedContraction,4.54565828426
+F10,Shifted Levy,5,No_PairedProbes,4.54565833206
+F10,Shifted Levy,6,Full_ELRO,9.02054744223
+F10,Shifted Levy,6,No_HookeJeeves,9.37866131121
+F10,Shifted Levy,6,No_ElasticRebound,0.454324059186
+F10,Shifted Levy,6,No_DampedContraction,9.0205473929
+F10,Shifted Levy,6,No_PairedProbes,9.02054744307
+F10,Shifted Levy,7,Full_ELRO,1.42803580993
+F10,Shifted Levy,7,No_HookeJeeves,1.51756525865
+F10,Shifted Levy,7,No_ElasticRebound,4.42877420744
+F10,Shifted Levy,7,No_DampedContraction,1.42803619211
+F10,Shifted Levy,7,No_PairedProbes,1.42803565851
+F10,Shifted Levy,8,Full_ELRO,3.34252401465
+F10,Shifted Levy,8,No_HookeJeeves,3.43208677545
+F10,Shifted Levy,8,No_ElasticRebound,1.16045323253
+F10,Shifted Levy,8,No_DampedContraction,3.34252399654
+F10,Shifted Levy,8,No_PairedProbes,3.34252402016
+F10,Shifted Levy,9,Full_ELRO,1.9343564052e-07
+F10,Shifted Levy,9,No_HookeJeeves,0.0895282824898
+F10,Shifted Levy,9,No_ElasticRebound,0.454324050805
+F10,Shifted Levy,9,No_DampedContraction,1.41058875448e-08
+F10,Shifted Levy,9,No_PairedProbes,1.94288515644e-08
+F10,Shifted Levy,10,Full_ELRO,0.454324046984
+F10,Shifted Levy,10,No_HookeJeeves,0.4543597411
+F10,Shifted Levy,10,No_ElasticRebound,2.74936893067e-08
+F10,Shifted Levy,10,No_DampedContraction,0.454324037803
+F10,Shifted Levy,10,No_PairedProbes,0.454324048092
+F10,Shifted Levy,11,Full_ELRO,4.77055968431
+F10,Shifted Levy,11,No_HookeJeeves,4.86009145865
+F10,Shifted Levy,11,No_ElasticRebound,3.13291914887
+F10,Shifted Levy,11,No_DampedContraction,4.77055954967
+F10,Shifted Levy,11,No_PairedProbes,4.77055967104
+F10,Shifted Levy,12,Full_ELRO,2.63639480482
+F10,Shifted Levy,12,No_HookeJeeves,2.6363990577
+F10,Shifted Levy,12,No_ElasticRebound,2.43590597863e-08
+F10,Shifted Levy,12,No_DampedContraction,2.63639475156
+F10,Shifted Levy,12,No_PairedProbes,2.63639481329
+F10,Shifted Levy,13,Full_ELRO,4.42877419625
+F10,Shifted Levy,13,No_HookeJeeves,4.69736039602
+F10,Shifted Levy,13,No_ElasticRebound,1.46987484386e-08
+F10,Shifted Levy,13,No_DampedContraction,4.42877441637
+F10,Shifted Levy,13,No_PairedProbes,4.42877421372
+F10,Shifted Levy,14,Full_ELRO,0.908648062854
+F10,Shifted Levy,14,No_HookeJeeves,1.17723758531
+F10,Shifted Levy,14,No_ElasticRebound,2.12118926253e-08
+F10,Shifted Levy,14,No_DampedContraction,0.908648137676
+F10,Shifted Levy,14,No_PairedProbes,0.908648097076
+F10,Shifted Levy,15,Full_ELRO,1.61477725563
+F10,Shifted Levy,15,No_HookeJeeves,1.61478747367
+F10,Shifted Levy,15,No_ElasticRebound,2.39868806219e-08
+F10,Shifted Levy,15,No_DampedContraction,1.61477727852
+F10,Shifted Levy,15,No_PairedProbes,1.61477725867
+F10,Shifted Levy,16,Full_ELRO,0.454324060783
+F10,Shifted Levy,16,No_HookeJeeves,0.54389283914
+F10,Shifted Levy,16,No_ElasticRebound,2.21310640435e-08
+F10,Shifted Levy,16,No_DampedContraction,0.454324063207
+F10,Shifted Levy,16,No_PairedProbes,0.454324057648
+F10,Shifted Levy,17,Full_ELRO,0.4543240382
+F10,Shifted Levy,17,No_HookeJeeves,0.454407904737
+F10,Shifted Levy,17,No_ElasticRebound,0.908648090101
+F10,Shifted Levy,17,No_DampedContraction,0.454324060646
+F10,Shifted Levy,17,No_PairedProbes,0.454324040893
+F10,Shifted Levy,18,Full_ELRO,0.454324050784
+F10,Shifted Levy,18,No_HookeJeeves,0.543852713328
+F10,Shifted Levy,18,No_ElasticRebound,0.454324062631
+F10,Shifted Levy,18,No_DampedContraction,0.454324027376
+F10,Shifted Levy,18,No_PairedProbes,0.454324046561
+F10,Shifted Levy,19,Full_ELRO,1.36297210749
+F10,Shifted Levy,19,No_HookeJeeves,1.54203324222
+F10,Shifted Levy,19,No_ElasticRebound,1.61477726638
+F10,Shifted Levy,19,No_DampedContraction,1.36297256574
+F10,Shifted Levy,19,No_PairedProbes,1.36297211137
+F10,Shifted Levy,20,Full_ELRO,0.4543240351
+F10,Shifted Levy,20,No_HookeJeeves,0.543854074796
+F10,Shifted Levy,20,No_ElasticRebound,0.454324042702
+F10,Shifted Levy,20,No_DampedContraction,0.454324039726
+F10,Shifted Levy,20,No_PairedProbes,0.454324035478
+F10,Shifted Levy,21,Full_ELRO,0.454324079842
+F10,Shifted Levy,21,No_HookeJeeves,0.543853486323
+F10,Shifted Levy,21,No_ElasticRebound,0.908648109337
+F10,Shifted Levy,21,No_DampedContraction,0.454324432515
+F10,Shifted Levy,21,No_PairedProbes,0.454324055718
+F10,Shifted Levy,22,Full_ELRO,0.454324059389
+F10,Shifted Levy,22,No_HookeJeeves,0.812437172585
+F10,Shifted Levy,22,No_ElasticRebound,1.8823596665
+F10,Shifted Levy,22,No_DampedContraction,0.454324037494
+F10,Shifted Levy,22,No_PairedProbes,0.454324056661
+F10,Shifted Levy,23,Full_ELRO,3.34252406826
+F10,Shifted Levy,23,No_HookeJeeves,3.43205316373
+F10,Shifted Levy,23,No_ElasticRebound,0.908648072943
+F10,Shifted Levy,23,No_DampedContraction,3.3425240626
+F10,Shifted Levy,23,No_PairedProbes,3.34252397776
+F10,Shifted Levy,24,Full_ELRO,9.4288393201
+F10,Shifted Levy,24,No_HookeJeeves,9.42898875643
+F10,Shifted Levy,24,No_ElasticRebound,3.34252397891
+F10,Shifted Levy,24,No_DampedContraction,9.42883913396
+F10,Shifted Levy,24,No_PairedProbes,9.4288393163
+F10,Shifted Levy,25,Full_ELRO,2.63639472682
+F10,Shifted Levy,25,No_HookeJeeves,2.63639485335
+F10,Shifted Levy,25,No_ElasticRebound,4.25117204547
+F10,Shifted Levy,25,No_DampedContraction,2.63639471036
+F10,Shifted Levy,25,No_PairedProbes,2.63639472682
+F10,Shifted Levy,26,Full_ELRO,3.5450428325
+F10,Shifted Levy,26,No_HookeJeeves,3.63462872276
+F10,Shifted Levy,26,No_ElasticRebound,0.454324057528
+F10,Shifted Levy,26,No_DampedContraction,3.54504277475
+F10,Shifted Levy,26,No_PairedProbes,3.54504281294
+F10,Shifted Levy,27,Full_ELRO,3.38472425267
+F10,Shifted Levy,27,No_HookeJeeves,3.38472437047
+F10,Shifted Levy,27,No_ElasticRebound,0.973711638764
+F10,Shifted Levy,27,No_DampedContraction,3.38472420058
+F10,Shifted Levy,27,No_PairedProbes,3.38472425267
+F10,Shifted Levy,28,Full_ELRO,1.11161767787e-08
+F10,Shifted Levy,28,No_HookeJeeves,3.68638313535e-08
+F10,Shifted Levy,28,No_ElasticRebound,0.45432405648
+F10,Shifted Levy,28,No_DampedContraction,8.77143900497e-10
+F10,Shifted Levy,28,No_PairedProbes,1.11161767787e-08
+F10,Shifted Levy,29,Full_ELRO,0.454324057021
+F10,Shifted Levy,29,No_HookeJeeves,0.63344634405
+F10,Shifted Levy,29,No_ElasticRebound,2.41825614947e-08
+F10,Shifted Levy,29,No_DampedContraction,0.454324053993
+F10,Shifted Levy,29,No_PairedProbes,0.454324041598
+F10,Shifted Levy,30,Full_ELRO,1.61477726287
+F10,Shifted Levy,30,No_HookeJeeves,1.6148453507
+F10,Shifted Levy,30,No_ElasticRebound,1.72774674509
+F10,Shifted Levy,30,No_DampedContraction,1.61477727206
+F10,Shifted Levy,30,No_PairedProbes,1.61477726729

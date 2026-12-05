@@ -1,0 +1,2401 @@
+Dim,MaxFE,FuncID,FuncName,Category,Run,Algorithm,BestFit
+10,2000,F1,Shifted Sphere,Unimodal Separable,1,PSO,4.08121217469
+10,2000,F1,Shifted Sphere,Unimodal Separable,1,DE,0.295649729801
+10,2000,F1,Shifted Sphere,Unimodal Separable,1,GWO,360.120387011
+10,2000,F1,Shifted Sphere,Unimodal Separable,1,ELRO,2.28469584348e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,2,PSO,1.04971540241
+10,2000,F1,Shifted Sphere,Unimodal Separable,2,DE,0.153873910464
+10,2000,F1,Shifted Sphere,Unimodal Separable,2,GWO,68.1793510223
+10,2000,F1,Shifted Sphere,Unimodal Separable,2,ELRO,4.83281402232e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,3,PSO,3.53841459292
+10,2000,F1,Shifted Sphere,Unimodal Separable,3,DE,0.137128856243
+10,2000,F1,Shifted Sphere,Unimodal Separable,3,GWO,511.68774183
+10,2000,F1,Shifted Sphere,Unimodal Separable,3,ELRO,5.21441303025e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,4,PSO,0.681161132053
+10,2000,F1,Shifted Sphere,Unimodal Separable,4,DE,1.81466742138
+10,2000,F1,Shifted Sphere,Unimodal Separable,4,GWO,58.0622612486
+10,2000,F1,Shifted Sphere,Unimodal Separable,4,ELRO,5.05799218267e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,5,PSO,1.19077880227
+10,2000,F1,Shifted Sphere,Unimodal Separable,5,DE,12.6122697346
+10,2000,F1,Shifted Sphere,Unimodal Separable,5,GWO,88.9970453217
+10,2000,F1,Shifted Sphere,Unimodal Separable,5,ELRO,5.35500329101e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,6,PSO,3.20045764723
+10,2000,F1,Shifted Sphere,Unimodal Separable,6,DE,0.386098007481
+10,2000,F1,Shifted Sphere,Unimodal Separable,6,GWO,419.295722468
+10,2000,F1,Shifted Sphere,Unimodal Separable,6,ELRO,4.7197478096e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,7,PSO,1.77419298035
+10,2000,F1,Shifted Sphere,Unimodal Separable,7,DE,0.134259918648
+10,2000,F1,Shifted Sphere,Unimodal Separable,7,GWO,11.8617445862
+10,2000,F1,Shifted Sphere,Unimodal Separable,7,ELRO,4.83436193223e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,8,PSO,0.449323504293
+10,2000,F1,Shifted Sphere,Unimodal Separable,8,DE,1.38836086253
+10,2000,F1,Shifted Sphere,Unimodal Separable,8,GWO,2711.21294282
+10,2000,F1,Shifted Sphere,Unimodal Separable,8,ELRO,2.66759284405e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,9,PSO,1.44034565734
+10,2000,F1,Shifted Sphere,Unimodal Separable,9,DE,0.602454230114
+10,2000,F1,Shifted Sphere,Unimodal Separable,9,GWO,357.194525988
+10,2000,F1,Shifted Sphere,Unimodal Separable,9,ELRO,3.84749012539e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,10,PSO,2.57015841214
+10,2000,F1,Shifted Sphere,Unimodal Separable,10,DE,2.05845924006
+10,2000,F1,Shifted Sphere,Unimodal Separable,10,GWO,679.382420043
+10,2000,F1,Shifted Sphere,Unimodal Separable,10,ELRO,3.95392705272e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,11,PSO,2.68939058174
+10,2000,F1,Shifted Sphere,Unimodal Separable,11,DE,1.33963844771
+10,2000,F1,Shifted Sphere,Unimodal Separable,11,GWO,514.613346439
+10,2000,F1,Shifted Sphere,Unimodal Separable,11,ELRO,2.47724219533e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,12,PSO,0.853290041797
+10,2000,F1,Shifted Sphere,Unimodal Separable,12,DE,0.769924307398
+10,2000,F1,Shifted Sphere,Unimodal Separable,12,GWO,4593.39073777
+10,2000,F1,Shifted Sphere,Unimodal Separable,12,ELRO,4.01966796826e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,13,PSO,1.58273020349
+10,2000,F1,Shifted Sphere,Unimodal Separable,13,DE,0.551972569253
+10,2000,F1,Shifted Sphere,Unimodal Separable,13,GWO,351.12871772
+10,2000,F1,Shifted Sphere,Unimodal Separable,13,ELRO,4.22657563129e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,14,PSO,2.45918472582
+10,2000,F1,Shifted Sphere,Unimodal Separable,14,DE,1.63028937722
+10,2000,F1,Shifted Sphere,Unimodal Separable,14,GWO,912.754857591
+10,2000,F1,Shifted Sphere,Unimodal Separable,14,ELRO,5.44411312082e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,15,PSO,0.569906469679
+10,2000,F1,Shifted Sphere,Unimodal Separable,15,DE,2.89282458797
+10,2000,F1,Shifted Sphere,Unimodal Separable,15,GWO,293.955790039
+10,2000,F1,Shifted Sphere,Unimodal Separable,15,ELRO,4.90757770099e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,16,PSO,2.28543440548
+10,2000,F1,Shifted Sphere,Unimodal Separable,16,DE,7.53973967376
+10,2000,F1,Shifted Sphere,Unimodal Separable,16,GWO,28.9621068986
+10,2000,F1,Shifted Sphere,Unimodal Separable,16,ELRO,4.54698965217e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,17,PSO,4.02075591802
+10,2000,F1,Shifted Sphere,Unimodal Separable,17,DE,0.977544316905
+10,2000,F1,Shifted Sphere,Unimodal Separable,17,GWO,90.9063896493
+10,2000,F1,Shifted Sphere,Unimodal Separable,17,ELRO,4.20051273532e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,18,PSO,0.592316289057
+10,2000,F1,Shifted Sphere,Unimodal Separable,18,DE,1.59026453523
+10,2000,F1,Shifted Sphere,Unimodal Separable,18,GWO,777.851474543
+10,2000,F1,Shifted Sphere,Unimodal Separable,18,ELRO,4.40715528236e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,19,PSO,2.03690757827
+10,2000,F1,Shifted Sphere,Unimodal Separable,19,DE,2.86731464041
+10,2000,F1,Shifted Sphere,Unimodal Separable,19,GWO,139.434320589
+10,2000,F1,Shifted Sphere,Unimodal Separable,19,ELRO,3.83715617547e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,20,PSO,0.399201119359
+10,2000,F1,Shifted Sphere,Unimodal Separable,20,DE,0.618150713344
+10,2000,F1,Shifted Sphere,Unimodal Separable,20,GWO,992.277249418
+10,2000,F1,Shifted Sphere,Unimodal Separable,20,ELRO,3.55493223959e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,21,PSO,3.39645307682
+10,2000,F1,Shifted Sphere,Unimodal Separable,21,DE,26.8218914067
+10,2000,F1,Shifted Sphere,Unimodal Separable,21,GWO,47.6709130449
+10,2000,F1,Shifted Sphere,Unimodal Separable,21,ELRO,2.63200799983e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,22,PSO,3.76978125986
+10,2000,F1,Shifted Sphere,Unimodal Separable,22,DE,0.80520573722
+10,2000,F1,Shifted Sphere,Unimodal Separable,22,GWO,308.532209558
+10,2000,F1,Shifted Sphere,Unimodal Separable,22,ELRO,3.82342321743e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,23,PSO,1.12733980692
+10,2000,F1,Shifted Sphere,Unimodal Separable,23,DE,0.214266896087
+10,2000,F1,Shifted Sphere,Unimodal Separable,23,GWO,958.25819913
+10,2000,F1,Shifted Sphere,Unimodal Separable,23,ELRO,3.41113602174e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,24,PSO,0.722618812799
+10,2000,F1,Shifted Sphere,Unimodal Separable,24,DE,19.0633382251
+10,2000,F1,Shifted Sphere,Unimodal Separable,24,GWO,26.2060310315
+10,2000,F1,Shifted Sphere,Unimodal Separable,24,ELRO,4.15112028527e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,25,PSO,5.85846662309
+10,2000,F1,Shifted Sphere,Unimodal Separable,25,DE,0.152026471266
+10,2000,F1,Shifted Sphere,Unimodal Separable,25,GWO,60.1243026718
+10,2000,F1,Shifted Sphere,Unimodal Separable,25,ELRO,4.34936776529e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,26,PSO,1.86814445238
+10,2000,F1,Shifted Sphere,Unimodal Separable,26,DE,0.323717145731
+10,2000,F1,Shifted Sphere,Unimodal Separable,26,GWO,362.238083101
+10,2000,F1,Shifted Sphere,Unimodal Separable,26,ELRO,2.95795775722e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,27,PSO,0.587616716339
+10,2000,F1,Shifted Sphere,Unimodal Separable,27,DE,0.185918518984
+10,2000,F1,Shifted Sphere,Unimodal Separable,27,GWO,295.925050411
+10,2000,F1,Shifted Sphere,Unimodal Separable,27,ELRO,4.05396467111e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,28,PSO,1.96085637247
+10,2000,F1,Shifted Sphere,Unimodal Separable,28,DE,15.7628763483
+10,2000,F1,Shifted Sphere,Unimodal Separable,28,GWO,64.2540978143
+10,2000,F1,Shifted Sphere,Unimodal Separable,28,ELRO,3.19520849468e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,29,PSO,2.79232977228
+10,2000,F1,Shifted Sphere,Unimodal Separable,29,DE,0.163064646851
+10,2000,F1,Shifted Sphere,Unimodal Separable,29,GWO,355.54406196
+10,2000,F1,Shifted Sphere,Unimodal Separable,29,ELRO,4.07876072075e-06
+10,2000,F1,Shifted Sphere,Unimodal Separable,30,PSO,2.90873803007
+10,2000,F1,Shifted Sphere,Unimodal Separable,30,DE,0.172951990538
+10,2000,F1,Shifted Sphere,Unimodal Separable,30,GWO,827.595812927
+10,2000,F1,Shifted Sphere,Unimodal Separable,30,ELRO,3.07116441756e-06
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,PSO,0.340107985101
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,DE,0.181132864737
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,GWO,0.403879874017
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,ELRO,0.0004235927626
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,PSO,0.562894115571
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,DE,0.193805305242
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,GWO,3.11954991486
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,ELRO,0.000301139655911
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,PSO,0.41288345774
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,DE,0.413592151398
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,GWO,5.0857887416
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,ELRO,0.000684925151467
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,PSO,0.421993256146
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,DE,0.229620806057
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,GWO,7.48093317393
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,ELRO,0.000575043838703
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,PSO,0.360082693012
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,DE,0.230763574675
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,GWO,2.87749546951
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,ELRO,0.000571035042914
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,PSO,0.712683115852
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,DE,0.104718107861
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,GWO,5.32484120434
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,ELRO,0.0005700410546
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,PSO,0.17644922345
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,DE,0.0680579158298
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,GWO,7.26720443702
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,ELRO,0.000589199878413
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,PSO,0.14477443264
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,DE,0.052839858508
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,GWO,0.844101111102
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,ELRO,0.000511631361232
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,PSO,0.208951567013
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,DE,0.220890849894
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,GWO,7.80009619189
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,ELRO,0.000412904438732
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,PSO,0.27850426567
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,DE,0.187833074639
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,GWO,1.90151044012
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,ELRO,0.000636929861824
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,PSO,0.432845553165
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,DE,0.35066171966
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,GWO,2.3468745778
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,ELRO,0.000297476678752
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,PSO,0.312407175818
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,DE,0.154435602271
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,GWO,8.26427982808
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,ELRO,0.000481520979436
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,PSO,0.329572412123
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,DE,0.347294306806
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,GWO,2.79297012889
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,ELRO,0.00062416205762
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,PSO,0.208351940978
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,DE,0.129453028803
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,GWO,10.0607418579
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,ELRO,0.000484855296678
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,PSO,0.224674793303
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,DE,0.341955582391
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,GWO,15.3412624692
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,ELRO,0.00101007285539
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,PSO,0.155095311717
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,DE,0.222132424797
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,GWO,1.16768514294
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,ELRO,0.000611417886958
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,PSO,0.297417626642
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,DE,0.473218624108
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,GWO,3.86295772787
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,ELRO,0.000397449433572
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,PSO,0.205843574161
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,DE,0.413422734747
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,GWO,2.43611884231
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,ELRO,0.000237199212398
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,PSO,0.234494477809
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,DE,0.18039645825
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,GWO,2.84048224147
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,ELRO,0.000451834176652
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,PSO,0.238971699795
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,DE,0.141562416477
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,GWO,8.16552856113
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,ELRO,0.000615074837381
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,PSO,0.237998760429
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,DE,0.228691250216
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,GWO,0.780677738909
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,ELRO,0.000453914697453
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,PSO,0.261267354585
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,DE,0.093061378543
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,GWO,6.73123767643
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,ELRO,0.00052810850194
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,PSO,0.277706441758
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,DE,0.419064741771
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,GWO,4.28023722327
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,ELRO,0.000567145362603
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,PSO,0.304848448803
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,DE,0.253756115423
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,GWO,7.43925829251
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,ELRO,0.000628915651727
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,PSO,0.144415467213
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,DE,0.358917307419
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,GWO,1.12777501217
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,ELRO,0.000599621627102
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,PSO,0.325418009417
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,DE,0.197588918473
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,GWO,2.31687846895
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,ELRO,0.000563776346193
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,PSO,0.1707836826
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,DE,0.124035805963
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,GWO,1.05606838473
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,ELRO,0.00044889389217
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,PSO,0.297737831215
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,DE,0.138214608335
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,GWO,2.49801325148
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,ELRO,0.000731575323253
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,PSO,0.21324192269
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,DE,0.135312675486
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,GWO,1.76868979939
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,ELRO,0.000196991718146
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,PSO,0.346935657656
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,DE,0.224042450037
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,GWO,2.58261542278
+10,2000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,ELRO,0.000670682222847
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,PSO,169610.729411
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,DE,363.386572056
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,GWO,6676100.03617
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,ELRO,0.0641944977166
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,PSO,18734.4707307
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,DE,24129.6261984
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,GWO,8169093.56566
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,ELRO,1.17891090965
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,PSO,7481.70040957
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,DE,3033.09709177
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,GWO,1407193.22866
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,ELRO,0.118446391056
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,PSO,18120.4383379
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,DE,4807.97684003
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,GWO,9822209.43313
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,ELRO,0.435234963793
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,PSO,24017.1210992
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,DE,7626.65280562
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,GWO,10973562.6602
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,ELRO,0.72046247534
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,PSO,19719.1142318
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,DE,4344.78834113
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,GWO,8644722.20122
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,ELRO,0.208943828632
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,PSO,2320.52549284
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,DE,185558.478049
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,GWO,5049000.41502
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,ELRO,0.489112230559
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,PSO,9715.69282059
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,DE,8683.55211115
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,GWO,8727299.62364
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,ELRO,0.918594257846
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,PSO,8761.42800461
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,DE,161.315704552
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,GWO,8649486.34336
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,ELRO,0.213373148822
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,PSO,10383.7631839
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,DE,798.025178268
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,GWO,2929959.12181
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,ELRO,0.353705835835
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,PSO,11932.2015267
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,DE,8755.99269031
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,GWO,8418734.62688
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,ELRO,0.0256247459308
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,PSO,13262.3701441
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,DE,59921.1492101
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,GWO,8726392.13441
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,ELRO,0.226649083754
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,PSO,25925.837513
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,DE,1896.1315434
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,GWO,1529919.87842
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,ELRO,0.872755581538
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,PSO,9379.92748893
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,DE,24958.0715376
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,GWO,8740332.38657
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,ELRO,0.0166995726624
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,PSO,26814.1374068
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,DE,6915.895276
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,GWO,8157172.72937
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,ELRO,0.775334354301
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,PSO,44589.6790431
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,DE,4287.34754761
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,GWO,116163232.934
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,ELRO,0.584394224622
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,PSO,16461.3564921
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,DE,576.738494706
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,GWO,12651053.5029
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,ELRO,0.491562485365
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,PSO,37191.2293767
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,DE,2160.53824904
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,GWO,3868911.25283
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,ELRO,0.804600466297
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,PSO,11584.3867111
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,DE,46830.800897
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,GWO,6652307.94818
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,ELRO,0.636201701776
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,PSO,12965.804912
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,DE,248.489523749
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,GWO,8551901.99596
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,ELRO,0.619531835409
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,PSO,10803.5600024
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,DE,224.232757914
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,GWO,2390981.35464
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,ELRO,0.0620365741559
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,PSO,8224.75894318
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,DE,17335.3996463
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,GWO,8602717.02596
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,ELRO,0.385867801948
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,PSO,6204.83785534
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,DE,219.968989754
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,GWO,10737883.1919
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,ELRO,1.17452293259
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,PSO,20089.1426689
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,DE,406157.366017
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,GWO,9035766.41831
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,ELRO,1.03173835256
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,PSO,38049.217508
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,DE,185.127580383
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,GWO,18507504.6168
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,ELRO,0.700345864422
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,PSO,24933.8483152
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,DE,264670.573822
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,GWO,8114722.47165
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,ELRO,0.457372043829
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,PSO,45319.2568477
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,DE,400.107938739
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,GWO,727522.566812
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,ELRO,0.298509047647
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,PSO,36295.459848
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,DE,16641.7740946
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,GWO,4172619.31875
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,ELRO,0.0519662583088
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,PSO,25496.3239698
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,DE,658.016879802
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,GWO,8533698.46359
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,ELRO,0.575846172775
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,PSO,23543.4972884
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,DE,14420.4814241
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,GWO,7981200.71326
+10,2000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,ELRO,0.119374387538
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,1,PSO,73.8738800585
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,1,DE,19.8059284587
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,1,GWO,45574.952147
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,1,ELRO,6.93555526422
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,2,PSO,78.6137700067
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,2,DE,3883.57701062
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,2,GWO,32632.0226571
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,2,ELRO,6.89855205969
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,3,PSO,283.09016839
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,3,DE,113.635580075
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,3,GWO,16544.9132471
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,3,ELRO,0.872404160293
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,4,PSO,68.9147480973
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,4,DE,554.819165437
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,4,GWO,27626.8271093
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,4,ELRO,1.0017046804
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,5,PSO,62.2520291204
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,5,DE,2086.53323567
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,5,GWO,42100.9366109
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,5,ELRO,5.60437563226
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,6,PSO,87.9355772269
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,6,DE,3222.46046669
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,6,GWO,21900.7827029
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,6,ELRO,7.07772465247
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,7,PSO,37.1167527966
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,7,DE,24.3418351712
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,7,GWO,42923.6856807
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,7,ELRO,7.92550801057
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,8,PSO,85.988993535
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,8,DE,29.823653638
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,8,GWO,23860.27806
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,8,ELRO,0.160243145194
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,9,PSO,136.861745424
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,9,DE,13.32798563
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,9,GWO,19982.2310406
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,9,ELRO,4.0000709896
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,10,PSO,194.763001231
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,10,DE,2311.51453635
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,10,GWO,27557.1074939
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,10,ELRO,7.13782694988
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,11,PSO,29.144718006
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,11,DE,32.4532428766
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,11,GWO,132.393487009
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,11,ELRO,9.55358051146
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,12,PSO,54.3632894091
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,12,DE,85.7736957322
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,12,GWO,32838.2107195
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,12,ELRO,7.92974260562
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,13,PSO,75.4574442402
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,13,DE,35.5949103094
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,13,GWO,38389.0913902
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,13,ELRO,7.15235442526
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,14,PSO,46.3844319861
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,14,DE,13.5462231718
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,14,GWO,25345.0472351
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,14,ELRO,7.26669733655
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,15,PSO,130.737192739
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,15,DE,238.574207633
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,15,GWO,138.115674274
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,15,ELRO,1.50885779974
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,16,PSO,14.8181126189
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,16,DE,64883.6203417
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,16,GWO,22955.2616563
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,16,ELRO,6.88678538034
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,17,PSO,185.444087171
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,17,DE,510623.458617
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,17,GWO,30121.1146656
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,17,ELRO,7.35941353727
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,18,PSO,122.601196547
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,18,DE,22.205969635
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,18,GWO,44345.542536
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,18,ELRO,8.30897769404
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,19,PSO,99.4134561942
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,19,DE,87.4712495841
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,19,GWO,135.774402365
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,19,ELRO,8.23326379257
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,20,PSO,74.3660120604
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,20,DE,956.561497833
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,20,GWO,23193.0180188
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,20,ELRO,124.268789659
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,21,PSO,110.036445335
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,21,DE,25.4738246353
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,21,GWO,22163.5913457
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,21,ELRO,6.99179534759
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,22,PSO,64.4885275645
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,22,DE,69631.2471472
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,22,GWO,52126.556288
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,22,ELRO,8.71803694908
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,23,PSO,261.438744137
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,23,DE,51.3348856857
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,23,GWO,29928.3489957
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,23,ELRO,4.70266827554
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,24,PSO,74.3739472348
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,24,DE,69.7744945161
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,24,GWO,39657.5610907
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,24,ELRO,6.28843532405
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,25,PSO,120.483208001
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,25,DE,11.0966234383
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,25,GWO,43482.571583
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,25,ELRO,5.3082142581
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,26,PSO,68.9969412536
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,26,DE,604.218885587
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,26,GWO,43749.3324989
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,26,ELRO,4.08416720565
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,27,PSO,119.627659802
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,27,DE,263.037467358
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,27,GWO,314.703996031
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,27,ELRO,7.16797761373
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,28,PSO,99.6320511491
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,28,DE,11554.4487348
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,28,GWO,13149.8316093
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,28,ELRO,9.22733549434
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,29,PSO,297.253255876
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,29,DE,41.6071831058
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,29,GWO,22045.8393256
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,29,ELRO,3.62160593279
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,30,PSO,45.3370060591
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,30,DE,18808.5500294
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,30,GWO,31637.6683617
+10,2000,F4,Shifted Rosenbrock,Non-Separable Valley,30,ELRO,7.16786154562
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,PSO,136.758847088
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,DE,81.9395784922
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,GWO,2415.92665399
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,ELRO,0.147545393956
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,PSO,73.8570361814
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,DE,257.446324905
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,GWO,2324.68408079
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,ELRO,0.0764377105734
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,PSO,48.5548225955
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,DE,203.310202991
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,GWO,2145.29327775
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,ELRO,0.028385958578
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,PSO,87.4279752423
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,DE,58.2327667123
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,GWO,1932.1862785
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,ELRO,0.00168844474102
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,PSO,89.7385948173
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,DE,89.7470814201
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,GWO,2655.20226001
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,ELRO,0.308560127508
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,PSO,80.9768036031
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,DE,52.412508883
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,GWO,2173.36662268
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,ELRO,0.0650607940001
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,PSO,73.682736422
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,DE,54.0485303984
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,GWO,2405.48891579
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,ELRO,0.0309768171508
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,PSO,35.8283189828
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,DE,54.623804663
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,GWO,883.959164403
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,ELRO,0.0621408678955
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,PSO,160.816597172
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,DE,19.2488085474
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,GWO,1492.43453236
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,ELRO,0.0973061089133
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,PSO,81.8526410345
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,DE,324.802255487
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,GWO,1793.46554394
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,ELRO,0.0323773498993
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,PSO,37.7331872901
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,DE,133.921118682
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,GWO,259.880440805
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,ELRO,0.0755842583833
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,PSO,29.3520810155
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,DE,156.683506547
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,GWO,4804.41932283
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,ELRO,0.00316769131544
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,PSO,27.2754033562
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,DE,82.3616077383
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,GWO,756.871200681
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,ELRO,0.00937624237089
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,PSO,44.7902864131
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,DE,261.033923787
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,GWO,1934.95302574
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,ELRO,0.00464425945235
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,PSO,87.2224962573
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,DE,196.592724907
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,GWO,737.384014192
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,ELRO,0.0534940072273
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,PSO,48.2245052635
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,DE,272.316286136
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,GWO,1033.4525097
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,ELRO,0.0144393950513
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,PSO,61.396128157
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,DE,107.894782164
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,GWO,640.061487556
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,ELRO,1.39743248223
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,PSO,127.406378975
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,DE,89.5340856011
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,GWO,809.769114452
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,ELRO,0.0225614756448
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,PSO,145.362661266
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,DE,80.6076527352
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,GWO,1229.08572034
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,ELRO,0.0443310381811
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,PSO,40.3634190853
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,DE,67.3627663928
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,GWO,552.125170819
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,ELRO,0.684097373042
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,PSO,120.632463365
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,DE,48.837206495
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,GWO,2600.7414251
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,ELRO,0.0166627172211
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,PSO,153.742204619
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,DE,116.640419518
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,GWO,1961.35726187
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,ELRO,0.332637206284
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,PSO,56.8160002853
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,DE,15.0000527682
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,GWO,490.933911611
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,ELRO,0.000872155486249
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,PSO,56.6198498797
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,DE,67.3918635741
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,GWO,778.25716547
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,ELRO,0.02694739615
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,PSO,104.651376247
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,DE,453.318635408
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,GWO,1506.13461737
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,ELRO,0.0531743176035
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,PSO,78.0049444092
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,DE,16.1159018216
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,GWO,848.363955413
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,ELRO,0.0330005833158
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,PSO,48.9166319756
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,DE,62.2642254853
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,GWO,676.177533513
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,ELRO,0.00307472184585
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,PSO,141.883227048
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,DE,33.9783909546
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,GWO,1140.27913494
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,ELRO,0.209167762995
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,PSO,55.7971276236
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,DE,33.6823474963
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,GWO,716.54502056
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,ELRO,0.00837965955024
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,PSO,34.5450728825
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,DE,28.2624529335
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,GWO,530.337513571
+10,2000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,ELRO,0.023480461638
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,1,PSO,0.916787818552
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,1,DE,4.96772050359
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,1,GWO,39.5763783734
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,1,ELRO,0.00124918736998
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,2,PSO,0.657889074569
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,2,DE,12.4351512859
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,2,GWO,69.1926144264
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,2,ELRO,0.000141222766475
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,3,PSO,1.67766402372
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,3,DE,7.83785982485
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,3,GWO,90.3367938198
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,3,ELRO,3.13836426598e-05
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,4,PSO,1.13046937443
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,4,DE,7.58083478025
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,4,GWO,74.5551214095
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,4,ELRO,0.000106428343648
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,5,PSO,1.5058647644
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,5,DE,1.77945570485
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,5,GWO,76.6592010294
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,5,ELRO,0.000139331157803
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,6,PSO,1.85521458978
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,6,DE,2.5885589865
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,6,GWO,21.95279489
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,6,ELRO,0.00170205843839
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,7,PSO,1.05229705718
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,7,DE,2.9744895953
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,7,GWO,173.442128422
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,7,ELRO,0.000479106405186
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,8,PSO,2.01791133977
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,8,DE,6.77561060407
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,8,GWO,74.5640353377
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,8,ELRO,0.000408050740444
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,9,PSO,0.197761311654
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,9,DE,23.1301587826
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,9,GWO,44.4709028203
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,9,ELRO,0.00671463923893
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,10,PSO,0.62959051099
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,10,DE,14.2606703904
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,10,GWO,58.5824785381
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,10,ELRO,0.00261725218753
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,11,PSO,0.605516583716
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,11,DE,0.323271197785
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,11,GWO,104.269637749
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,11,ELRO,0.00272531994659
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,12,PSO,1.11786955294
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,12,DE,15.0608355822
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,12,GWO,169.607886559
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,12,ELRO,0.00118406367877
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,13,PSO,1.72203880052
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,13,DE,10.9117614123
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,13,GWO,18.3801847582
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,13,ELRO,0.00157709172282
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,14,PSO,1.07274044108
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,14,DE,5.71574095952
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,14,GWO,105.864152468
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,14,ELRO,4.64428606179e-05
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,15,PSO,0.49417964366
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,15,DE,3.48948379263
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,15,GWO,150.089793947
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,15,ELRO,0.000642707804808
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,16,PSO,3.49108651396
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,16,DE,2.25318451738
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,16,GWO,224.043570457
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,16,ELRO,0.000107394367916
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,17,PSO,0.792690760842
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,17,DE,2.68886268789
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,17,GWO,13.6987535185
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,17,ELRO,2.86978311217e-05
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,18,PSO,1.79330655704
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,18,DE,4.34506221035
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,18,GWO,125.050325724
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,18,ELRO,0.00674950059251
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,19,PSO,1.62192495052
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,19,DE,22.5773130754
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,19,GWO,44.7725473466
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,19,ELRO,0.000463772027824
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,20,PSO,0.628236070213
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,20,DE,13.356031051
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,20,GWO,98.9631519815
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,20,ELRO,3.70784363541e-05
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,21,PSO,1.05752750717
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,21,DE,3.87525997255
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,21,GWO,96.0743444842
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,21,ELRO,0.00287554639833
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,22,PSO,1.46469490275
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,22,DE,1.81182120511
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,22,GWO,58.5130258223
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,22,ELRO,0.00159384679655
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,23,PSO,2.65089856124
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,23,DE,0.472150313985
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,23,GWO,105.842243879
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,23,ELRO,0.000348683678209
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,24,PSO,0.469045325781
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,24,DE,0.340195535123
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,24,GWO,69.4771027174
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,24,ELRO,5.25716774966e-05
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,25,PSO,2.60479844974
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,25,DE,6.26644293485
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,25,GWO,62.030138393
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,25,ELRO,9.83653551677e-05
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,26,PSO,1.43001055979
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,26,DE,0.177064409822
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,26,GWO,32.5361075135
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,26,ELRO,3.63926513562e-05
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,27,PSO,1.42648739178
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,27,DE,10.0064751012
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,27,GWO,101.794211083
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,27,ELRO,0.00185067352738
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,28,PSO,0.872128694706
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,28,DE,45.2018769862
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,28,GWO,159.769330852
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,28,ELRO,0.000372854687478
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,29,PSO,1.7745457584
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,29,DE,5.16107601509
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,29,GWO,82.8763734323
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,29,ELRO,0.00134806112824
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,30,PSO,0.407598563457
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,30,DE,0.417412754745
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,30,GWO,89.7088396951
+10,2000,F6,Shifted Zakharov,Coupled Non-Separable,30,ELRO,0.00017073419222
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,1,PSO,23.4777995843
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,1,DE,48.7175788955
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,1,GWO,28.4552633388
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,1,ELRO,35.4743115144
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,2,PSO,27.3773862882
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,2,DE,51.3294400316
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,2,GWO,39.4835546744
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,2,ELRO,15.9193113271
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,3,PSO,22.3439282191
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,3,DE,51.3522671557
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,3,GWO,48.6584998575
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,3,ELRO,46.7628858558
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,4,PSO,30.4075991057
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,4,DE,43.4979380502
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,4,GWO,35.0551786293
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,4,ELRO,28.853763898
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,5,PSO,40.4451260078
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,5,DE,36.9345520832
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,5,GWO,46.3412955825
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,5,ELRO,37.8083655655
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,6,PSO,16.9215558357
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,6,DE,44.4651196439
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,6,GWO,48.3285304181
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,6,ELRO,29.8487169517
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,7,PSO,20.142546444
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,7,DE,43.7055260698
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,7,GWO,45.958796083
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,7,ELRO,14.9243727122
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,8,PSO,11.1242786606
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,8,DE,43.7607448962
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,8,GWO,33.0093790271
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,8,ELRO,34.8234321493
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,9,PSO,16.1653237363
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,9,DE,41.816590473
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,9,GWO,25.8894055354
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,9,ELRO,34.5194238318
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,10,PSO,23.976919235
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,10,DE,50.6438204767
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,10,GWO,31.45907458
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,10,ELRO,47.7578602404
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,11,PSO,31.6733367682
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,11,DE,39.4396026384
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,11,GWO,36.8960201358
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,11,ELRO,19.8991631064
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,12,PSO,10.9146540938
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,12,DE,39.1595055826
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,12,GWO,42.6789186174
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,12,ELRO,10.9445412486
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,13,PSO,11.6343933526
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,13,DE,29.9746356135
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,13,GWO,36.2828699972
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,13,ELRO,23.8789794493
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,14,PSO,12.3989891018
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,14,DE,34.6852307915
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,14,GWO,42.615330349
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,14,ELRO,28.8537423674
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,15,PSO,19.1644656179
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,15,DE,32.546144439
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,15,GWO,32.0273797897
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,15,ELRO,46.7627629339
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,16,PSO,24.9192353614
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,16,DE,61.5735506776
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,16,GWO,48.4523991285
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,16,ELRO,38.459183966
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,17,PSO,23.5842648017
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,17,DE,43.1139608755
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,17,GWO,57.9949645846
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,17,ELRO,43.7780484617
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,18,PSO,15.4832686791
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,18,DE,32.1696617138
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,18,GWO,39.498304818
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,18,ELRO,17.9092456127
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,19,PSO,16.9358199191
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,19,DE,33.6261820774
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,19,GWO,40.9766175072
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,19,ELRO,22.8840158988
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,20,PSO,36.8654076425
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,20,DE,41.5994456308
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,20,GWO,31.9018597675
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,20,ELRO,16.9142702011
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,21,PSO,21.7768988089
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,21,DE,23.8945210102
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,21,GWO,37.8577814119
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,21,ELRO,39.1500739575
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,22,PSO,29.9675664963
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,22,DE,34.7240841531
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,22,GWO,41.016391903
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,22,ELRO,51.7375090353
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,23,PSO,16.8753334483
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,23,DE,49.4917277491
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,23,GWO,62.8312171175
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,23,ELRO,25.868831209
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,24,PSO,16.7423501637
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,24,DE,40.7990450822
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,24,GWO,37.0982471334
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,24,ELRO,21.544940389
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,25,PSO,14.107389537
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,25,DE,42.6707315669
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,25,GWO,40.0850506954
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,25,ELRO,31.4945009255
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,26,PSO,23.052181776
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,26,DE,42.5908975065
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,26,GWO,60.1795437101
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,26,ELRO,42.7830890624
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,27,PSO,19.3658601791
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,27,DE,41.3582488003
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,27,GWO,50.3764466345
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,27,ELRO,19.8991633648
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,28,PSO,30.8629239867
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,28,DE,42.9721219151
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,28,GWO,51.1917529995
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,28,ELRO,55.3732644023
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,29,PSO,12.8123010305
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,29,DE,31.8557305974
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,29,GWO,35.1930673717
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,29,ELRO,36.8133460194
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,30,PSO,33.9418654639
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,30,DE,25.9718914287
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,30,GWO,32.7432718395
+10,2000,F7,Shifted Rastrigin,Multimodal Separable,30,ELRO,16.91428955
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,1,PSO,0.751143280692
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,1,DE,2.47718821993
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,1,GWO,5.77031665053
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,1,ELRO,2.81435243198
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,2,PSO,2.11995418176
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,2,DE,0.431250167147
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,2,GWO,4.17408961892
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,2,ELRO,2.31685084902
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,3,PSO,0.682180964404
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,3,DE,1.72764749438
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,3,GWO,2.88673920968
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,3,ELRO,2.31685152825
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,4,PSO,1.97366011538
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,4,DE,1.46408132416
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,4,GWO,3.65816824294
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,4,ELRO,2.31685059174
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,5,PSO,0.634537501904
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,5,DE,3.01153713711
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,5,GWO,5.40500676999
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,5,ELRO,0.000727527463429
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,6,PSO,2.23517706056
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,6,DE,0.994223300528
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,6,GWO,2.7102731196
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,6,ELRO,0.000754519855331
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,7,PSO,2.39216940599
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,7,DE,1.87029245273
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,7,GWO,5.96293220659
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,7,ELRO,2.31685135221
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,8,PSO,2.13819877293
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,8,DE,0.936220825019
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,8,GWO,10.9152719212
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,8,ELRO,0.000678887848963
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,9,PSO,1.35108831216
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,9,DE,0.214236637234
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,9,GWO,3.75772515488
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,9,ELRO,0.00074494395345
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,10,PSO,1.97720075116
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,10,DE,2.034987537
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,10,GWO,3.88109745787
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,10,ELRO,0.000723613404461
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,11,PSO,2.25777481124
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,11,DE,0.522478673796
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,11,GWO,2.9449846549
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,11,ELRO,0.000877291804955
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,12,PSO,0.961862174045
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,12,DE,1.44290600226
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,12,GWO,9.98467910261
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,12,ELRO,0.000894653989814
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,13,PSO,1.81778641818
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,13,DE,1.41631968819
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,13,GWO,10.8598137435
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,13,ELRO,0.000960213508748
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,14,PSO,1.5586328466
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,14,DE,0.413758082059
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,14,GWO,5.21740039744
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,14,ELRO,2.01331887265
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,15,PSO,1.7621362564
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,15,DE,0.254559913033
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,15,GWO,4.0549781671
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,15,ELRO,3.02711013167
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,16,PSO,1.90801767828
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,16,DE,4.74263005362
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,16,GWO,4.44177148127
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,16,ELRO,2.3168506925
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,17,PSO,1.9513489336
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,17,DE,0.568438286606
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,17,GWO,4.89494336369
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,17,ELRO,0.000838167899414
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,18,PSO,2.26422385721
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,18,DE,0.888293658121
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,18,GWO,11.4370791454
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,18,ELRO,0.000638241568165
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,19,PSO,2.57433417334
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,19,DE,1.06466618231
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,19,GWO,2.39525114457
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,19,ELRO,2.31685123986
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,20,PSO,2.53556605976
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,20,DE,0.632598230025
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,20,GWO,4.25487021809
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,20,ELRO,0.000579174985387
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,21,PSO,1.83095568764
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,21,DE,0.844671540138
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,21,GWO,4.04718935152
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,21,ELRO,2.57993016723
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,22,PSO,1.31585195694
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,22,DE,0.401362722981
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,22,GWO,14.2035432196
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,22,ELRO,0.00104641152484
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,23,PSO,3.12791307027
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,23,DE,0.650969308311
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,23,GWO,5.22978895239
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,23,ELRO,0.00078955367189
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,24,PSO,1.06430710904
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,24,DE,0.996295041164
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,24,GWO,10.2706553058
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,24,ELRO,0.000917825492604
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,25,PSO,2.28176599903
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,25,DE,0.386884769325
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,25,GWO,5.02576488786
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,25,ELRO,2.01331732971
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,26,PSO,1.05359734569
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,26,DE,3.45381352068
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,26,GWO,4.84310476507
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,26,ELRO,2.31685106583
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,27,PSO,0.269882541409
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,27,DE,0.404670116697
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,27,GWO,9.56175157266
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,27,ELRO,0.00101020631154
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,28,PSO,1.76990712444
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,28,DE,2.72811872141
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,28,GWO,4.55892963465
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,28,ELRO,2.81435162092
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,29,PSO,1.58896617897
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,29,DE,0.255315054926
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,29,GWO,4.72138893794
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,29,ELRO,0.000686569912173
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,30,PSO,0.914503239916
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,30,DE,1.19712812732
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,30,GWO,4.71769415315
+10,2000,F8,Shifted Ackley,Multimodal Non-Separable,30,ELRO,0.000813546792639
+10,2000,F9,Shifted Griewank,Multimodal Coupled,1,PSO,0.890228616334
+10,2000,F9,Shifted Griewank,Multimodal Coupled,1,DE,0.782776099392
+10,2000,F9,Shifted Griewank,Multimodal Coupled,1,GWO,2.63875373957
+10,2000,F9,Shifted Griewank,Multimodal Coupled,1,ELRO,0.0983989847342
+10,2000,F9,Shifted Griewank,Multimodal Coupled,2,PSO,0.734388046726
+10,2000,F9,Shifted Griewank,Multimodal Coupled,2,DE,0.852043178008
+10,2000,F9,Shifted Griewank,Multimodal Coupled,2,GWO,4.20697751691
+10,2000,F9,Shifted Griewank,Multimodal Coupled,2,ELRO,0.280680474267
+10,2000,F9,Shifted Griewank,Multimodal Coupled,3,PSO,0.992513149989
+10,2000,F9,Shifted Griewank,Multimodal Coupled,3,DE,0.717086145371
+10,2000,F9,Shifted Griewank,Multimodal Coupled,3,GWO,1.90615251783
+10,2000,F9,Shifted Griewank,Multimodal Coupled,3,ELRO,0.0418936757763
+10,2000,F9,Shifted Griewank,Multimodal Coupled,4,PSO,0.951465743235
+10,2000,F9,Shifted Griewank,Multimodal Coupled,4,DE,0.846631745867
+10,2000,F9,Shifted Griewank,Multimodal Coupled,4,GWO,3.28919918306
+10,2000,F9,Shifted Griewank,Multimodal Coupled,4,ELRO,0.130484213834
+10,2000,F9,Shifted Griewank,Multimodal Coupled,5,PSO,0.818776626552
+10,2000,F9,Shifted Griewank,Multimodal Coupled,5,DE,0.786430878734
+10,2000,F9,Shifted Griewank,Multimodal Coupled,5,GWO,2.65017813648
+10,2000,F9,Shifted Griewank,Multimodal Coupled,5,ELRO,0.0468123742857
+10,2000,F9,Shifted Griewank,Multimodal Coupled,6,PSO,0.80707638923
+10,2000,F9,Shifted Griewank,Multimodal Coupled,6,DE,0.608975701879
+10,2000,F9,Shifted Griewank,Multimodal Coupled,6,GWO,6.61477016296
+10,2000,F9,Shifted Griewank,Multimodal Coupled,6,ELRO,0.0443228919259
+10,2000,F9,Shifted Griewank,Multimodal Coupled,7,PSO,0.752365813379
+10,2000,F9,Shifted Griewank,Multimodal Coupled,7,DE,0.567411836309
+10,2000,F9,Shifted Griewank,Multimodal Coupled,7,GWO,4.35904261234
+10,2000,F9,Shifted Griewank,Multimodal Coupled,7,ELRO,0.174500337536
+10,2000,F9,Shifted Griewank,Multimodal Coupled,8,PSO,1.0620687633
+10,2000,F9,Shifted Griewank,Multimodal Coupled,8,DE,0.775642942597
+10,2000,F9,Shifted Griewank,Multimodal Coupled,8,GWO,2.51893965974
+10,2000,F9,Shifted Griewank,Multimodal Coupled,8,ELRO,0.359307721022
+10,2000,F9,Shifted Griewank,Multimodal Coupled,9,PSO,0.968547100933
+10,2000,F9,Shifted Griewank,Multimodal Coupled,9,DE,0.601613885144
+10,2000,F9,Shifted Griewank,Multimodal Coupled,9,GWO,1.63431385926
+10,2000,F9,Shifted Griewank,Multimodal Coupled,9,ELRO,0.268266421408
+10,2000,F9,Shifted Griewank,Multimodal Coupled,10,PSO,1.00024556327
+10,2000,F9,Shifted Griewank,Multimodal Coupled,10,DE,0.812097181999
+10,2000,F9,Shifted Griewank,Multimodal Coupled,10,GWO,5.08586999973
+10,2000,F9,Shifted Griewank,Multimodal Coupled,10,ELRO,0.140205627965
+10,2000,F9,Shifted Griewank,Multimodal Coupled,11,PSO,0.515100626123
+10,2000,F9,Shifted Griewank,Multimodal Coupled,11,DE,0.807960562785
+10,2000,F9,Shifted Griewank,Multimodal Coupled,11,GWO,5.05094983445
+10,2000,F9,Shifted Griewank,Multimodal Coupled,11,ELRO,0.253365120914
+10,2000,F9,Shifted Griewank,Multimodal Coupled,12,PSO,0.851730881477
+10,2000,F9,Shifted Griewank,Multimodal Coupled,12,DE,0.615661616625
+10,2000,F9,Shifted Griewank,Multimodal Coupled,12,GWO,17.181918236
+10,2000,F9,Shifted Griewank,Multimodal Coupled,12,ELRO,0.0123210509413
+10,2000,F9,Shifted Griewank,Multimodal Coupled,13,PSO,0.746898787544
+10,2000,F9,Shifted Griewank,Multimodal Coupled,13,DE,1.00061570753
+10,2000,F9,Shifted Griewank,Multimodal Coupled,13,GWO,2.12137931078
+10,2000,F9,Shifted Griewank,Multimodal Coupled,13,ELRO,0.103259300046
+10,2000,F9,Shifted Griewank,Multimodal Coupled,14,PSO,0.982079567915
+10,2000,F9,Shifted Griewank,Multimodal Coupled,14,DE,1.56079201714
+10,2000,F9,Shifted Griewank,Multimodal Coupled,14,GWO,1.93895945131
+10,2000,F9,Shifted Griewank,Multimodal Coupled,14,ELRO,0.0419024468789
+10,2000,F9,Shifted Griewank,Multimodal Coupled,15,PSO,1.00116884372
+10,2000,F9,Shifted Griewank,Multimodal Coupled,15,DE,0.794193209052
+10,2000,F9,Shifted Griewank,Multimodal Coupled,15,GWO,4.58239967774
+10,2000,F9,Shifted Griewank,Multimodal Coupled,15,ELRO,0.108335056748
+10,2000,F9,Shifted Griewank,Multimodal Coupled,16,PSO,0.955799583583
+10,2000,F9,Shifted Griewank,Multimodal Coupled,16,DE,0.80009483185
+10,2000,F9,Shifted Griewank,Multimodal Coupled,16,GWO,6.81673073772
+10,2000,F9,Shifted Griewank,Multimodal Coupled,16,ELRO,0.108219065843
+10,2000,F9,Shifted Griewank,Multimodal Coupled,17,PSO,0.996154274543
+10,2000,F9,Shifted Griewank,Multimodal Coupled,17,DE,0.968690573961
+10,2000,F9,Shifted Griewank,Multimodal Coupled,17,GWO,7.7226994938
+10,2000,F9,Shifted Griewank,Multimodal Coupled,17,ELRO,0.297711977658
+10,2000,F9,Shifted Griewank,Multimodal Coupled,18,PSO,0.944395022558
+10,2000,F9,Shifted Griewank,Multimodal Coupled,18,DE,0.891776493129
+10,2000,F9,Shifted Griewank,Multimodal Coupled,18,GWO,5.07378971274
+10,2000,F9,Shifted Griewank,Multimodal Coupled,18,ELRO,0.0344225674627
+10,2000,F9,Shifted Griewank,Multimodal Coupled,19,PSO,1.0244108949
+10,2000,F9,Shifted Griewank,Multimodal Coupled,19,DE,0.634649322526
+10,2000,F9,Shifted Griewank,Multimodal Coupled,19,GWO,12.0253087118
+10,2000,F9,Shifted Griewank,Multimodal Coupled,19,ELRO,0.115640742324
+10,2000,F9,Shifted Griewank,Multimodal Coupled,20,PSO,1.01980923734
+10,2000,F9,Shifted Griewank,Multimodal Coupled,20,DE,0.643885098037
+10,2000,F9,Shifted Griewank,Multimodal Coupled,20,GWO,1.25574094469
+10,2000,F9,Shifted Griewank,Multimodal Coupled,20,ELRO,0.201936744845
+10,2000,F9,Shifted Griewank,Multimodal Coupled,21,PSO,0.872781311634
+10,2000,F9,Shifted Griewank,Multimodal Coupled,21,DE,0.66057498789
+10,2000,F9,Shifted Griewank,Multimodal Coupled,21,GWO,4.6013416491
+10,2000,F9,Shifted Griewank,Multimodal Coupled,21,ELRO,0.312606209553
+10,2000,F9,Shifted Griewank,Multimodal Coupled,22,PSO,0.727506813549
+10,2000,F9,Shifted Griewank,Multimodal Coupled,22,DE,0.456440833892
+10,2000,F9,Shifted Griewank,Multimodal Coupled,22,GWO,3.6311275176
+10,2000,F9,Shifted Griewank,Multimodal Coupled,22,ELRO,0.115734557873
+10,2000,F9,Shifted Griewank,Multimodal Coupled,23,PSO,0.967676399602
+10,2000,F9,Shifted Griewank,Multimodal Coupled,23,DE,0.664478364546
+10,2000,F9,Shifted Griewank,Multimodal Coupled,23,GWO,4.08242110932
+10,2000,F9,Shifted Griewank,Multimodal Coupled,23,ELRO,0.101027027096
+10,2000,F9,Shifted Griewank,Multimodal Coupled,24,PSO,0.84737330493
+10,2000,F9,Shifted Griewank,Multimodal Coupled,24,DE,0.750146995736
+10,2000,F9,Shifted Griewank,Multimodal Coupled,24,GWO,4.85139703569
+10,2000,F9,Shifted Griewank,Multimodal Coupled,24,ELRO,0.216417495833
+10,2000,F9,Shifted Griewank,Multimodal Coupled,25,PSO,0.822733892426
+10,2000,F9,Shifted Griewank,Multimodal Coupled,25,DE,0.851931859133
+10,2000,F9,Shifted Griewank,Multimodal Coupled,25,GWO,3.78649116471
+10,2000,F9,Shifted Griewank,Multimodal Coupled,25,ELRO,0.147688560157
+10,2000,F9,Shifted Griewank,Multimodal Coupled,26,PSO,0.871757078223
+10,2000,F9,Shifted Griewank,Multimodal Coupled,26,DE,0.887535477344
+10,2000,F9,Shifted Griewank,Multimodal Coupled,26,GWO,12.4124918693
+10,2000,F9,Shifted Griewank,Multimodal Coupled,26,ELRO,0.216581701981
+10,2000,F9,Shifted Griewank,Multimodal Coupled,27,PSO,1.01817337447
+10,2000,F9,Shifted Griewank,Multimodal Coupled,27,DE,0.883792006757
+10,2000,F9,Shifted Griewank,Multimodal Coupled,27,GWO,1.1956348395
+10,2000,F9,Shifted Griewank,Multimodal Coupled,27,ELRO,0.122949784145
+10,2000,F9,Shifted Griewank,Multimodal Coupled,28,PSO,0.947806903808
+10,2000,F9,Shifted Griewank,Multimodal Coupled,28,DE,0.724192747894
+10,2000,F9,Shifted Griewank,Multimodal Coupled,28,GWO,3.26522985806
+10,2000,F9,Shifted Griewank,Multimodal Coupled,28,ELRO,0.307380070034
+10,2000,F9,Shifted Griewank,Multimodal Coupled,29,PSO,1.05169846725
+10,2000,F9,Shifted Griewank,Multimodal Coupled,29,DE,0.625622395263
+10,2000,F9,Shifted Griewank,Multimodal Coupled,29,GWO,2.02479811118
+10,2000,F9,Shifted Griewank,Multimodal Coupled,29,ELRO,0.0566608734175
+10,2000,F9,Shifted Griewank,Multimodal Coupled,30,PSO,0.963762357216
+10,2000,F9,Shifted Griewank,Multimodal Coupled,30,DE,0.927057077911
+10,2000,F9,Shifted Griewank,Multimodal Coupled,30,GWO,1.86077951225
+10,2000,F9,Shifted Griewank,Multimodal Coupled,30,ELRO,0.135313347591
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,1,PSO,0.0117840338607
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,1,DE,0.192604544736
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,1,GWO,2.21213937026
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,1,ELRO,0.97371162404
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,2,PSO,0.0267129096386
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,2,DE,0.00296341313748
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,2,GWO,4.18655897578
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,2,ELRO,2.97774937308
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,3,PSO,0.0474714284352
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,3,DE,0.00523218424702
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,3,GWO,1.52026222588
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,3,ELRO,0.908648335064
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,4,PSO,0.00639883077958
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,4,DE,0.00613525961311
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,4,GWO,1.34394900593
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,4,ELRO,3.90981747221
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,5,PSO,0.00870997728558
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,5,DE,0.0172278413007
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,5,GWO,1.97577681276
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,5,ELRO,4.54565833206
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,6,PSO,0.0938088945315
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,6,DE,0.0513586304813
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,6,GWO,0.472218636695
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,6,ELRO,9.02054744223
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,7,PSO,0.0222586368809
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,7,DE,0.465393378291
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,7,GWO,1.71147723127
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,7,ELRO,1.42803580993
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,8,PSO,0.0434349371099
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,8,DE,0.0201566413702
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,8,GWO,1.34107223595
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,8,ELRO,3.34252401465
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,9,PSO,0.00475835766084
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,9,DE,0.0179641650423
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,9,GWO,1.17503040577
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,9,ELRO,1.9343564052e-07
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,10,PSO,0.0148503496135
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,10,DE,0.0532065235148
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,10,GWO,2.4161693481
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,10,ELRO,0.454324046984
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,11,PSO,0.102197418745
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,11,DE,0.0191632201498
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,11,GWO,0.794433287131
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,11,ELRO,4.77055968431
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,12,PSO,0.00801410741943
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,12,DE,0.0161558249127
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,12,GWO,1.29383369339
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,12,ELRO,2.63639480482
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,13,PSO,0.00959261174752
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,13,DE,0.00907024572268
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,13,GWO,4.99702710187
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,13,ELRO,4.42877419625
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,14,PSO,0.0305086220564
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,14,DE,0.0232348056428
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,14,GWO,4.35987523497
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,14,ELRO,0.908648062854
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,15,PSO,0.031995539241
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,15,DE,0.0773183194766
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,15,GWO,1.27411512655
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,15,ELRO,1.61477725563
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,16,PSO,0.0166903510751
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,16,DE,0.0322618996648
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,16,GWO,1.30655991288
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,16,ELRO,0.454324060783
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,17,PSO,0.0230449458464
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,17,DE,0.0524268902261
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,17,GWO,0.921816465054
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,17,ELRO,0.4543240382
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,18,PSO,0.0311820161383
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,18,DE,0.00163367721422
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,18,GWO,0.844977537737
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,18,ELRO,0.454324050784
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,19,PSO,0.115745367532
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,19,DE,0.0056841449921
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,19,GWO,5.1100667294
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,19,ELRO,1.36297210749
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,20,PSO,0.01104147711
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,20,DE,0.00790502659648
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,20,GWO,1.74750945131
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,20,ELRO,0.4543240351
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,21,PSO,0.0392528739772
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,21,DE,0.00555499687392
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,21,GWO,2.41730949671
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,21,ELRO,0.454324079842
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,22,PSO,0.00998625343245
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,22,DE,0.0901874299182
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,22,GWO,1.23590851303
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,22,ELRO,0.454324059389
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,23,PSO,0.0346558097162
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,23,DE,0.0137415057964
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,23,GWO,2.61998804961
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,23,ELRO,3.34252406826
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,24,PSO,0.0359940511642
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,24,DE,0.0698236438245
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,24,GWO,0.746128372862
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,24,ELRO,9.4288393201
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,25,PSO,0.0589400746743
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,25,DE,0.0104149825292
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,25,GWO,2.12426054931
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,25,ELRO,2.63639472682
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,26,PSO,0.013870838129
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,26,DE,0.00314034690343
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,26,GWO,0.685595284646
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,26,ELRO,3.5450428325
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,27,PSO,0.0128544188225
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,27,DE,0.00602358470069
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,27,GWO,0.983941183293
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,27,ELRO,3.38472425267
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,28,PSO,0.0194799493276
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,28,DE,0.104113428653
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,28,GWO,1.18768820165
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,28,ELRO,1.11161767787e-08
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,29,PSO,0.0438036892026
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,29,DE,0.0939386812011
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,29,GWO,5.56621650915
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,29,ELRO,0.454324057021
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,30,PSO,0.0335054418118
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,30,DE,0.000743731298803
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,30,GWO,1.27020726107
+10,2000,F10,Shifted Levy,Multimodal Complex Valley,30,ELRO,1.61477726287
+30,6000,F1,Shifted Sphere,Unimodal Separable,1,PSO,41.8832842909
+30,6000,F1,Shifted Sphere,Unimodal Separable,1,DE,20.0805974248
+30,6000,F1,Shifted Sphere,Unimodal Separable,1,GWO,6133.27137201
+30,6000,F1,Shifted Sphere,Unimodal Separable,1,ELRO,1.23131456404e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,2,PSO,106.294063271
+30,6000,F1,Shifted Sphere,Unimodal Separable,2,DE,525.465615348
+30,6000,F1,Shifted Sphere,Unimodal Separable,2,GWO,6546.18244457
+30,6000,F1,Shifted Sphere,Unimodal Separable,2,ELRO,1.60436881179e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,3,PSO,68.1554360211
+30,6000,F1,Shifted Sphere,Unimodal Separable,3,DE,20.7221526134
+30,6000,F1,Shifted Sphere,Unimodal Separable,3,GWO,12111.2513709
+30,6000,F1,Shifted Sphere,Unimodal Separable,3,ELRO,1.21246027901e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,4,PSO,92.7619122951
+30,6000,F1,Shifted Sphere,Unimodal Separable,4,DE,61.5560659622
+30,6000,F1,Shifted Sphere,Unimodal Separable,4,GWO,8482.89670813
+30,6000,F1,Shifted Sphere,Unimodal Separable,4,ELRO,1.17441327959e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,5,PSO,24.3721553555
+30,6000,F1,Shifted Sphere,Unimodal Separable,5,DE,400.54594219
+30,6000,F1,Shifted Sphere,Unimodal Separable,5,GWO,9692.06461825
+30,6000,F1,Shifted Sphere,Unimodal Separable,5,ELRO,1.12045201149e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,6,PSO,93.6489515805
+30,6000,F1,Shifted Sphere,Unimodal Separable,6,DE,159.727942893
+30,6000,F1,Shifted Sphere,Unimodal Separable,6,GWO,13930.2149422
+30,6000,F1,Shifted Sphere,Unimodal Separable,6,ELRO,1.28567789534e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,7,PSO,107.140077706
+30,6000,F1,Shifted Sphere,Unimodal Separable,7,DE,111.595967234
+30,6000,F1,Shifted Sphere,Unimodal Separable,7,GWO,6603.11313999
+30,6000,F1,Shifted Sphere,Unimodal Separable,7,ELRO,1.06383563282e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,8,PSO,85.1049979519
+30,6000,F1,Shifted Sphere,Unimodal Separable,8,DE,83.669764787
+30,6000,F1,Shifted Sphere,Unimodal Separable,8,GWO,10079.8512516
+30,6000,F1,Shifted Sphere,Unimodal Separable,8,ELRO,1.7502078094e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,9,PSO,91.4060412019
+30,6000,F1,Shifted Sphere,Unimodal Separable,9,DE,109.654763955
+30,6000,F1,Shifted Sphere,Unimodal Separable,9,GWO,8627.62886448
+30,6000,F1,Shifted Sphere,Unimodal Separable,9,ELRO,1.1106230754e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,10,PSO,30.4876366939
+30,6000,F1,Shifted Sphere,Unimodal Separable,10,DE,35.424708507
+30,6000,F1,Shifted Sphere,Unimodal Separable,10,GWO,8324.02668046
+30,6000,F1,Shifted Sphere,Unimodal Separable,10,ELRO,1.32306951431e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,11,PSO,59.7997678167
+30,6000,F1,Shifted Sphere,Unimodal Separable,11,DE,74.2925310873
+30,6000,F1,Shifted Sphere,Unimodal Separable,11,GWO,4745.35743713
+30,6000,F1,Shifted Sphere,Unimodal Separable,11,ELRO,1.48112025268e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,12,PSO,49.5210439521
+30,6000,F1,Shifted Sphere,Unimodal Separable,12,DE,40.117491387
+30,6000,F1,Shifted Sphere,Unimodal Separable,12,GWO,7466.68057835
+30,6000,F1,Shifted Sphere,Unimodal Separable,12,ELRO,1.26464883567e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,13,PSO,57.5776805973
+30,6000,F1,Shifted Sphere,Unimodal Separable,13,DE,585.785081408
+30,6000,F1,Shifted Sphere,Unimodal Separable,13,GWO,5586.78823208
+30,6000,F1,Shifted Sphere,Unimodal Separable,13,ELRO,1.37158007928e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,14,PSO,52.7707392747
+30,6000,F1,Shifted Sphere,Unimodal Separable,14,DE,108.491082983
+30,6000,F1,Shifted Sphere,Unimodal Separable,14,GWO,8476.23923417
+30,6000,F1,Shifted Sphere,Unimodal Separable,14,ELRO,1.11720010785e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,15,PSO,65.3206858128
+30,6000,F1,Shifted Sphere,Unimodal Separable,15,DE,64.2679988361
+30,6000,F1,Shifted Sphere,Unimodal Separable,15,GWO,8224.7230977
+30,6000,F1,Shifted Sphere,Unimodal Separable,15,ELRO,1.02609004284e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,16,PSO,46.2959856368
+30,6000,F1,Shifted Sphere,Unimodal Separable,16,DE,8.02941688743
+30,6000,F1,Shifted Sphere,Unimodal Separable,16,GWO,9372.41014294
+30,6000,F1,Shifted Sphere,Unimodal Separable,16,ELRO,1.2765849924e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,17,PSO,34.5590383142
+30,6000,F1,Shifted Sphere,Unimodal Separable,17,DE,261.005020059
+30,6000,F1,Shifted Sphere,Unimodal Separable,17,GWO,7107.63686567
+30,6000,F1,Shifted Sphere,Unimodal Separable,17,ELRO,1.40452357926e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,18,PSO,16.0548379773
+30,6000,F1,Shifted Sphere,Unimodal Separable,18,DE,34.2930984041
+30,6000,F1,Shifted Sphere,Unimodal Separable,18,GWO,6140.32413919
+30,6000,F1,Shifted Sphere,Unimodal Separable,18,ELRO,1.17320417773e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,19,PSO,74.1277724749
+30,6000,F1,Shifted Sphere,Unimodal Separable,19,DE,17.0054684046
+30,6000,F1,Shifted Sphere,Unimodal Separable,19,GWO,5107.47035792
+30,6000,F1,Shifted Sphere,Unimodal Separable,19,ELRO,1.50036005875e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,20,PSO,40.9802476981
+30,6000,F1,Shifted Sphere,Unimodal Separable,20,DE,9.93791829649
+30,6000,F1,Shifted Sphere,Unimodal Separable,20,GWO,13007.7277939
+30,6000,F1,Shifted Sphere,Unimodal Separable,20,ELRO,1.53487912937e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,21,PSO,75.6931123347
+30,6000,F1,Shifted Sphere,Unimodal Separable,21,DE,63.8260706567
+30,6000,F1,Shifted Sphere,Unimodal Separable,21,GWO,3691.12198325
+30,6000,F1,Shifted Sphere,Unimodal Separable,21,ELRO,1.42400477606e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,22,PSO,28.3312544633
+30,6000,F1,Shifted Sphere,Unimodal Separable,22,DE,43.4864375381
+30,6000,F1,Shifted Sphere,Unimodal Separable,22,GWO,5659.22341588
+30,6000,F1,Shifted Sphere,Unimodal Separable,22,ELRO,1.64679295037e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,23,PSO,28.6006213056
+30,6000,F1,Shifted Sphere,Unimodal Separable,23,DE,154.917131056
+30,6000,F1,Shifted Sphere,Unimodal Separable,23,GWO,9628.05034102
+30,6000,F1,Shifted Sphere,Unimodal Separable,23,ELRO,1.32237763683e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,24,PSO,54.4423727661
+30,6000,F1,Shifted Sphere,Unimodal Separable,24,DE,32.3125491606
+30,6000,F1,Shifted Sphere,Unimodal Separable,24,GWO,8188.39640489
+30,6000,F1,Shifted Sphere,Unimodal Separable,24,ELRO,1.54314446648e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,25,PSO,51.9902432083
+30,6000,F1,Shifted Sphere,Unimodal Separable,25,DE,99.9585222983
+30,6000,F1,Shifted Sphere,Unimodal Separable,25,GWO,18185.2705116
+30,6000,F1,Shifted Sphere,Unimodal Separable,25,ELRO,1.54689020737e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,26,PSO,58.7377237677
+30,6000,F1,Shifted Sphere,Unimodal Separable,26,DE,476.416555239
+30,6000,F1,Shifted Sphere,Unimodal Separable,26,GWO,2524.87627337
+30,6000,F1,Shifted Sphere,Unimodal Separable,26,ELRO,1.60259338274e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,27,PSO,89.1927075751
+30,6000,F1,Shifted Sphere,Unimodal Separable,27,DE,68.0402233744
+30,6000,F1,Shifted Sphere,Unimodal Separable,27,GWO,14026.7489265
+30,6000,F1,Shifted Sphere,Unimodal Separable,27,ELRO,1.57966897512e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,28,PSO,100.381832923
+30,6000,F1,Shifted Sphere,Unimodal Separable,28,DE,56.5593507803
+30,6000,F1,Shifted Sphere,Unimodal Separable,28,GWO,4512.77507712
+30,6000,F1,Shifted Sphere,Unimodal Separable,28,ELRO,1.12371108551e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,29,PSO,103.635708848
+30,6000,F1,Shifted Sphere,Unimodal Separable,29,DE,1057.51240892
+30,6000,F1,Shifted Sphere,Unimodal Separable,29,GWO,11631.1025221
+30,6000,F1,Shifted Sphere,Unimodal Separable,29,ELRO,1.51540357127e-05
+30,6000,F1,Shifted Sphere,Unimodal Separable,30,PSO,60.3824103002
+30,6000,F1,Shifted Sphere,Unimodal Separable,30,DE,84.9598649262
+30,6000,F1,Shifted Sphere,Unimodal Separable,30,GWO,9949.43401654
+30,6000,F1,Shifted Sphere,Unimodal Separable,30,ELRO,1.3721928469e-05
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,PSO,3.22866021263
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,DE,0.972839295538
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,GWO,50.1560256653
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,1,ELRO,0.00188006179244
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,PSO,2.07025429592
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,DE,1.82260669124
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,GWO,87.2549305711
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,2,ELRO,0.00174976242946
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,PSO,4.77739942943
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,DE,5.42972947756
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,GWO,78.4166171374
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,3,ELRO,0.00157275649553
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,PSO,3.10211325686
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,DE,0.661816194597
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,GWO,67.4151341831
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,4,ELRO,0.00238949036321
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,PSO,3.51294881693
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,DE,2.16532634484
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,GWO,76.4434555012
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,5,ELRO,0.00196794289246
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,PSO,4.33092721656
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,DE,1.78810782909
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,GWO,66.9301553613
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,6,ELRO,0.00180079727423
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,PSO,1.98125012936
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,DE,1.2044178206
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,GWO,65.6599553141
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,7,ELRO,0.00165725091727
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,PSO,2.54239456774
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,DE,0.955550695464
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,GWO,78.1349437467
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,8,ELRO,0.00172063886557
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,PSO,2.77040500459
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,DE,1.17749756803
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,GWO,95.6050808632
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,9,ELRO,0.00199798578166
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,PSO,2.54606432201
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,DE,1.18741603384
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,GWO,63.1771369282
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,10,ELRO,0.00178090113233
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,PSO,3.43676168861
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,DE,0.766449530129
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,GWO,90.5105543751
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,11,ELRO,0.00196715802594
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,PSO,2.91071001194
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,DE,2.15579356419
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,GWO,68.0469194001
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,12,ELRO,0.00290961254512
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,PSO,1.64354710491
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,DE,1.16844606328
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,GWO,68.1539485781
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,13,ELRO,0.0015178635477
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,PSO,1.58269365381
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,DE,3.88476021588
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,GWO,86.1419183948
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,14,ELRO,0.00220397905121
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,PSO,1.232105386
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,DE,2.62239988461
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,GWO,68.8753390035
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,15,ELRO,0.00178882511996
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,PSO,2.48245802746
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,DE,1.61377025856
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,GWO,69.720844672
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,16,ELRO,0.00185668870458
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,PSO,5.44632196475
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,DE,2.79316863932
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,GWO,80.3930709809
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,17,ELRO,0.00185737837357
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,PSO,3.13867366738
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,DE,1.68274831563
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,GWO,93.9686049167
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,18,ELRO,0.00164989477838
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,PSO,2.55168248288
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,DE,2.23921174327
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,GWO,74.5001200169
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,19,ELRO,0.00221485396762
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,PSO,3.01205850627
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,DE,0.758003538368
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,GWO,79.1517543513
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,20,ELRO,0.00163255149336
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,PSO,4.48089583379
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,DE,0.648892569721
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,GWO,60.8134808572
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,21,ELRO,0.0015886390597
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,PSO,1.79007722214
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,DE,0.531293563536
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,GWO,77.3755558585
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,22,ELRO,0.00182575449185
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,PSO,2.76629815033
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,DE,1.97899505763
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,GWO,67.0224838848
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,23,ELRO,0.0016604327531
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,PSO,1.49736801141
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,DE,0.700323246568
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,GWO,85.8263719233
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,24,ELRO,0.00177941426534
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,PSO,3.27369790212
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,DE,1.54629841097
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,GWO,66.0787980671
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,25,ELRO,0.00267635704142
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,PSO,3.03787700532
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,DE,1.49806294045
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,GWO,65.4813569407
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,26,ELRO,0.00189478719565
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,PSO,1.51962148148
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,DE,1.34477244584
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,GWO,76.8856070064
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,27,ELRO,0.00182963743954
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,PSO,2.81970818628
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,DE,1.26275809461
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,GWO,87.1699483719
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,28,ELRO,0.00177904769784
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,PSO,1.64035850725
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,DE,1.16156975875
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,GWO,90.2743704281
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,29,ELRO,0.00190143074666
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,PSO,1.52471413094
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,DE,0.563236408785
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,GWO,85.7841114392
+30,6000,F2,Shifted Schwefel 2.22,Unimodal Separable,30,ELRO,0.00211592557202
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,PSO,1026194.67026
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,DE,84185.3778813
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,GWO,263643098.362
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,1,ELRO,0.809324456485
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,PSO,844721.202775
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,DE,49928.8684009
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,GWO,26724177.2424
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,2,ELRO,1.5575579756
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,PSO,1430596.60537
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,DE,211410.155447
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,GWO,109355713.133
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,3,ELRO,2.14139372201
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,PSO,287701.122152
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,DE,53643.2169931
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,GWO,189642816.364
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,4,ELRO,1.39897260636
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,PSO,570786.067982
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,DE,1013291.76169
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,GWO,37742348.4781
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,5,ELRO,1.28444478919
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,PSO,170161.136122
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,DE,115639.681722
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,GWO,112220947.163
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,6,ELRO,0.698876137332
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,PSO,280491.277318
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,DE,982199.140642
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,GWO,109269932.19
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,7,ELRO,1.00257054686
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,PSO,557316.442756
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,DE,418132.543505
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,GWO,315453849.227
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,8,ELRO,0.898375401967
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,PSO,128711.555388
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,DE,1305116.81156
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,GWO,29144847.3345
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,9,ELRO,2.21100885943
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,PSO,382600.381503
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,DE,81082.7706095
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,GWO,232872482.429
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,10,ELRO,1.44622536527
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,PSO,267457.836711
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,DE,35986.7783204
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,GWO,37578326.7435
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,11,ELRO,1.43257806977
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,PSO,615546.561438
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,DE,289644.598223
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,GWO,118638805.83
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,12,ELRO,0.850889917036
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,PSO,477592.853738
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,DE,204263.012896
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,GWO,37999390.4155
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,13,ELRO,0.902660315842
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,PSO,413505.049598
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,DE,41460.7873577
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,GWO,112487762.165
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,14,ELRO,1.54234960805
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,PSO,318845.095512
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,DE,251458.065935
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,GWO,101393173.952
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,15,ELRO,0.628221154683
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,PSO,310660.787455
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,DE,211349.133678
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,GWO,40896928.2252
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,16,ELRO,1.4412394759
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,PSO,327683.907664
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,DE,301013.539081
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,GWO,32012051.5006
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,17,ELRO,1.45531060014
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,PSO,219516.108124
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,DE,95391.9314649
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,GWO,115099693.768
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,18,ELRO,0.824074745761
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,PSO,180324.948041
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,DE,234114.864299
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,GWO,185802174.537
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,19,ELRO,1.06130091565
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,PSO,287540.824386
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,DE,155845.775824
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,GWO,196155731.794
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,20,ELRO,1.48138530751
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,PSO,618283.731427
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,DE,56905.7577834
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,GWO,32464862.5337
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,21,ELRO,2.20891354771
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,PSO,371965.887161
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,DE,11602.3992839
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,GWO,37742848.2969
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,22,ELRO,1.59683187562
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,PSO,267863.984676
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,DE,43732.6995128
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,GWO,269051558.972
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,23,ELRO,1.16015618559
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,PSO,93944.1940566
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,DE,670345.036325
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,GWO,39425190.2473
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,24,ELRO,1.48792288315
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,PSO,259072.952717
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,DE,290022.545916
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,GWO,271577427.111
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,25,ELRO,0.730090911074
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,PSO,369594.854796
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,DE,101620.519318
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,GWO,38511146.1904
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,26,ELRO,1.13998749545
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,PSO,177306.142318
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,DE,978246.464805
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,GWO,36903687.6562
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,27,ELRO,1.22036101516
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,PSO,332851.2554
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,DE,129648.219862
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,GWO,116167094.143
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,28,ELRO,1.84141510025
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,PSO,170005.17626
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,DE,17020.1508939
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,GWO,113165984.714
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,29,ELRO,1.53370698185
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,PSO,136975.900161
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,DE,309995.088375
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,GWO,43499115.2259
+30,6000,F3,Shifted Ellipsoid,Ill-Conditioned Unimodal,30,ELRO,0.493627332109
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,1,PSO,6341.77943269
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,1,DE,330524.847165
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,1,GWO,4341027.36162
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,1,ELRO,140.398762813
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,2,PSO,5340.89113128
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,2,DE,269078.553207
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,2,GWO,5836805.83324
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,2,ELRO,166.807668836
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,3,PSO,1819.09291857
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,3,DE,272820.94887
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,3,GWO,2702502.61962
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,3,ELRO,76.3789544533
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,4,PSO,5813.57078405
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,4,DE,289045.929997
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,4,GWO,5051501.83986
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,4,ELRO,15.8175550033
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,5,PSO,2748.66834829
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,5,DE,34451.7448026
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,5,GWO,9532036.65825
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,5,ELRO,23.564608921
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,6,PSO,4519.71122733
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,6,DE,147222.739137
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,6,GWO,3167511.2227
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,6,ELRO,87.0357545854
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,7,PSO,4665.64777675
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,7,DE,36274.8688514
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,7,GWO,9220258.17046
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,7,ELRO,79.5417814005
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,8,PSO,1521.99361016
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,8,DE,445971.582281
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,8,GWO,1857657.53301
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,8,ELRO,71.8565242331
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,9,PSO,1847.15833137
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,9,DE,189351.036894
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,9,GWO,1738891.3548
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,9,ELRO,27.0253786876
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,10,PSO,4861.38230435
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,10,DE,140592.659815
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,10,GWO,4502046.63328
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,10,ELRO,24.7965705823
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,11,PSO,2646.94174095
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,11,DE,18531.23539
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,11,GWO,4656757.62674
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,11,ELRO,78.7670166546
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,12,PSO,3162.70315866
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,12,DE,324156.911558
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,12,GWO,2163779.42569
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,12,ELRO,109.272122387
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,13,PSO,3583.29679747
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,13,DE,14494.2443991
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,13,GWO,913354.764069
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,13,ELRO,198.577363946
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,14,PSO,9162.85469988
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,14,DE,47206.7929835
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,14,GWO,4048133.24668
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,14,ELRO,58.9898370883
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,15,PSO,19166.4435946
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,15,DE,525359.213535
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,15,GWO,3153943.31154
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,15,ELRO,74.2933995033
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,16,PSO,2595.94129914
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,16,DE,73567.5009277
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,16,GWO,10283760.0063
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,16,ELRO,19.4282675665
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,17,PSO,3232.06397587
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,17,DE,23325.6191441
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,17,GWO,6559169.90575
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,17,ELRO,126.745129143
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,18,PSO,4022.00107496
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,18,DE,19751.4687458
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,18,GWO,17882697.4218
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,18,ELRO,82.0561052881
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,19,PSO,1858.04732698
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,19,DE,111468.739993
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,19,GWO,4188070.7343
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,19,ELRO,74.92485588
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,20,PSO,3423.78132798
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,20,DE,16249.6829411
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,20,GWO,12141992.2196
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,20,ELRO,71.9098009231
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,21,PSO,2043.54541075
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,21,DE,48140.8600763
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,21,GWO,4643990.62905
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,21,ELRO,279.260710562
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,22,PSO,5599.33604375
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,22,DE,33872.8404383
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,22,GWO,3271677.71029
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,22,ELRO,69.3635758059
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,23,PSO,4298.18569724
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,23,DE,5167.85858176
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,23,GWO,1041414.45723
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,23,ELRO,74.2652361295
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,24,PSO,3070.5298945
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,24,DE,5874.90009332
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,24,GWO,2823812.90498
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,24,ELRO,65.5421766711
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,25,PSO,1516.83219217
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,25,DE,62214.7350933
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,25,GWO,7320471.73024
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,25,ELRO,73.9152160771
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,26,PSO,9936.06963562
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,26,DE,108518.36059
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,26,GWO,5586430.3157
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,26,ELRO,72.597434089
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,27,PSO,9388.16632046
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,27,DE,80032.5202957
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,27,GWO,5413333.6417
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,27,ELRO,75.0182787169
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,28,PSO,4018.17529384
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,28,DE,245149.567939
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,28,GWO,13542829.6744
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,28,ELRO,79.6994702346
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,29,PSO,1494.53376449
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,29,DE,37262.1500024
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,29,GWO,5474803.78595
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,29,ELRO,324.097727533
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,30,PSO,10531.5563396
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,30,DE,431526.347011
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,30,GWO,11364422.6981
+30,6000,F4,Shifted Rosenbrock,Non-Separable Valley,30,ELRO,0.0379862309617
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,PSO,8067.75708475
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,DE,6349.96278367
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,GWO,18353.4768693
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,1,ELRO,255.996799061
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,PSO,5498.09525956
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,DE,6401.5472985
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,GWO,14118.7608996
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,2,ELRO,164.140543938
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,PSO,4480.24217741
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,DE,9264.33468293
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,GWO,17534.2592639
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,3,ELRO,169.413679069
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,PSO,4477.60764143
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,DE,7422.62285346
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,GWO,16282.0975604
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,4,ELRO,38.0504314768
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,PSO,3680.73286775
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,DE,4507.14046181
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,GWO,25231.7444717
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,5,ELRO,56.0144503689
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,PSO,4685.6845179
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,DE,3278.15217879
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,GWO,13273.6276201
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,6,ELRO,24.2258370174
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,PSO,6983.28049463
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,DE,4189.51403691
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,GWO,23172.6193379
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,7,ELRO,76.8742777236
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,PSO,4383.68202621
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,DE,12940.0582896
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,GWO,18089.9452557
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,8,ELRO,52.4632442421
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,PSO,5776.80739428
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,DE,2279.89254116
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,GWO,15553.9257962
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,9,ELRO,78.3968141255
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,PSO,5553.54592416
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,DE,5624.93856627
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,GWO,23091.885237
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,10,ELRO,52.0520112164
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,PSO,4242.73670663
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,DE,4581.46201293
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,GWO,14818.7856234
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,11,ELRO,78.0163489856
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,PSO,9396.38958467
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,DE,5162.75598522
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,GWO,15132.5381886
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,12,ELRO,41.1271173285
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,PSO,3123.31697325
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,DE,4518.93472386
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,GWO,19329.9116205
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,13,ELRO,54.2114133382
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,PSO,4141.93887843
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,DE,8743.49664763
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,GWO,20697.1940644
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,14,ELRO,143.458561514
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,PSO,6066.01879009
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,DE,12020.5924265
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,GWO,17351.0403467
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,15,ELRO,103.966779791
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,PSO,10553.3017292
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,DE,6086.64561005
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,GWO,14926.1735741
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,16,ELRO,133.051531407
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,PSO,4735.66700211
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,DE,3015.31715612
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,GWO,19749.2927289
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,17,ELRO,60.8619001079
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,PSO,3978.35192335
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,DE,12970.9236102
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,GWO,16700.5481831
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,18,ELRO,99.0021507987
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,PSO,4767.84460441
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,DE,6685.82156965
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,GWO,25605.154459
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,19,ELRO,80.9423001689
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,PSO,3464.59753202
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,DE,4811.85575703
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,GWO,12027.8247313
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,20,ELRO,63.3760540074
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,PSO,3775.0551898
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,DE,6571.54182659
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,GWO,22989.7631587
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,21,ELRO,120.602545498
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,PSO,6239.09916475
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,DE,5095.05695531
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,GWO,20029.0675238
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,22,ELRO,61.9834084303
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,PSO,6718.52521297
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,DE,6533.38885277
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,GWO,17050.0697258
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,23,ELRO,181.082003369
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,PSO,9192.61097118
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,DE,10851.5317437
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,GWO,18455.0224869
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,24,ELRO,315.847355511
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,PSO,6031.76154171
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,DE,5001.30047223
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,GWO,16513.9951387
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,25,ELRO,226.386873876
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,PSO,4411.62758207
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,DE,6549.18707205
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,GWO,21850.3031182
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,26,ELRO,84.0731747568
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,PSO,3700.81355926
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,DE,8011.31113579
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,GWO,24044.8872552
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,27,ELRO,71.7450629955
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,PSO,6865.16964088
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,DE,10485.0795088
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,GWO,24066.5075648
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,28,ELRO,276.579584703
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,PSO,4042.21458804
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,DE,6478.86085109
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,GWO,20185.1481222
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,29,ELRO,175.831893917
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,PSO,5629.51543563
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,DE,9196.52019019
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,GWO,19701.5531804
+30,6000,F5,Shifted Schwefel 1.2,Coupled Unimodal,30,ELRO,69.074649604
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,1,PSO,59.857924015
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,1,DE,243.289826087
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,1,GWO,561.561426895
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,1,ELRO,5.60389600253
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,2,PSO,115.012601787
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,2,DE,169.794056949
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,2,GWO,642.91835369
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,2,ELRO,2.17517196475
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,3,PSO,120.237527436
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,3,DE,288.403782123
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,3,GWO,682.318010431
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,3,ELRO,3.11263464872
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,4,PSO,86.8306623215
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,4,DE,191.316726527
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,4,GWO,452.258331301
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,4,ELRO,1.26719733771
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,5,PSO,110.03513889
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,5,DE,202.207854888
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,5,GWO,461.342087602
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,5,ELRO,5.10095297031
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,6,PSO,80.7493520199
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,6,DE,308.099417003
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,6,GWO,580.219924236
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,6,ELRO,1.52926014596
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,7,PSO,69.5354162459
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,7,DE,168.151666542
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,7,GWO,558.739365677
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,7,ELRO,2.58545685634
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,8,PSO,82.3545707449
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,8,DE,220.263374712
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,8,GWO,504.217201876
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,8,ELRO,4.12835878965
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,9,PSO,55.3405721623
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,9,DE,182.970637627
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,9,GWO,472.03666386
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,9,ELRO,1.67515053382
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,10,PSO,64.9240818133
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,10,DE,269.133917196
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,10,GWO,521.043312894
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,10,ELRO,1.87923718647
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,11,PSO,71.2432944049
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,11,DE,247.730851211
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,11,GWO,456.059041844
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,11,ELRO,5.66212923534
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,12,PSO,102.800640974
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,12,DE,226.913065955
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,12,GWO,433.823418108
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,12,ELRO,1.75089975768
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,13,PSO,108.336253108
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,13,DE,218.49815158
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,13,GWO,563.285439524
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,13,ELRO,5.61106701462
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,14,PSO,90.0757630331
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,14,DE,212.257393957
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,14,GWO,518.897418026
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,14,ELRO,4.19376420322
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,15,PSO,119.004001518
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,15,DE,262.0149215
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,15,GWO,546.83554677
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,15,ELRO,1.70919955499
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,16,PSO,119.65286008
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,16,DE,223.184413874
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,16,GWO,558.631310665
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,16,ELRO,1.33669820419
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,17,PSO,166.120931781
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,17,DE,186.413058976
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,17,GWO,388.3445524
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,17,ELRO,2.30576666861
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,18,PSO,75.8108944631
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,18,DE,153.953313191
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,18,GWO,370.986429976
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,18,ELRO,5.9212372595
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,19,PSO,115.531368445
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,19,DE,217.4887202
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,19,GWO,586.721935903
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,19,ELRO,2.9439388545
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,20,PSO,66.5862087144
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,20,DE,271.010814272
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,20,GWO,425.992857629
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,20,ELRO,6.34281131914
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,21,PSO,128.670779372
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,21,DE,184.415448872
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,21,GWO,619.492553962
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,21,ELRO,2.72722957198
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,22,PSO,97.7547503564
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,22,DE,152.862459604
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,22,GWO,488.862270326
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,22,ELRO,3.48727515358
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,23,PSO,100.702954385
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,23,DE,201.087979487
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,23,GWO,449.710924741
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,23,ELRO,10.3634320772
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,24,PSO,100.218126026
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,24,DE,225.759389724
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,24,GWO,508.648807903
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,24,ELRO,2.62434084649
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,25,PSO,117.213652847
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,25,DE,167.821320359
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,25,GWO,480.875755504
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,25,ELRO,5.96283990232
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,26,PSO,63.8240344576
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,26,DE,92.3494283583
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,26,GWO,375.667553114
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,26,ELRO,1.60946451619
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,27,PSO,44.212281617
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,27,DE,361.664382015
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,27,GWO,578.748825234
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,27,ELRO,2.0947869803
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,28,PSO,129.590851496
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,28,DE,226.983370345
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,28,GWO,448.171235876
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,28,ELRO,3.30339229894
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,29,PSO,60.3619258583
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,29,DE,227.305859675
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,29,GWO,600.667250799
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,29,ELRO,1.77022823933
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,30,PSO,86.4555201458
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,30,DE,198.260145332
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,30,GWO,403.175005448
+30,6000,F6,Shifted Zakharov,Coupled Non-Separable,30,ELRO,4.16529646119
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,1,PSO,92.9983631665
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,1,DE,221.075630595
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,1,GWO,212.960594748
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,1,ELRO,104.616635189
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,2,PSO,144.812574439
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,2,DE,220.789374696
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,2,GWO,186.556134445
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,2,ELRO,154.217895458
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,3,PSO,86.0749370793
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,3,DE,173.042104672
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,3,GWO,209.662721224
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,3,ELRO,105.465349318
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,4,PSO,143.037348539
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,4,DE,181.780182132
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,4,GWO,173.167441921
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,4,ELRO,151.233004332
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,5,PSO,92.2148646653
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,5,DE,229.640891849
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,5,GWO,170.615672513
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,5,ELRO,163.172166401
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,6,PSO,124.865658838
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,6,DE,194.678579653
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,6,GWO,226.858385961
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,6,ELRO,91.5358615192
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,7,PSO,127.426787507
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,7,DE,197.971527099
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,7,GWO,223.613782408
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,7,ELRO,147.252968549
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,8,PSO,107.120636823
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,8,DE,195.594202597
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,8,GWO,225.690232905
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,8,ELRO,91.5357791146
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,9,PSO,73.3922537843
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,9,DE,209.391412291
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,9,GWO,206.868119574
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,9,ELRO,134.318836807
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,10,PSO,65.699771602
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,10,DE,212.259469023
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,10,GWO,231.165539999
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,10,ELRO,83.5763365047
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,11,PSO,95.9377307137
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,11,DE,225.763562147
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,11,GWO,216.626192522
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,11,ELRO,106.460221059
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,12,PSO,110.615106494
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,12,DE,214.695295549
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,12,GWO,211.231382657
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,12,ELRO,95.5157944224
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,13,PSO,99.0531234067
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,13,DE,221.748595777
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,13,GWO,179.472819868
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,13,ELRO,104.470273825
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,14,PSO,82.5075311833
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,14,DE,190.49579042
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,14,GWO,244.452348617
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,14,ELRO,98.5003167736
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,15,PSO,149.935012001
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,15,DE,221.587789689
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,15,GWO,252.841234525
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,15,ELRO,95.5156921146
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,16,PSO,108.028751943
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,16,DE,224.403344233
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,16,GWO,182.234380202
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,16,ELRO,119.394537519
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,17,PSO,150.514007432
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,17,DE,201.539248782
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,17,GWO,195.106314054
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,17,ELRO,91.5360290044
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,18,PSO,97.0398686447
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,18,DE,243.445167251
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,18,GWO,164.671965723
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,18,ELRO,91.5358596534
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,19,PSO,87.9284390053
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,19,DE,173.613231265
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,19,GWO,207.293818847
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,19,ELRO,144.724274748
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,20,PSO,118.543011006
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,20,DE,214.689723597
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,20,GWO,178.08444653
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,20,ELRO,81.5863665332
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,21,PSO,106.529685613
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,21,DE,230.88696964
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,21,GWO,202.584784368
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,21,ELRO,87.5561872367
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,22,PSO,93.768384635
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,22,DE,199.28275395
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,22,GWO,228.435271386
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,22,ELRO,77.6064956867
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,23,PSO,95.4468610398
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,23,DE,214.745333125
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,23,GWO,200.901739252
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,23,ELRO,139.29362814
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,24,PSO,131.631167122
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,24,DE,216.368517172
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,24,GWO,174.520565624
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,24,ELRO,106.460225489
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,25,PSO,60.0207253995
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,25,DE,239.112534548
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,25,GWO,168.765276522
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,25,ELRO,167.945304449
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,26,PSO,120.595928461
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,26,DE,224.309418752
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,26,GWO,260.063220319
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,26,ELRO,112.430032447
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,27,PSO,158.999598158
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,27,DE,222.688856888
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,27,GWO,192.594810649
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,27,ELRO,187.05090862
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,28,PSO,130.429278435
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,28,DE,229.619062114
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,28,GWO,195.482447586
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,28,ELRO,159.192360502
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,29,PSO,106.539630433
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,29,DE,216.911644754
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,29,GWO,187.932773202
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,29,ELRO,127.354286437
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,30,PSO,120.671637581
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,30,DE,228.301563384
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,30,GWO,239.811661122
+30,6000,F7,Shifted Rastrigin,Multimodal Separable,30,ELRO,87.2984936964
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,1,PSO,4.28698579205
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,1,DE,2.93898230221
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,1,GWO,12.1412361628
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,1,ELRO,2.49587042725
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,2,PSO,3.76461231124
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,2,DE,2.50504620911
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,2,GWO,12.5473989972
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,2,ELRO,2.22097195195
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,3,PSO,4.27176254046
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,3,DE,2.79847603859
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,3,GWO,14.1944420447
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,3,ELRO,1.77799926767
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,4,PSO,3.82664920673
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,4,DE,1.73408648519
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,4,GWO,13.884516847
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,4,ELRO,1.64622646438
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,5,PSO,3.82480320548
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,5,DE,3.86887751055
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,5,GWO,8.99435053147
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,5,ELRO,4.54550684958
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,6,PSO,3.39543741512
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,6,DE,1.97197776576
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,6,GWO,14.8249567839
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,6,ELRO,1.15515147477
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,7,PSO,4.03584180257
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,7,DE,3.66242965794
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,7,GWO,10.7363325999
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,7,ELRO,2.12005580371
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,8,PSO,4.08047616703
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,8,DE,4.1964220301
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,8,GWO,13.4570632446
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,8,ELRO,2.120056471
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,9,PSO,3.07222163502
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,9,DE,4.33876506827
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,9,GWO,16.696922776
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,9,ELRO,1.77799982834
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,10,PSO,3.97269076844
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,10,DE,3.353490595
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,10,GWO,14.0933659178
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,10,ELRO,5.38172149167
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,11,PSO,2.681546353
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,11,DE,2.41629028085
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,11,GWO,15.9044795718
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,11,ELRO,1.15515108275
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,12,PSO,3.56572262846
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,12,DE,3.82635129392
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,12,GWO,15.3760762203
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,12,ELRO,2.31685127792
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,13,PSO,3.1825716223
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,13,DE,2.96115804993
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,13,GWO,12.5705472116
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,13,ELRO,15.972468751
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,14,PSO,4.43149219497
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,14,DE,2.82973438241
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,14,GWO,12.8136706931
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,14,ELRO,2.12005540262
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,15,PSO,3.93678205523
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,15,DE,3.46920827985
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,15,GWO,14.7448712698
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,15,ELRO,3.73420215829
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,16,PSO,3.67219357484
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,16,DE,3.81988219976
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,16,GWO,16.3234844264
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,16,ELRO,1.64622615309
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,17,PSO,3.83473127534
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,17,DE,5.03390316052
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,17,GWO,10.9294693951
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,17,ELRO,4.46538882624
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,18,PSO,4.60595193675
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,18,DE,3.01502611098
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,18,GWO,13.7948857126
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,18,ELRO,1.77799953709
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,19,PSO,3.88725775029
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,19,DE,4.10393065818
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,19,GWO,15.8411670918
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,19,ELRO,2.01331748706
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,20,PSO,3.47672963155
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,20,DE,10.038514441
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,20,GWO,15.2187514808
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,20,ELRO,1.8997466948
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,21,PSO,2.87144295616
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,21,DE,4.62271949171
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,21,GWO,13.783338424
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,21,ELRO,14.8232884399
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,22,PSO,3.08493622354
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,22,DE,6.78421954458
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,22,GWO,14.9656286172
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,22,ELRO,0.000883609396187
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,23,PSO,4.29247239879
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,23,DE,2.31443375224
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,23,GWO,13.533787884
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,23,ELRO,2.22097266303
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,24,PSO,3.62126016205
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,24,DE,1.39940514861
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,24,GWO,13.1850662315
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,24,ELRO,1.50174929428
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,25,PSO,4.04808096165
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,25,DE,4.19453989269
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,25,GWO,12.937219657
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,25,ELRO,2.49587009493
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,26,PSO,2.65898266632
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,26,DE,1.7377691927
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,26,GWO,12.0297897398
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,26,ELRO,13.1022904624
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,27,PSO,3.58356220221
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,27,DE,2.32528566437
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,27,GWO,12.5896084186
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,27,ELRO,1.89974672958
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,28,PSO,3.11240293342
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,28,DE,5.20807738413
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,28,GWO,15.1744903864
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,28,ELRO,7.58153634201
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,29,PSO,3.97189505525
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,29,DE,3.1425707234
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,29,GWO,11.0415155154
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,29,ELRO,2.49493379329
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,30,PSO,4.43486256483
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,30,DE,3.55850167154
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,30,GWO,15.0442489228
+30,6000,F8,Shifted Ackley,Multimodal Non-Separable,30,ELRO,4.50554899787
+30,6000,F9,Shifted Griewank,Multimodal Coupled,1,PSO,1.82359536004
+30,6000,F9,Shifted Griewank,Multimodal Coupled,1,DE,1.138908519
+30,6000,F9,Shifted Griewank,Multimodal Coupled,1,GWO,37.9607581325
+30,6000,F9,Shifted Griewank,Multimodal Coupled,1,ELRO,0.0172769916376
+30,6000,F9,Shifted Griewank,Multimodal Coupled,2,PSO,1.43035181677
+30,6000,F9,Shifted Griewank,Multimodal Coupled,2,DE,1.54724741417
+30,6000,F9,Shifted Griewank,Multimodal Coupled,2,GWO,42.8182734284
+30,6000,F9,Shifted Griewank,Multimodal Coupled,2,ELRO,0.171390349812
+30,6000,F9,Shifted Griewank,Multimodal Coupled,3,PSO,1.41127346551
+30,6000,F9,Shifted Griewank,Multimodal Coupled,3,DE,1.89266570623
+30,6000,F9,Shifted Griewank,Multimodal Coupled,3,GWO,60.9117528829
+30,6000,F9,Shifted Griewank,Multimodal Coupled,3,ELRO,0.188055244777
+30,6000,F9,Shifted Griewank,Multimodal Coupled,4,PSO,1.96885776267
+30,6000,F9,Shifted Griewank,Multimodal Coupled,4,DE,1.33420649979
+30,6000,F9,Shifted Griewank,Multimodal Coupled,4,GWO,53.5120236205
+30,6000,F9,Shifted Griewank,Multimodal Coupled,4,ELRO,3.99074059756e-05
+30,6000,F9,Shifted Griewank,Multimodal Coupled,5,PSO,1.46304934385
+30,6000,F9,Shifted Griewank,Multimodal Coupled,5,DE,1.66174017125
+30,6000,F9,Shifted Griewank,Multimodal Coupled,5,GWO,40.0133894695
+30,6000,F9,Shifted Griewank,Multimodal Coupled,5,ELRO,0.0759108698229
+30,6000,F9,Shifted Griewank,Multimodal Coupled,6,PSO,1.89317156151
+30,6000,F9,Shifted Griewank,Multimodal Coupled,6,DE,1.60174073557
+30,6000,F9,Shifted Griewank,Multimodal Coupled,6,GWO,81.1400260462
+30,6000,F9,Shifted Griewank,Multimodal Coupled,6,ELRO,0.282143619884
+30,6000,F9,Shifted Griewank,Multimodal Coupled,7,PSO,1.63548656677
+30,6000,F9,Shifted Griewank,Multimodal Coupled,7,DE,1.03051413613
+30,6000,F9,Shifted Griewank,Multimodal Coupled,7,GWO,27.3990029595
+30,6000,F9,Shifted Griewank,Multimodal Coupled,7,ELRO,0.0635339539261
+30,6000,F9,Shifted Griewank,Multimodal Coupled,8,PSO,1.48309506372
+30,6000,F9,Shifted Griewank,Multimodal Coupled,8,DE,1.79581097873
+30,6000,F9,Shifted Griewank,Multimodal Coupled,8,GWO,74.0659767603
+30,6000,F9,Shifted Griewank,Multimodal Coupled,8,ELRO,0.313713468937
+30,6000,F9,Shifted Griewank,Multimodal Coupled,9,PSO,1.64832590635
+30,6000,F9,Shifted Griewank,Multimodal Coupled,9,DE,3.21099425674
+30,6000,F9,Shifted Griewank,Multimodal Coupled,9,GWO,47.0101883754
+30,6000,F9,Shifted Griewank,Multimodal Coupled,9,ELRO,0.105452104682
+30,6000,F9,Shifted Griewank,Multimodal Coupled,10,PSO,1.58758039759
+30,6000,F9,Shifted Griewank,Multimodal Coupled,10,DE,1.27020903118
+30,6000,F9,Shifted Griewank,Multimodal Coupled,10,GWO,49.3610602993
+30,6000,F9,Shifted Griewank,Multimodal Coupled,10,ELRO,2.7693973272e-05
+30,6000,F9,Shifted Griewank,Multimodal Coupled,11,PSO,1.39951270351
+30,6000,F9,Shifted Griewank,Multimodal Coupled,11,DE,1.58968185033
+30,6000,F9,Shifted Griewank,Multimodal Coupled,11,GWO,43.7851740365
+30,6000,F9,Shifted Griewank,Multimodal Coupled,11,ELRO,3.26993690999e-05
+30,6000,F9,Shifted Griewank,Multimodal Coupled,12,PSO,1.32287727955
+30,6000,F9,Shifted Griewank,Multimodal Coupled,12,DE,1.36970171253
+30,6000,F9,Shifted Griewank,Multimodal Coupled,12,GWO,44.4103036629
+30,6000,F9,Shifted Griewank,Multimodal Coupled,12,ELRO,0.0614255006051
+30,6000,F9,Shifted Griewank,Multimodal Coupled,13,PSO,1.4821319229
+30,6000,F9,Shifted Griewank,Multimodal Coupled,13,DE,1.15358366847
+30,6000,F9,Shifted Griewank,Multimodal Coupled,13,GWO,43.8601722302
+30,6000,F9,Shifted Griewank,Multimodal Coupled,13,ELRO,0.149850128162
+30,6000,F9,Shifted Griewank,Multimodal Coupled,14,PSO,1.81312490468
+30,6000,F9,Shifted Griewank,Multimodal Coupled,14,DE,5.78418302712
+30,6000,F9,Shifted Griewank,Multimodal Coupled,14,GWO,47.2044816105
+30,6000,F9,Shifted Griewank,Multimodal Coupled,14,ELRO,3.96643840762e-05
+30,6000,F9,Shifted Griewank,Multimodal Coupled,15,PSO,2.06801686269
+30,6000,F9,Shifted Griewank,Multimodal Coupled,15,DE,1.13897822369
+30,6000,F9,Shifted Griewank,Multimodal Coupled,15,GWO,60.6250687706
+30,6000,F9,Shifted Griewank,Multimodal Coupled,15,ELRO,0.0245901926757
+30,6000,F9,Shifted Griewank,Multimodal Coupled,16,PSO,1.67483873057
+30,6000,F9,Shifted Griewank,Multimodal Coupled,16,DE,2.01699535974
+30,6000,F9,Shifted Griewank,Multimodal Coupled,16,GWO,55.7843554327
+30,6000,F9,Shifted Griewank,Multimodal Coupled,16,ELRO,0.115033170296
+30,6000,F9,Shifted Griewank,Multimodal Coupled,17,PSO,1.47934789046
+30,6000,F9,Shifted Griewank,Multimodal Coupled,17,DE,1.10710560433
+30,6000,F9,Shifted Griewank,Multimodal Coupled,17,GWO,73.4112251919
+30,6000,F9,Shifted Griewank,Multimodal Coupled,17,ELRO,0.0343723835923
+30,6000,F9,Shifted Griewank,Multimodal Coupled,18,PSO,1.45367636834
+30,6000,F9,Shifted Griewank,Multimodal Coupled,18,DE,17.8703376626
+30,6000,F9,Shifted Griewank,Multimodal Coupled,18,GWO,41.5109197232
+30,6000,F9,Shifted Griewank,Multimodal Coupled,18,ELRO,0.0589735425908
+30,6000,F9,Shifted Griewank,Multimodal Coupled,19,PSO,1.41439712712
+30,6000,F9,Shifted Griewank,Multimodal Coupled,19,DE,1.09186689678
+30,6000,F9,Shifted Griewank,Multimodal Coupled,19,GWO,49.4580074433
+30,6000,F9,Shifted Griewank,Multimodal Coupled,19,ELRO,0.346829760553
+30,6000,F9,Shifted Griewank,Multimodal Coupled,20,PSO,1.55303783724
+30,6000,F9,Shifted Griewank,Multimodal Coupled,20,DE,1.13992942229
+30,6000,F9,Shifted Griewank,Multimodal Coupled,20,GWO,47.2705308954
+30,6000,F9,Shifted Griewank,Multimodal Coupled,20,ELRO,0.0539874004711
+30,6000,F9,Shifted Griewank,Multimodal Coupled,21,PSO,1.72265637297
+30,6000,F9,Shifted Griewank,Multimodal Coupled,21,DE,2.12760723789
+30,6000,F9,Shifted Griewank,Multimodal Coupled,21,GWO,70.1197674227
+30,6000,F9,Shifted Griewank,Multimodal Coupled,21,ELRO,0.0197382679005
+30,6000,F9,Shifted Griewank,Multimodal Coupled,22,PSO,2.07881894068
+30,6000,F9,Shifted Griewank,Multimodal Coupled,22,DE,1.33177268235
+30,6000,F9,Shifted Griewank,Multimodal Coupled,22,GWO,63.3368086523
+30,6000,F9,Shifted Griewank,Multimodal Coupled,22,ELRO,3.04268408031e-05
+30,6000,F9,Shifted Griewank,Multimodal Coupled,23,PSO,1.17375152915
+30,6000,F9,Shifted Griewank,Multimodal Coupled,23,DE,1.20749960649
+30,6000,F9,Shifted Griewank,Multimodal Coupled,23,GWO,21.3788743338
+30,6000,F9,Shifted Griewank,Multimodal Coupled,23,ELRO,0.0123331157199
+30,6000,F9,Shifted Griewank,Multimodal Coupled,24,PSO,1.92215267935
+30,6000,F9,Shifted Griewank,Multimodal Coupled,24,DE,2.35480659469
+30,6000,F9,Shifted Griewank,Multimodal Coupled,24,GWO,50.4330388884
+30,6000,F9,Shifted Griewank,Multimodal Coupled,24,ELRO,0.00988481032772
+30,6000,F9,Shifted Griewank,Multimodal Coupled,25,PSO,1.76225212025
+30,6000,F9,Shifted Griewank,Multimodal Coupled,25,DE,1.48749790256
+30,6000,F9,Shifted Griewank,Multimodal Coupled,25,GWO,34.8104080768
+30,6000,F9,Shifted Griewank,Multimodal Coupled,25,ELRO,0.110378227627
+30,6000,F9,Shifted Griewank,Multimodal Coupled,26,PSO,1.24310137313
+30,6000,F9,Shifted Griewank,Multimodal Coupled,26,DE,1.29032996648
+30,6000,F9,Shifted Griewank,Multimodal Coupled,26,GWO,37.6865495423
+30,6000,F9,Shifted Griewank,Multimodal Coupled,26,ELRO,0.0807911477693
+30,6000,F9,Shifted Griewank,Multimodal Coupled,27,PSO,3.42778691583
+30,6000,F9,Shifted Griewank,Multimodal Coupled,27,DE,3.0661981751
+30,6000,F9,Shifted Griewank,Multimodal Coupled,27,GWO,39.353785969
+30,6000,F9,Shifted Griewank,Multimodal Coupled,27,ELRO,0.0221549015853
+30,6000,F9,Shifted Griewank,Multimodal Coupled,28,PSO,2.03202172025
+30,6000,F9,Shifted Griewank,Multimodal Coupled,28,DE,1.16460369927
+30,6000,F9,Shifted Griewank,Multimodal Coupled,28,GWO,58.4574943105
+30,6000,F9,Shifted Griewank,Multimodal Coupled,28,ELRO,0.0270472645891
+30,6000,F9,Shifted Griewank,Multimodal Coupled,29,PSO,1.91420435441
+30,6000,F9,Shifted Griewank,Multimodal Coupled,29,DE,1.12625099956
+30,6000,F9,Shifted Griewank,Multimodal Coupled,29,GWO,35.9071692499
+30,6000,F9,Shifted Griewank,Multimodal Coupled,29,ELRO,0.125406488673
+30,6000,F9,Shifted Griewank,Multimodal Coupled,30,PSO,1.60934886583
+30,6000,F9,Shifted Griewank,Multimodal Coupled,30,DE,1.2931755602
+30,6000,F9,Shifted Griewank,Multimodal Coupled,30,GWO,53.8263113092
+30,6000,F9,Shifted Griewank,Multimodal Coupled,30,ELRO,0.0294933080764
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,1,PSO,8.93575430931
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,1,DE,1.529497067
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,1,GWO,27.6427496292
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,1,ELRO,16.633985633
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,2,PSO,0.92848387279
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,2,DE,3.54270976323
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,2,GWO,17.6944473455
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,2,ELRO,57.1895315685
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,3,PSO,2.21556083804
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,3,DE,1.14458899454
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,3,GWO,40.1935661248
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,3,ELRO,31.2355002454
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,4,PSO,1.66006789139
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,4,DE,0.575570095619
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,4,GWO,30.825550581
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,4,ELRO,21.8490762038
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,5,PSO,1.24032189508
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,5,DE,4.14141356242
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,5,GWO,31.5757551518
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,5,ELRO,45.4405703291
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,6,PSO,1.33326749019
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,6,DE,0.226601508892
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,6,GWO,18.0180226658
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,6,ELRO,39.2025081546
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,7,PSO,4.44288529561
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,7,DE,2.1313935881
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,7,GWO,28.1696291713
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,7,ELRO,16.8172433537
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,8,PSO,2.11434643696
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,8,DE,0.327016070102
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,8,GWO,31.0991232627
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,8,ELRO,27.1808965397
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,9,PSO,1.14147701319
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,9,DE,2.49035863736
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,9,GWO,18.9722316953
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,9,ELRO,14.2511368448
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,10,PSO,1.69915662524
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,10,DE,3.59673437016
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,10,GWO,19.6628062215
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,10,ELRO,42.3057581833
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,11,PSO,1.76993718633
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,11,DE,3.35381928411
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,11,GWO,25.5575417747
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,11,ELRO,53.2327790754
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,12,PSO,6.09846357612
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,12,DE,0.175044466548
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,12,GWO,38.5605861282
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,12,ELRO,49.7786351879
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,13,PSO,1.38866777126
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,13,DE,3.87429530232
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,13,GWO,28.0669327184
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,13,ELRO,15.0702357496
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,14,PSO,6.73070331995
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,14,DE,0.522437683229
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,14,GWO,24.5644582377
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,14,ELRO,75.2950805231
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,15,PSO,0.511297390541
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,15,DE,1.03641260777
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,15,GWO,27.8703508301
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,15,ELRO,17.2712190735
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,16,PSO,1.2779113478
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,16,DE,3.59923596573
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,16,GWO,14.2546312639
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,16,ELRO,62.9375062306
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,17,PSO,1.10393621192
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,17,DE,3.30395081734
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,17,GWO,32.9439388097
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,17,ELRO,28.1426799388
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,18,PSO,5.65615992719
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,18,DE,6.23365947146
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,18,GWO,26.3460038355
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,18,ELRO,39.5888229447
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,19,PSO,6.09440527402
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,19,DE,2.06499365666
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,19,GWO,23.8780727185
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,19,ELRO,17.1816698952
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,20,PSO,1.56286989171
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,20,DE,5.06559387669
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,20,GWO,23.5332114722
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,20,ELRO,70.1401532145
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,21,PSO,3.53888396309
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,21,DE,4.41513452328
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,21,GWO,21.0708099509
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,21,ELRO,10.8851928122
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,22,PSO,0.705801660851
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,22,DE,1.2182558795
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,22,GWO,30.6687034054
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,22,ELRO,51.3361403772
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,23,PSO,5.55538731555
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,23,DE,2.20333694685
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,23,GWO,20.2415385658
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,23,ELRO,24.7015111936
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,24,PSO,1.70025391786
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,24,DE,0.687128900253
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,24,GWO,52.1259543697
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,24,ELRO,25.0295601182
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,25,PSO,2.02646271451
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,25,DE,1.03797966631
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,25,GWO,27.0996676263
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,25,ELRO,16.9293838304
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,26,PSO,2.75206397517
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,26,DE,1.12650236071
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,26,GWO,19.2906384135
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,26,ELRO,26.4750023701
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,27,PSO,9.2340913815
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,27,DE,2.31954971572
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,27,GWO,21.3558860533
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,27,ELRO,35.2087781691
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,28,PSO,12.4795659072
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,28,DE,1.73528625431
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,28,GWO,29.0579059273
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,28,ELRO,22.6363241996
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,29,PSO,0.619724129696
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,29,DE,1.41213277195
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,29,GWO,43.3850949962
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,29,ELRO,17.0809300367
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,30,PSO,0.879845464424
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,30,DE,2.14677176579
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,30,GWO,39.8320084174
+30,6000,F10,Shifted Levy,Multimodal Complex Valley,30,ELRO,19.6773552733
